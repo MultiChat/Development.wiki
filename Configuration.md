@@ -1,0 +1,162 @@
+After you have completed the installation of MultiChat, then it is time to configure it to your needs and tailor the features to fit YOUR server!
+
+To find MultiChat's configuration file you need to navigate to your BUNGEECORD plugins folder, and then inside of this, the folder called 'MultiChat'. Inside this folder you will see a file called 'Config.YML'. Opening it should present you with a YAML file. Please be careful when editing this file, TABS WILL NOT WORK, you must use spaces only!
+
+Most of the file is fairly self explanatory but I will explain each item in the YML file nonetheless.
+
+`version: "1.3"`
+
+This is the config version. The plugin uses this to determine if the config file is appropriate for the plugin version, editing this value can result in your file corrupting or the plugin not working so **DO NOT CHANGE IT**. The plugin will automatically update it on updates. Some updates you may be asked to delete your config to let the plugin create a new one.
+
+Immediately after this are the chat format settings to change how the plugin looks on the server:
+
+`pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"`
+
+`pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"`
+
+`pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"`
+
+The first of these is for a private message being sent. The second for a private message being received. And the last for how social spy will appear to the server staff if they turn it on.
+
+You may use the following variables in these formats:
+
+%MESSAGE% = The sent message
+
+_%NAME% = The name of the sender_
+
+_%NAMET% = The name of the target player_
+
+_%DISPLAYNAME% = The display name of the sender_
+
+_%DISPLAYNAMET% = The display name of the target player_
+
+_%SERVER% = The server of the sender_
+
+_%SERVERT% = The server of the target player_
+
+You may also use the standard minecraft format codes using the '&' symbol in these formats.
+
+Next are the chat formats for the global chat:
+
+`globalformat: "&f%DISPLAYNAME%&f: "`
+
+If you have global chat enabled on your server then this is how the messages will be displayed. You can use the following variables in the chat format as well as the minecraft format codes:
+
+_%NAME% = The name of the sender_
+
+_%DISPLAYNAME% = The display name of the sender_
+
+_%SERVER% = The server of the sender_
+
+_%MODE% = The chat mode of the sender: Local or Global_
+
+_%M% = Shorthand chat mode of the sender: L or G_
+
+After this are the formats for the staff chats and group chats:
+
+    modchat:
+        format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
+        ccdefault: "b"
+        ncdefault: "d"
+    
+    adminchat:
+        format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
+        ccdefault: "d"
+        ncdefault: "b"
+
+    groupchat:
+        format: "%CC%(%NC%%GROUPNAME%%CC%)(%NC%%NAME%%CC%) %MESSAGE%"
+        ccdefault: "a"
+        ncdefault: "f"
+
+'format:' is how the message will look, 'ccdefault' is the default colour for the chat part of the message, and 'ncdefault' is the default colour for the name part of the message. When using the mod and admin chats the staff can customize how it looks to them by setting a colour for the "name" and a colour for the "chat", this is self explanatory looking at the default format for these and by using the variables listed below. The commands will be explained in the command sections of this wiki, but the format is /mcc <chat color code> <name color code>, and /acc for admin chat. Group colours are changed with /group color <group name> <chat color code> <name color code>.
+
+_%NAME% = The name of the sender_
+
+_(%DISPLAYNAME% = The display name of the sender) **STAFF CHAT ONLY**_
+
+_(%SERVER% = The server of the sender) **STAFF CHAT ONLY**_
+
+_%MESSAGE% = The sent message_
+
+_%CC% = The chat color set by players_
+
+_%NC% = The name color set by players_
+
+_(%GROUPNAME% = Name of the group chat) **GROUP CHAT ONLY**_
+
+As always you can also use the standard minecraft color codes to hard code certain colors into the formats.
+
+The next section allows you to list command aliases for some commands. You must restart your server in order for these to work correctly:
+
+    #NOTE FOR COMMAND ALIASES TO TAKE EFFECT YOU MUST RESTART YOUR BUNGEECORD SERVER (/MULTICHAT RELOAD WONT WORK)
+    
+    #The /msg command has the following aliases (other than /msg)
+    msgcommand:
+    - m
+    - message
+    - t
+    - tell
+    - w
+    - whisper
+    - chat
+    - pm
+    
+    #The /r command has the following aliases (other than /r)
+    rcommand:
+    - reply
+    - respond
+    
+    #The /socialspy command has the following aliases (other than /socialspy)
+    socialspycommand:
+    - spy
+    - sspy
+
+The next option asks if you would like to fetch spigot display names.
+
+`fetch_spigot_display_names: true`
+
+This means, do you want MultiChat to use the display names for players that are handled by the individual servers on your network, not ones set by bungeecord. If you want to use Essentials, Vault, GroupManager, PEX, BPermissions etc. then you will want to set this setting to true. But if you want bungeecord to handle the setting of display names from a plugin such as BungeePerms then you will want to set this to false. This can be reloaded using /multichat reload but any display names already fetched will remain until another plugin sets them so it is best to restart your server.
+
+**PLEASE NOTE IF YOU DO WISH TO FETCH SPIGOT DISPLAY NAMES THEN YOU MUST ALSO PLACE YOUR MULTICHAT .JAR file in each individual spigot server's plugins folder.**
+
+Finally are the global chat and messaging options:
+
+    #Use global public chat?
+    global: true
+    
+    # Servers to exclude from global chat
+    # List like:
+    # no_global:
+    # - Server1
+    # - Server2
+    # etc.
+    
+    no_global: []
+    
+    #Use private messaging?
+    #(MUST REBOOT THE BUNGEECORD SERVER TO TAKE EFFECT)
+    pm: true
+    
+    # Servers to exclude from private messaging
+    # List like:
+    # no_pm:
+    # - Server1
+    # - Server2
+    # etc.
+    
+    no_pm: []
+
+Global chat means that all servers attatched to your bungeecord network will share the same chat stream so that players can communicate between servers. You can exclude servers from this global chat by listing their name. If I had 2 servers, lobby, smp and pvp, but I wanted pvp to have a separate chat stream then I would have my config as such:
+
+    global: true
+    no_global:
+    - pvp
+
+Private messaging commands are /msg, /r and /socialspy. If you wish to use private messaging then leave this option as true. If you want it to be disabled on some servers then you can list these servers as you would for global chat.
+
+And voila!
+
+You are all configured! Time to restart your server to apply all changes, or if not /multichat reload will apply most :)
+
+Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/MultiChat-1.3/wiki/Admin-Commands)
