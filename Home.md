@@ -19,7 +19,7 @@ This wiki is separated into the following sections:
 3. [Admin Commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 4. [Staff Chat](https://github.com/MultiChat/MultiChat-1.3/wiki/Staff-Chat)
 5. [Group Chats](https://github.com/MultiChat/MultiChat-1.3/wiki/Group-Chats)
-6. [Global Chat](https://github.com/MultiChat/MultiChat-1.3/wiki/Global-Chat)
+6. [Global Chat](https://github.com/MultiChat/Development/wiki/Global-Chat)
 7. [Network Join Messages](https://github.com/MultiChat/MultiChat-1.3/wiki/Network-Join-Messages)
 8. [Private Messaging](https://github.com/MultiChat/MultiChat-1.3/wiki/Private-Messaging)
 9. [HelpMe Command](https://github.com/MultiChat/MultiChat-1.3/wiki/HelpMe-Command)
