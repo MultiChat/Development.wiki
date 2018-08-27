@@ -23,7 +23,7 @@ This wiki is separated into the following sections:
 7. [Network Join Messages](https://github.com/MultiChat/MultiChat-1.3/wiki/Network-Join-Messages)
 8. [Private Messaging](https://github.com/MultiChat/MultiChat-1.3/wiki/Private-Messaging)
 9. [HelpMe Command](https://github.com/MultiChat/MultiChat-1.3/wiki/HelpMe-Command)
-10. [Announcements and Bulletins](https://github.com/MultiChat/Documentation/wiki/Announcements-and-Bulletins)
+10. [Announcements and Bulletins](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 11. [Custom Broadcasts](https://github.com/MultiChat/Documentation/wiki/Custom-Broadcasts-(CASTS))
 12. [Permissions](https://github.com/MultiChat/MultiChat-1.3/wiki/Permissions)
 13. [Spigot Sponge Local Permissions](https://github.com/MultiChat/Documentation/wiki/Spigot-Sponge-Local-Permissions)
