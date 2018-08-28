@@ -16,7 +16,7 @@ CURRENT BETA VERSION: v1.6-beta.1
 
 This wiki is separated into the following sections:
 
-1. [MultiChat Installation](https://github.com/MultiChat/Wiki/wiki/MultiChat-Installation)
+1. [MultiChat Installation](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
 2. [Configuration](https://github.com/MultiChat/Development/wiki/Configuration)
 3. [Admin Commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 4. [Staff Chat](https://github.com/MultiChat/MultiChat-1.3/wiki/Staff-Chat)
