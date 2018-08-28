@@ -27,7 +27,7 @@ This wiki is separated into the following sections:
 9. [HelpMe Command](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
 10. [Announcements and Bulletins](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 11. [Custom Broadcasts](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
-12. [Permissions](https://github.com/MultiChat/MultiChat-1.3/wiki/Permissions)
+12. [Permissions](https://github.com/MultiChat/Development/wiki/Permissions)
 13. [Spigot Sponge Local Permissions](https://github.com/MultiChat/Documentation/wiki/Spigot-Sponge-Local-Permissions)
 
 
