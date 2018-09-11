@@ -46,4 +46,4 @@ This will toggle socialspy which is off by default. This allows you to see all p
 
 Finally /freezechat will stop all chat messages being sent in the global chat until the same command is used. Need 'multichat.chat.freeze' You can bypass this if you have the 'multichat.chat.always' permission node.
 
-If you haven't already, now is a good time to move on to the [staff chat commands](https://github.com/MultiChat/MultiChat-1.3/wiki/Staff-Chat)
+If you haven't already, now is a good time to move on to the [staff chat commands](https://github.com/MultiChat/Development/wiki/Staff-Chat)
