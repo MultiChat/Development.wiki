@@ -35,4 +35,4 @@ This also gives you permission to use any cast that has been created. However, y
 
 So for the supercast example we had before, if I wanted someone else to be able to use it, I would give them "multichat.cast.supercast"
 
-If you have been following through my tutorial sequentially, then the final section is on all the plugin permissions. I have tried to mention them all as I go along, but [here](https://github.com/MultiChat/MultiChat-1.3/wiki/Permissions) is the extensive list.
+If you have been following through my tutorial sequentially, then the final section is on all the plugin permissions. I have tried to mention them all as I go along, but [here](https://github.com/MultiChat/Development/wiki/Permissions) is the extensive list.
