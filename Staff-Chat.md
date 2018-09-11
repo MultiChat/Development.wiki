@@ -45,4 +45,4 @@ And here is an example of the toggles being enabled and disabled:
 
 ![StaffChat Toggles](http://i35.servimg.com/u/f35/17/28/12/77/toggle10.png)
 
-Now you know about these, group chats act similarly. I recommend looking at the group chat pages next. [Click Here](https://github.com/MultiChat/MultiChat-1.3/wiki/Group-Chats)
+Now you know about these, group chats act similarly. I recommend looking at the group chat pages next. [Click Here](https://github.com/MultiChat/Development/wiki/Group-Chats)
