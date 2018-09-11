@@ -64,4 +64,4 @@ If you want higher ranked staff to be able to chat without other staff online se
 
 But note that their messages will still be recorded in the console.
 
-Next take a look at the [helpme command](https://github.com/MultiChat/Documentation/wiki/HelpMe-Command)!
+Next take a look at the [helpme command](https://github.com/MultiChat/Development/wiki/HelpMe-Command)!
