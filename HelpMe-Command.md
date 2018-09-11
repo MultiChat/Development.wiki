@@ -6,4 +6,4 @@ can be used by any player with `multichat.chat.helpme` permission and will displ
 
 This can be used by players to inform staff of an issue no matter what server on the bungeecord network they are on.
 
-Next take a look at [announcements and bulletins](https://github.com/MultiChat/Documentation/wiki/Announcements-and-Bulletins)!
+Next take a look at [announcements and bulletins](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)!
