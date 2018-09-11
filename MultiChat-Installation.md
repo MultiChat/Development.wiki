@@ -15,4 +15,4 @@ _NOTE THIS IS NOT REQUIRED FOR SPONGE!_
 
 5. You should see a message somewhere that indicates MultiChat has been loaded on the BungeeCord console, and that MultiChatBridge has been loaded on the Spigot console (if you installed it there too).
 
-6. Done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/MultiChat-1.3/wiki/Configuration) it!
+6. Done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it!
