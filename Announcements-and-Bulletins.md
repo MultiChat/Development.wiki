@@ -66,4 +66,4 @@ The permission to use bulletins is:
 
 `multichat.bulletin`
 
-The last functionality of the plugin is CUSTOM BROADCASTS, find them [here](https://github.com/MultiChat/Documentation/wiki/Custom-Broadcasts-(CASTS)).
+The last functionality of the plugin is CUSTOM BROADCASTS, find them [here](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS)).
