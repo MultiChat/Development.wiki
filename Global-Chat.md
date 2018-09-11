@@ -65,4 +65,4 @@ There are also commands avaliable for clearing the chat stream.
 
 (Ability to clear chat from all servers connected to the global chat stream)
 
-After the global chat section is the complete opposite, the [private messaging](https://github.com/MultiChat/MultiChat-1.3/wiki/Private-Messaging) section. You should take a look at that now.
+After the global chat section is the complete opposite, the [private messaging](https://github.com/MultiChat/Development/wiki/Private-Messaging) section. You should take a look at that now.
