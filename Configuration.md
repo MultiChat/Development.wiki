@@ -159,4 +159,4 @@ And voila!
 
 You are all configured! Time to restart your server to apply all changes, or if not /multichat reload will apply most :)
 
-Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/MultiChat-1.3/wiki/Admin-Commands)
+Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
