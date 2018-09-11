@@ -70,4 +70,4 @@ Will allow you to see all messages in a specific group, and:
 Will show you all group chat messages on the whole network
 You will need `multichat.staff.spy`
 
-The next section is on the [global chat](https://github.com/MultiChat/MultiChat-1.3/wiki/Global-Chat), so I recommend you view that next!
+The next section is on the [global chat](https://github.com/MultiChat/Development/wiki/Global-Chat), so I recommend you view that next!
