@@ -1,7 +1,5 @@
 ![Banner](https://i58.servimg.com/u/f58/17/28/12/77/banner10.png)
 
-_**NOTE: This wiki is currently being moved from its own repo to this location. As such some links will take you back over to the old page as the update is still in progress.**_
-
 Welcome to the official documentation for the BungeeCord MultiChat plugin by Revilo410.
 
 In this documentation you will find all the information you need to install, configure and use MultiChat on your proxy network.
