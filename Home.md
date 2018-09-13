@@ -6,9 +6,9 @@ In this documentation you will find all the information you need to install, con
 
 CURRENT RELEASED VERSION: 1.5.2 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
 
-CURRENT BETA VERSION: v1.6-beta.1
+CURRENT BETA VERSION: v1.6-beta.2
 
-CURRENT DEV VERSION: v1.6-beta.2.dev5
+CURRENT DEV VERSION: v1.6-beta.3.dev3
 
 
 ***
