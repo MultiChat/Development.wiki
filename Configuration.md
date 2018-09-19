@@ -49,14 +49,20 @@ This is the current version of the config file. DO NOT TOUCH IT. This is used to
 # PLEASE NOTE THAT IF THIS IS SET TO TRUE, CHAT WILL ONLY WORK IF YOU ALSO PUT THE MULTICHAT.JAR IN THE SPIGOT SERVERS PLUGIN FOLDERS AS WELL
 # AS IN THE BUNGEECORD PLUGINS FOLDER!
 fetch_spigot_display_names: true
+```
+This option determines if MultiChat should fetch information like prefixes, suffixes and nicknames from your local spigot/bukkit/sponge servers. If you use plugins like LuckPerms, PEX, GroupManager or anything that uses Vault, then this must be set to true for your prefixes to work! If you don't use any plugin on your local servers, and are one of the people that manages prefixes through some bungeecord plugin (which is very very unusual!), then you should set this instead to false.
 
+```yaml
 # Should MultiChat set the display name of users to be used in things like the tab list and /glist?
 set_display_name: true
 
 # Display name format
 # You can use %NAME% %NICK% %PREFIX% %SUFFIX%
 display_name_format: "%PREFIX%%NICK%%SUFFIX%"
+```
 
+
+```yaml
 ############################################################
 # +------------------------------------------------------+ #
 # |                  Private Messaging                   | #
