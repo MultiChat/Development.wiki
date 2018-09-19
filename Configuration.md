@@ -11,227 +11,229 @@ All these config files use the YAML format. **This means you should take extra c
 
 ##  CONFIG.YML
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                      MultiChat                       | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                      MultiChat                       | #
+# +------------------------------------------------------+ #
+############################################################
 
-`# By Revilo410`
+# By Revilo410
 
-`################`
-`#  DON'T EDIT  #`
-`version: "1.6" #`
-`################`
+################
+#  DON'T EDIT  #
+version: "1.6" #
+################
 
-`# 1. General`
-`# 2. Private Messaging`
-`# 3. Global Chat`
-`# 4. Group Chats`
-`# 5. Staff Chats`
-`# 6. Other`
+# 1. General
+# 2. Private Messaging
+# 3. Global Chat
+# 4. Group Chats
+# 5. Staff Chats
+# 6. Other
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                       General                        | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                       General                        | #
+# +------------------------------------------------------+ #
+############################################################
 
-`# Should MultiChat fetch the display names from players respective spigot servers rather than those set on bungeecord to use in the global chat?`
-`# Set this to true if you want to use display names set by plugins such as Essentials, Vault etc.`
-`# If you want to use display names set by a bungeecord plugin such as BungeePerms then set this to false.`
-`# PLEASE NOTE THAT IF THIS IS SET TO TRUE, CHAT WILL ONLY WORK IF YOU ALSO PUT THE MULTICHAT.JAR IN THE SPIGOT SERVERS PLUGIN FOLDERS AS WELL`
-`# AS IN THE BUNGEECORD PLUGINS FOLDER!`
-`fetch_spigot_display_names: true`
+# Should MultiChat fetch the display names from players respective spigot servers rather than those set on bungeecord to use in the global chat?
+# Set this to true if you want to use display names set by plugins such as Essentials, Vault etc.
+# If you want to use display names set by a bungeecord plugin such as BungeePerms then set this to false.
+# PLEASE NOTE THAT IF THIS IS SET TO TRUE, CHAT WILL ONLY WORK IF YOU ALSO PUT THE MULTICHAT.JAR IN THE SPIGOT SERVERS PLUGIN FOLDERS AS WELL
+# AS IN THE BUNGEECORD PLUGINS FOLDER!
+fetch_spigot_display_names: true
 
-`# Should MultiChat set the display name of users to be used in things like the tab list and /glist?`
-`set_display_name: true`
+# Should MultiChat set the display name of users to be used in things like the tab list and /glist?
+set_display_name: true
 
-`# Display name format`
-`# You can use %NAME% %NICK% %PREFIX% %SUFFIX%`
-`display_name_format: "%PREFIX%%NICK%%SUFFIX%"`
+# Display name format
+# You can use %NAME% %NICK% %PREFIX% %SUFFIX%
+display_name_format: "%PREFIX%%NICK%%SUFFIX%"
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                  Private Messaging                   | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                  Private Messaging                   | #
+# +------------------------------------------------------+ #
+############################################################
 
-`#############`
-`# PM MODULE #`
-`#############`
+#############
+# PM MODULE #
+#############
 
-`# Use private messaging?`
-`pm: true`
+# Use private messaging?
+pm: true
 
-`# Servers to exclude from private messaging`
-`# List like:`
-`# no_pm:`
-`# - Server1`
-`# - Server2`
-`# etc.`
+# Servers to exclude from private messaging
+# List like:
+# no_pm:
+# - Server1
+# - Server2
+# etc.
 
-`no_pm: []`
+no_pm: []
 
-`##############`
-`# PM FORMATS #`
-`##############`
+##############
+# PM FORMATS #
+##############
 
-`# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES`
-`# %MESSAGE% = The sent message`
-`# %NAME% = The name of the sender`
-`# %NAMET% = The name of the target player`
-`# %DISPLAYNAME% = The display name of the sender`
-`# %DISPLAYNAMET% = The display name of the target player`
-`# %PREFIX% = The prefix of the sender`
-`# %PREFIXT% = The prefix of the target`
-`# %SUFFIX% = The suffix of the sender`
-`# %SUFFIXT% = The suffix of the target`
-`# %NICK% = The nickname of the sender`
-`# %NICKT% = The nickname of the target`
-`# %SERVER% = The server of the sender`
-`# %SERVERT% = The server of the target player`
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %MESSAGE% = The sent message
+# %NAME% = The name of the sender
+# %NAMET% = The name of the target player
+# %DISPLAYNAME% = The display name of the sender
+# %DISPLAYNAMET% = The display name of the target player
+# %PREFIX% = The prefix of the sender
+# %PREFIXT% = The prefix of the target
+# %SUFFIX% = The suffix of the sender
+# %SUFFIXT% = The suffix of the target
+# %NICK% = The nickname of the sender
+# %NICKT% = The nickname of the target
+# %SERVER% = The server of the sender
+# %SERVERT% = The server of the target player
 
-`# Sending PM Format`
+# Sending PM Format
 
-`pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"`
+pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"
 
-`# Receving PM Format`
+# Receving PM Format
 
-`pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"`
+pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"
 
-`# SocialSpy Format`
+# SocialSpy Format
 
-`pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"`
+pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"
 
-`##############`
-`# PM ALIASES #`
-`##############`
+##############
+# PM ALIASES #
+##############
 
-`# The /msg command has the following aliases (other than /msg)`
-`msgcommand:`
-`- m`
-`- message`
-`- t`
-`- tell`
-`- w`
-`- whisper`
-`- chat`
-`- pm`
+# The /msg command has the following aliases (other than /msg)
+msgcommand:
+- m
+- message
+- t
+- tell
+- w
+- whisper
+- chat
+- pm
 
-`# The /r command has the following aliases (other than /r)`
-`rcommand:`
-`- reply`
-`- respond`
+# The /r command has the following aliases (other than /r)
+rcommand:
+- reply
+- respond
 
-`# The /socialspy command has the following aliases (other than /socialspy)`
-`socialspycommand:`
-`- spy`
-`- sspy`
+# The /socialspy command has the following aliases (other than /socialspy)
+socialspycommand:
+- spy
+- sspy
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                     Global Chat                      | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                     Global Chat                      | #
+# +------------------------------------------------------+ #
+############################################################
 
-`######################`
-`# Global Chat Module #`
-`######################`
+######################
+# Global Chat Module #
+######################
 
-`# Use global public chat?`
-`global: true`
+# Use global public chat?
+global: true
 
-`# Servers to exclude from global chat`
-`# List like:`
-`# no_global:`
-`# - Server1`
-`# - Server2`
-`# etc.`
+# Servers to exclude from global chat
+# List like:
+# no_global:
+# - Server1
+# - Server2
+# etc.
 
-`no_global: []`
+no_global: []
 
-`#######################`
-`# Global Chat Formats #`
-`#######################`
+#######################
+# Global Chat Formats #
+#######################
 
-`# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES`
-`# %NAME% = The name of the sender`
-`# %DISPLAYNAME% = The display name of the sender`
-`# %PREFIX% = The prefix of the sender`
-`# %SUFFIX% = The suffix of the sender`
-`# %NICK% = The nickname of the sender`
-`# %SERVER% = The server of the sender`
-`# %MODE% = The chat mode of the player, "Global" or "Local", %M% will do "G" or "L"`
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %NAME% = The name of the sender
+# %DISPLAYNAME% = The display name of the sender
+# %PREFIX% = The prefix of the sender
+# %SUFFIX% = The suffix of the sender
+# %NICK% = The nickname of the sender
+# %SERVER% = The server of the sender
+# %MODE% = The chat mode of the player, "Global" or "Local", %M% will do "G" or "L"
 
-`# Global Chat Format`
-`# Will display as [FORMAT] [MESSAGE]`
+# Global Chat Format
+# Will display as [FORMAT] [MESSAGE]
 
-`globalformat: "&f%DISPLAYNAME%&f: "`
+globalformat: "&f%DISPLAYNAME%&f: "
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                     Group Chats                      | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                     Group Chats                      | #
+# +------------------------------------------------------+ #
+############################################################
 
-`######################`
-`# Group Chat Formats #`
-`######################`
+######################
+# Group Chat Formats #
+######################
 
-`# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES`
-`# %NAME% = The name of the sender`
-`# %MESSAGE% = The sent message`
-`# %CC% = The chat color set by players`
-`# %NC% = The name color set by players`
-`# %GROUPNAME% = Name of the group chat`
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %NAME% = The name of the sender
+# %MESSAGE% = The sent message
+# %CC% = The chat color set by players
+# %NC% = The name color set by players
+# %GROUPNAME% = Name of the group chat
 
-`groupchat:`
-    `format: "%CC%(%NC%%GROUPNAME%%CC%)(%NC%%NAME%%CC%) %MESSAGE%"`
-    `ccdefault: "a"`
-    `ncdefault: "f"`
+groupchat:
+    format: "%CC%(%NC%%GROUPNAME%%CC%)(%NC%%NAME%%CC%) %MESSAGE%"
+    ccdefault: "a"
+    ncdefault: "f"
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                     Staff Chats                      | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                     Staff Chats                      | #
+# +------------------------------------------------------+ #
+############################################################
 
-`######################`
-`# Staff Chat Formats #`
-`######################`
+######################
+# Staff Chat Formats #
+######################
 
-`# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES`
-`# %NAME% = The name of the sender`
-`# %DISPLAYNAME% = The display name of the sender`
-`# %SERVER% = The server of the sender`
-`# %MESSAGE% = The sent message`
-`# %CC% = The chat color set by players`
-`# %NC% = The name color set by players`
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %NAME% = The name of the sender
+# %DISPLAYNAME% = The display name of the sender
+# %SERVER% = The server of the sender
+# %MESSAGE% = The sent message
+# %CC% = The chat color set by players
+# %NC% = The name color set by players
 
-`modchat:`
-    `format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"`
-    `ccdefault: "b"`
-    `ncdefault: "d"`
+modchat:
+    format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
+    ccdefault: "b"
+    ncdefault: "d"
 
-`adminchat:`
-    `format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"`
-    `ccdefault: "d"`
-    `ncdefault: "b"`
+adminchat:
+    format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
+    ccdefault: "d"
+    ncdefault: "b"
 
-`############################################################`
-`# +------------------------------------------------------+ #`
-`# |                        Other                         | #`
-`# +------------------------------------------------------+ #`
-`############################################################`
+############################################################
+# +------------------------------------------------------+ #
+# |                        Other                         | #
+# +------------------------------------------------------+ #
+############################################################
 
-`# Set to false to disable the '/staff' staff list command`
-`staff_list: true`
+# Set to false to disable the '/staff' staff list command
+staff_list: true
 
-`# MultiChat bypass command aliases (other than /multichatbypass)`
-`multichatbypasscommand:`
-`- mcb`
-`- bypass`
+# MultiChat bypass command aliases (other than /multichatbypass)
+multichatbypasscommand:
+- mcb
+- bypass
+```
 
 
 Most of the file is fairly self explanatory but I will explain each item in the YML file nonetheless.
