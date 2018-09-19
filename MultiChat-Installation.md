@@ -1,18 +1,15 @@
-Installing MultiChat is nearly as simple as dropping the plugin.jar file in your plugins folder.
+MultiChat is designed to work as soon as you start up your server. It is as simple as dropping the jar into your plugins folders, but here is a list to make sure your installation goes smoothly!
 
-Here is how to go about it:
+1. Firstly, download the latest version of MultiChat from the Spigot website: [CLICK HERE](https://www.spigotmc.org/resources/multichat.26204/)
 
-1. Firstly, go to the following link: [CLICK HERE](https://www.spigotmc.org/resources/multichat.26204/) To download the latest version of MultiChat.
+2. Once downloaded, place the jar file in your **PROXY** plugins folder. This is the folder called "plugins" that is in the same directory as your 'Bungeecord.jar' or 'Waterfall.jar' file.
 
-2. Once downloaded, place the downloaded JAR file in your **BUNGEECORD** plugins folder. This is the folder called "plugins" that is in the same directory as your "BungeeCord.Jar" file.
+3. To unlock all the features MultiChat has on offer, you should also place the downloaded jar file into your Spigot, Bukkit, Paper or Sponge plugins folders. This is the folder called "plugins" in the same directory as your 'Spigot.jar', 'CraftBukkit.jar', 'SpongeForge.jar', 'SpongeVanilla.jar' or 'PaperClip.jar' file depending on what software you use. Installing MultiChat on your individual local servers allows the plugin to fetch information such as prefixes, nicknames etc. It also allows MultiChat to execute commands triggered by chat rules or anti-spam activating.
 
-3. If you plan on using the features of MultiChat that fetch player's display names your individual spigot/sponge servers, then you also need to place the same downloaded JAR file in all of your spigot/sponge server's plugin folders. For spigot navigate to where you have your "Spigot.Jar" file, and then place MultiChat into the 'plugins folder'. _NOTE: You will want to use the fetching display names feature if you use a plugin such as Essentials, Vault, PEX, GroupManager etc. to set your players prefixes/display names. If you use a bungeecord plugin to manage players prefixes/displaynames across your entire network then it is not needed to use the fetching display names feature and you will not need to place MultiChat in your spigot servers plugins folder._
+4. If you wish for MultiChat to get the prefixes and suffixes from your local servers*, then you need to make sure you have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed. (_*If you use Sponge, this step is not required_) Using Vault allows MultiChat to fetch prefixes/suffixes from LuckPerms, GroupManager, PEX and many more Spigot plugins.
 
-_**IF YOU WISH TO FETCH ANY DISPLAY NAMES FROM SPIGOT PLUGINS SUCH AS PEX, LUCKPERMS, GROUP MANAGER etc. YOU MUST NOW USE VAULT. PLEASE INSTALL THE LATEST VERSION FROM THE SPIGOT WEBSITE (Just search "Spigot Vault")**_
-_NOTE THIS IS NOT REQUIRED FOR SPONGE!_
+5. Start up (or re-start) your BungeeCord server and any Spigot/Bukkit/Paper/Sponge servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
 
-4. Re-Start your BungeeCord server and any Spigot servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
+6. You should see a message in the start-up log indicating MultiChat has been loaded on BungeeCord/Waterfall, and that MultiChatBridge has been loaded on Spigot/Bukkit/Paper/Sponge.
 
-5. You should see a message somewhere that indicates MultiChat has been loaded on the BungeeCord console, and that MultiChatBridge has been loaded on the Spigot console (if you installed it there too).
-
-6. Done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it!
+7. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
