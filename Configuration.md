@@ -1,5 +1,3 @@
-# General
-
 MultiChat v1.6 has FOUR configuration files that allow you to manage different aspects of the plugin.
 
 1. config.yml - Most plugin settings can be found here, including: display name options, global chat settings, private messaging, staff chats, group chats.
@@ -7,7 +5,7 @@ MultiChat v1.6 has FOUR configuration files that allow you to manage different a
 3. chatcontrol.yml - Contains the config options for the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
 4. messages.yml - Allows you to change, customise or translate EVERY message in the plugin.
 
-# CONFIG.YML
+##  CONFIG.YML
 
 After you have completed the installation of MultiChat, then it is time to configure it to your needs and tailor the features to fit YOUR server!
 
