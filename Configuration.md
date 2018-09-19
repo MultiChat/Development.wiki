@@ -55,12 +55,15 @@ This option determines if MultiChat should fetch information like prefixes, suff
 ```yaml
 # Should MultiChat set the display name of users to be used in things like the tab list and /glist?
 set_display_name: true
+```
+If this option is set to true, then MultiChat will set the display name of users on both BungeeCord and spigot. This means that the MultiChat display name can be used in tab lists, /glist, and many other places! If you don't want MultiChat to be in charge of setting display names because you have another plugin to do so, then just set this option to false.
 
+```yaml
 # Display name format
 # You can use %NAME% %NICK% %PREFIX% %SUFFIX%
 display_name_format: "%PREFIX%%NICK%%SUFFIX%"
 ```
-
+This is the format that MultiChat uses to set the display name if the above config option is set to true. This allows you to customise what details show up in the tab list etc. For example, if you didnt want the display name shown in tab lists to show the players prefix, just their nickname, then you can set the display name format to '%NICK%'.
 
 ```yaml
 ############################################################
