@@ -5,11 +5,11 @@ MultiChat v1.6 has FOUR configuration files that allow you to manage different a
 3. chatcontrol.yml - Contains the config options for the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
 4. messages.yml - Allows you to change, customise or translate EVERY message in the plugin.
 
+These files are all found in the PROXY plugins folder (This is the plugins folder in the same directory as your Bungeecord.jar or Waterfall.jar file). Simply navigate to /plugins/MultiChat/
+
+All these config files use the YAML format. **This means you should take extra care when editing them!** If you incorrectly add an extra space, or delete a single "quotation mark", then you could stop the entire plugin from working correctly! Also make sure that you DO NOT use tabs in the file. Only spaces work correctly with YAML. To be on the safe side, you can use an online resource like [this one](http://yaml-online-parser.appspot.com/) to check your YAML file for syntax errors.
+
 ##  CONFIG.YML
-
-After you have completed the installation of MultiChat, then it is time to configure it to your needs and tailor the features to fit YOUR server!
-
-To find MultiChat's configuration file you need to navigate to your BUNGEECORD plugins folder, and then inside of this, the folder called 'MultiChat'. Inside this folder you will see a file called 'Config.YML'. Opening it should present you with a YAML file. Please be careful when editing this file, TABS WILL NOT WORK, you must use spaces only!
 
 Most of the file is fairly self explanatory but I will explain each item in the YML file nonetheless.
 
