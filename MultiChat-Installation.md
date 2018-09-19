@@ -8,8 +8,8 @@ MultiChat is designed to work as soon as you start up your server. It is as simp
 
 4. If you wish for MultiChat to get the prefixes and suffixes from your local servers*, then you need to make sure you have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed. (_*If you use Sponge, this step is not required_) Using Vault allows MultiChat to fetch prefixes/suffixes from LuckPerms, GroupManager, PEX and many more Spigot plugins.
 
-5. Start up (or re-start) your BungeeCord server and any Spigot/Bukkit/Paper/Sponge servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
+5. Start up (or re-start) your Bungeecord/Waterfall server and any Spigot/Bukkit/Paper/Sponge servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
 
-6. You should see a message in the start-up log indicating MultiChat has been loaded on BungeeCord/Waterfall, and that MultiChatBridge has been loaded on Spigot/Bukkit/Paper/Sponge.
+6. You should see a message in the start-up log indicating MultiChat has been loaded on Bungeecord/Waterfall, and that MultiChatBridge has been loaded on Spigot/Bukkit/Paper/Sponge.
 
 7. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
