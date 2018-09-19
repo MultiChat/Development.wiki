@@ -1,3 +1,14 @@
+# General
+
+MultiChat v1.6 has FOUR configuration files that allow you to manage different aspects of the plugin.
+
+1. config.yml - Most plugin settings can be found here, including: display name options, global chat settings, private messaging, staff chats, group chats.
+2. joinmessages.yml - Used to control the join/quit messages feature of the plugin.
+3. chatcontrol.yml - Contains the config options for the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
+4. messages.yml - Allows you to change, customise or translate EVERY message in the plugin.
+
+# CONFIG.YML
+
 After you have completed the installation of MultiChat, then it is time to configure it to your needs and tailor the features to fit YOUR server!
 
 To find MultiChat's configuration file you need to navigate to your BUNGEECORD plugins folder, and then inside of this, the folder called 'MultiChat'. Inside this folder you will see a file called 'Config.YML'. Opening it should present you with a YAML file. Please be careful when editing this file, TABS WILL NOT WORK, you must use spaces only!
