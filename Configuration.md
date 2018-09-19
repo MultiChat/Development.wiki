@@ -78,6 +78,10 @@ This is the format that MultiChat uses to set the display name if the above conf
 
 # Use private messaging?
 pm: true
+```
+Should the MultiChat private messaging system be enabled? If you don't want to use global /msg commands and have another plugin dealing with this, then just set the option to false.
+
+```yaml
 
 # Servers to exclude from private messaging
 # List like:
@@ -87,7 +91,10 @@ pm: true
 # etc.
 
 no_pm: []
+```
+If you want some servers to not have access to the private messaging system, then list them here!
 
+```yaml
 ##############
 # PM FORMATS #
 ##############
@@ -110,14 +117,26 @@ no_pm: []
 # Sending PM Format
 
 pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"
+```
+This is the message displayed to someone when they send a private message
+
+```yaml
 
 # Receving PM Format
 
 pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"
+```
+This is the message displayed to someone when they receive a private message
+
+```yaml
 
 # SocialSpy Format
 
 pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"
+```
+This is the message displayed to anyone with social spy enabled when a private message is sent.
+
+```yaml
 
 ##############
 # PM ALIASES #
