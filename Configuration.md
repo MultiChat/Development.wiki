@@ -11,6 +11,8 @@ All these config files use the YAML format. **This means you should take extra c
 
 ##  CONFIG.YML
 
+Most of the file is pretty self explanatory, but I will go through each part of it anyway!
+
 ```yaml
 ############################################################
 # +------------------------------------------------------+ #
@@ -24,7 +26,10 @@ All these config files use the YAML format. **This means you should take extra c
 #  DON'T EDIT  #
 version: "1.6" #
 ################
+```
+This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
 
+```yaml
 # 1. General
 # 2. Private Messaging
 # 3. Global Chat
