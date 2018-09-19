@@ -2,7 +2,7 @@ MultiChat is designed to work as soon as you start up your server. It is as simp
 
 1. Firstly, download the latest version of MultiChat from the Spigot website: [CLICK HERE](https://www.spigotmc.org/resources/multichat.26204/)
 
-2. Once downloaded, place the jar file in your **PROXY** plugins folder. This is the folder called "plugins" that is in the same directory as your 'Bungeecord.jar' or 'Waterfall.jar' file.
+2. Once downloaded, place the jar file in your **PROXY** (Bungeecord/Waterfall) plugins folder. This is the folder called "plugins" that is in the same directory as your 'Bungeecord.jar' or 'Waterfall.jar' file.
 
 3. To unlock all the features MultiChat has on offer, you should also place the downloaded jar file into your Spigot, Bukkit, Paper or Sponge plugins folders. This is the folder called "plugins" in the same directory as your 'Spigot.jar', 'CraftBukkit.jar', 'SpongeForge.jar', 'SpongeVanilla.jar' or 'PaperClip.jar' file depending on what software you use. Installing MultiChat on your individual local servers allows the plugin to fetch information such as prefixes, nicknames etc. It also allows MultiChat to execute commands triggered by chat rules or anti-spam activating.
 
