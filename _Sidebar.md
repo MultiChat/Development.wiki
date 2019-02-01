@@ -1,9 +1,9 @@
 ## Navigation
 
-* [Home](https://github.com/MultiChat/Development/wiki)
-* [Why MultiChat?](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
-* [Installing MultiChat](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
-* [Configuration](https://github.com/MultiChat/Development/wiki/Configuration)
+* [**Home**](https://github.com/MultiChat/Development/wiki)
+* [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
+* [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
+* [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
   * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
 
 ### Modules
