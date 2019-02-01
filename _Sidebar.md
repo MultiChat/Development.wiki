@@ -12,5 +12,5 @@
 
 ### Modules
 
-* StaffChat
+_coming soon..._
 
