@@ -1,4 +1,4 @@
-## Bungeecord Permissions
+## BUNGEECORD
 
 MultiChat requires many BungeeCord permissions to be given to your players in order for them to use the plugin. This lets you have absolute control over what they can and cannot do.
 
@@ -26,9 +26,9 @@ I've sectioned off the permissions between "player permissions", "staff permissi
     multichat.chat.always (Bypass frozen chat)
     multichat.staff (Appear in the /staff list and receive /helpme notifications)
     multichat.staff.silentjoin (Join and quit the network silently, a message will be displayed to anyone else with the permission)
-    multichat.chat.clear.all
-    multichat.chat.clear.global
-    multichat.chat.clear.server
+    multichat.chat.clear.all (Clear chat from all servers)
+    multichat.chat.clear.global (Clear global chat)
+    multichat.chat.clear.server (Clear chat of the current server)
     multichat.announce (Add, remove, list, start and stop announcements)
     multichat.bulletin (Use all bulletin commands)
     multichat.cast.<CAST NAME> (Use the specified cast (custom broadcast))
@@ -44,16 +44,27 @@ I've sectioned off the permissions between "player permissions", "staff permissi
     multichat.staff.admin (Use /ac and /acc)
     multichat.admin (Use /multichat and all sub commands including save and reload)
     multichat.staff.spy.bypass (Any conversation involving you will not show up in social spy, EXCEPT ON CONSOLE!)
+    multichat.execute (Allows the player to use the multichat execute command)
 
 ***
 
-## Spigot Permissions (For MultiChatBridge)
+## SPIGOT (MultiChatBridge)
 
+    multichatbridge.nick.self (Ability to set a nickname for yourself)
+    multichatbridge.nick.others (Allows player to nickname any players)
     multichatbridge.nick.format (Ability to use format codes in nicknames)
     multichatbridge.nick.anylength (Allows nickname longer than 20 characters)
+    multichatbridge.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
+    multichatbridge.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
+    multichatbridge.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
+    multichatbridge.nick.anylength (Allows nickname longer than 20 characters)
+    multichatbridge.realname (Allows player to use the /realname command)
+    multichatbridge.realname.partial (Allows partial nicknames to be found for a /realname query)
+    multichatbridge.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
 
 ***
 
-## Sponge Permissions (For MultiChatSponge)
+## SPONGE (MultiChatSponge)
 
-
+    multichatsponge.nick.self
+    multichatsponge.nick.others
