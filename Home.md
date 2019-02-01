@@ -22,9 +22,3 @@ This wiki is separated into the following sections:
 10. [Announcements and Bulletins](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 11. [Custom Broadcasts](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
 12. [Permissions](https://github.com/MultiChat/Development/wiki/Permissions)
-
-***
-
-The latest release of the plugin can be downloaded from the following location:
-
-[MULTICHAT SPIGOT THREAD](https://www.spigotmc.org/resources/multichat.26204/)
