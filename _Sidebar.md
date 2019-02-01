@@ -2,7 +2,7 @@
 
 * Home
 * Why MultiChat?
-
-### Installation
-
 * Installing MultiChat
+
+### Configuration
+
