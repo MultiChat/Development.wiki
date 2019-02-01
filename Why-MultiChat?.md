@@ -16,8 +16,10 @@
 
 ## If you don't currently use BungeeCord
 
-Have a server setup using a chat plugin like EssentialsChat? Have minigames hosted in different worlds which can lag your server? Want a way to have more flexibility on what plugins are available where?
+* Have a server setup using a chat plugin like EssentialsChat?
+* Have minigames hosted in different worlds which can lag your server?
+* Want a way to have more flexibility on what plugins are available where?
 
-If you answered yes to any of the above questions, then you might want to look at a BungeeCord network.
+**If you answered yes to any of the above questions, then you might want to look at a BungeeCord network.**
 
-MultiChat makes swapping to a bungeecord network easy by providing network-wide replacements for commands in plugins such as EssentialsChat.
+_**MultiChat makes swapping to a bungeecord network easy by providing network-wide replacements for commands in plugins such as EssentialsChat.**_
