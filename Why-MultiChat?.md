@@ -3,6 +3,8 @@
 * MultiChat can pull players prefixes from **LuckPerms**, **PEX**, **GroupManager** and any plugin that uses **Vault**
 * MultiChat has a huge **range of config options** and **entirely customisable messages**
 
+***
+
 ## If you already run a BungeeCord network
 
 * You may wish that your players could communicate with each other across servers?
