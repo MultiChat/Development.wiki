@@ -1,4 +1,6 @@
-MultiChat is designed to work as soon as you start up your server. It is as simple as dropping the jar into your plugins folders, but here is a list to make sure your installation goes smoothly!
+**MultiChat works straight out of the box.**
+
+It is as simple as putting the MultiChat jar in your proxy's plugin folder, as well as your local servers' plugins folders. However, here are some more detailed steps to make the process as easy as possible:
 
 1. Firstly, download the latest version of MultiChat from the Spigot website: [CLICK HERE](https://www.spigotmc.org/resources/multichat.26204/)
 
