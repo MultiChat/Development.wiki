@@ -133,12 +133,16 @@ Use this setting to enable/disable the private messaging toggle feature. This ca
 # %NICKT% = The nickname of the target
 # %SERVER% = The server of the sender
 # %SERVERT% = The server of the target player
+# %WORLD% = The world of the sender
+# %WORLDT% = The world of the target player
 
 # Sending PM Format
 
 pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"
 ```
 This is the message displayed to someone when they send a private message
+
+***
 
 ```yaml
 
@@ -148,6 +152,8 @@ pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"
 ```
 This is the message displayed to someone when they receive a private message
 
+***
+
 ```yaml
 
 # SocialSpy Format
@@ -155,6 +161,8 @@ This is the message displayed to someone when they receive a private message
 pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"
 ```
 This is the message displayed to anyone with social spy enabled when a private message is sent.
+
+***
 
 ```yaml
 
