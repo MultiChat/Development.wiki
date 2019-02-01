@@ -1,0 +1,2 @@
+# About
+* Why MultiChat
