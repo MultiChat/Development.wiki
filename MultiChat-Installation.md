@@ -6,7 +6,9 @@ Simply drop the multichat.jar file in the plugins folder of your proxy and local
 
 1. Download the latest version of MultiChat from [spigotmc.org](https://www.spigotmc.org/resources/multichat.26204/)
 2. Place the downloaded jar file in your _**Proxy**_ plugins folder. This is the folder called `plugins` that is in the same directory as `bungeecord.jar` or `waterfall.jar`.
-3. Place the downloaded jar file in your _**Spigot**_, _**Bukkit**_, _**Paper**_ or _**Sponge**_ plugins folders. This is the folder called `plugins` in the same directory as `spigot.jar`, `craftbukkit.jar`, `spongeforge.jar`, `spongevanilla.jar` or `paperclip.jar` depending on what software you use. Installing MultiChat on your individual local servers allows the plugin to fetch information such as prefixes, nicknames etc. It also allows MultiChat to execute commands triggered by chat rules or anti-spam activating.
+3. Place the downloaded jar file in your _**Spigot**_, _**Bukkit**_, _**Paper**_ or _**Sponge**_ plugins folders. This is the folder called `plugins` in the same directory as `spigot.jar`, `craftbukkit.jar`, `spongeforge.jar`, `spongevanilla.jar` or `paperclip.jar` depending on what software you use.
+
+_Installing MultiChat on your individual local servers allows the plugin to fetch information such as prefixes, nicknames etc. It also allows MultiChat to execute commands triggered by chat rules or anti-spam activating._
 
 4. If you wish for MultiChat to get the prefixes and suffixes from your local servers*, then you need to make sure you have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed. (_*If you use Sponge, this step is not required_) Using Vault allows MultiChat to fetch prefixes/suffixes from LuckPerms, GroupManager, PEX and many more Spigot plugins.
 
