@@ -1,3 +1,11 @@
+I'll let our reviews do the talking...
+
+![review1](https://i.imgur.com/3z9kv8c.png)
+![review2](https://i.imgur.com/eQf6KlK.png)
+![review3](https://i.imgur.com/WgJ3qkd.png)
+![review4](https://i.imgur.com/mcreCfJ.png)
+![review5](https://i.imgur.com/eF9S0KZ.png)
+
 * MultiChat is rated 5 stars on [spigotmc.org](https://www.spigotmc.org/resources/multichat.26204/)
 * MultiChat is compatible with **BungeeCord**, **Waterfall**, **Spigot**, **Paper**, **Bukkit** and **Sponge**
 * MultiChat can pull players prefixes from **LuckPerms**, **PEX**, **GroupManager** and any plugin that uses **Vault**
