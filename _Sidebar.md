@@ -1,2 +1,4 @@
-## About
-* Why MultiChat
+## Navigation
+
+* Home
+* Why MultiChat?
