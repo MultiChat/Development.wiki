@@ -29,6 +29,8 @@ version: "1.6.2" #
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
 
+***
+
 ```yaml
 # 1. General
 # 2. Private Messaging
@@ -52,11 +54,15 @@ fetch_spigot_display_names: true
 ```
 This option determines if MultiChat should fetch information like prefixes, suffixes and nicknames from your local spigot/bukkit/sponge servers. If you use plugins like LuckPerms, PEX, GroupManager or anything that uses Vault, then this must be set to true for your prefixes to work! If you don't use any plugin on your local servers, and are one of the people that manages prefixes through some bungeecord plugin (which is very very unusual!), then you should set this instead to false.
 
+***
+
 ```yaml
 # Should MultiChat set the display name of users to be used in things like the tab list and /glist?
 set_display_name: true
 ```
 If this option is set to true, then MultiChat will set the display name of users on both BungeeCord and spigot. This means that the MultiChat display name can be used in tab lists, /glist, and many other places! If you don't want MultiChat to be in charge of setting display names because you have another plugin to do so, then just set this option to false.
+
+***
 
 ```yaml
 # Display name format
@@ -64,6 +70,8 @@ If this option is set to true, then MultiChat will set the display name of users
 display_name_format: "%PREFIX%%NICK%%SUFFIX%"
 ```
 This is the format that MultiChat uses to set the display name if the above config option is set to true. This allows you to customise what details show up in the tab list etc. For example, if you didnt want the display name shown in tab lists to show the players prefix, just their nickname, then you can set the display name format to '%NICK%'.
+
+***
 
 ```yaml
 ############################################################
@@ -81,6 +89,8 @@ pm: true
 ```
 Should the MultiChat private messaging system be enabled? If you don't want to use global /msg commands and have another plugin dealing with this, then just set the option to false.
 
+***
+
 ```yaml
 
 # Servers to exclude from private messaging
@@ -94,11 +104,15 @@ no_pm: []
 ```
 If you want some servers to not have access to the private messaging system, then list them here!
 
+***
+
 ```yaml
 # Allow players to toggle PMs by just typing /msg <playername>
-toggle_pm: false
+toggle_pm: true
 ```
-Use this setting to disable the private messaging toggle feature. This causes an issue with some muting plugins where players are still able to communicate when muted.
+Use this setting to enable/disable the private messaging toggle feature. This causes an issue with some muting plugins where players are still able to communicate when muted.
+
+***
 
 ```yaml
 ##############
