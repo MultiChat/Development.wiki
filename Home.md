@@ -2,15 +2,11 @@
 
 Welcome to the official documentation for the BungeeCord MultiChat plugin by Revilo410.
 
-**_PLEASE NOTE THIS WIKI IS PENDING UPDATES FOR THE 1.6 VERSION. FOR INFORMATION ABOUT 1.6 IN THE MEAN TIME PLEASE SEE [THIS POST](https://www.spigotmc.org/resources/multichat.26204/update?update=244673)_**
-
 In this documentation you will find all the information you need to install, configure and use MultiChat on your proxy network.
 
 CURRENT RELEASED VERSION: 1.6.2 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
 
-
 ***
-
 
 This wiki is separated into the following sections:
 
@@ -27,9 +23,7 @@ This wiki is separated into the following sections:
 11. [Custom Broadcasts](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
 12. [Permissions](https://github.com/MultiChat/Development/wiki/Permissions)
 
-
 ***
-
 
 The latest release of the plugin can be downloaded from the following location:
 
