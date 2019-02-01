@@ -66,5 +66,5 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ## SPONGE (MultiChatSponge)
 
-    multichatsponge.nick.self
-    multichatsponge.nick.others
+    multichatsponge.nick.self (Ability to set a nickname for yourself)
+    multichatsponge.nick.others (Allows player to nickname any players)
