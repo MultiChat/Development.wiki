@@ -6,7 +6,7 @@ Welcome to the official documentation for the BungeeCord MultiChat plugin by Rev
 
 In this documentation you will find all the information you need to install, configure and use MultiChat on your proxy network.
 
-CURRENT RELEASED VERSION: 1.6 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
+CURRENT RELEASED VERSION: 1.6.2 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
 
 
 ***
@@ -26,7 +26,6 @@ This wiki is separated into the following sections:
 10. [Announcements and Bulletins](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 11. [Custom Broadcasts](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
 12. [Permissions](https://github.com/MultiChat/Development/wiki/Permissions)
-13. [Spigot Sponge Local Permissions](https://github.com/MultiChat/Development/wiki/Spigot-Sponge-Local-Permissions)
 
 
 ***
