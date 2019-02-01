@@ -1,10 +1,12 @@
 ![Banner](https://i58.servimg.com/u/f58/17/28/12/77/banner10.png)
 
-Welcome to the official documentation for the BungeeCord MultiChat plugin by Revilo410.
+Welcome to the official documentation of MultiChat by Revilo410.
 
-In this documentation you will find all the information you need to install, configure and use MultiChat on your proxy network.
+Here you will find all the information you need to install, configure and use MultiChat on your proxy network.
 
-CURRENT RELEASED VERSION: 1.6.2 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
+CURRENT VERSION: 1.6.2 ( [LATEST RELEASE DOWNLOAD PAGE](https://www.spigotmc.org/resources/multichat.26204/) )
+
+IN DEVELOPMENT: 1.7
 
 ***
 
