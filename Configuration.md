@@ -1,9 +1,9 @@
 There are FOUR configuration files that allow you to manage different aspects of the plugin:
 
-1. `config.yml` - Most plugin settings can be found here, including: display name options, global chat settings, private messaging, staff chats, group chats.
-2. `joinmessages.yml` - Used to control the join/quit messages feature of the plugin.
-3. `chatcontrol.yml` - Contains the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
-4. `messages.yml` - Allows you to change, customise or translate EVERY message in the plugin.
+1. `config.yml` - Most plugin settings can be found here
+2. `joinmessages.yml` - Used to control join/quit messages
+3. `chatcontrol.yml` - Contains the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings
+4. `messages.yml` - Allows you to change, customise or translate EVERY message in the plugin
 
 These files are all found in the _**Proxy**_ plugins folder (This is the `plugins` folder in the same directory as your Bungeecord.jar or Waterfall.jar file). Simply navigate to `/plugins/MultiChat/`
 
