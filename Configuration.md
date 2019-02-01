@@ -350,7 +350,7 @@ multichatexecutecommand:
 - gexe
 - gcommand
 ```
-Allows you to set the command aliases for the multichatbypass command. Useful for giving it a more memorable name, or if you have a conflict between plugins.
+Allows you to set the command aliases for the multichatexecute command. Useful for giving it a more memorable name, or if you have a conflict between plugins.
 
 ***
 
