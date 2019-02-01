@@ -9,9 +9,9 @@ These files are all found in the _**Proxy**_ plugins folder (This is the `plugin
 
 All these config files use the YAML format. **This means you should take extra care when editing them!** If you incorrectly add an extra space, or delete a single _"quotation mark"_, then you could stop the entire plugin from working correctly. Also make sure that you **DO NOT use tabs** in the file. Only spaces work correctly with YAML. To be on the safe side, you can use an online resource like [this one](http://yaml-online-parser.appspot.com/) to check your YAML file for syntax errors.
 
-##  CONFIG.YML
+***
 
-Most of the file is pretty self explanatory, but I will go through each part of it anyway!
+##  CONFIG.YML
 
 ```yaml
 ############################################################
