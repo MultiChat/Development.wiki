@@ -20,6 +20,6 @@ Clicking the links below will take you to detailed guidance for each individual 
 
 ***
 
-You can load your config changes in game without restarting your server by using `/multichat reload`
+You can load config changes in game by using `/multichat reload`
 
 Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
