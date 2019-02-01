@@ -188,6 +188,12 @@ rcommand:
 socialspycommand:
 - spy
 - sspy
+```
+This section allows you to set command aliases for the messaging commands. This is useful if there are conflicts between command names on your server.
+
+***
+
+```yaml
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -201,6 +207,12 @@ socialspycommand:
 
 # Use global public chat?
 global: true
+```
+Should global chat be used on your servers? This makes chat messages synced across your network.
+
+***
+
+```yaml
 
 # Servers to exclude from global chat
 # List like:
@@ -210,6 +222,12 @@ global: true
 # etc.
 
 no_global: []
+```
+Servers listed here will not be a part of the global chat
+
+***
+
+```yaml
 
 #######################
 # Global Chat Formats #
@@ -222,12 +240,19 @@ no_global: []
 # %SUFFIX% = The suffix of the sender
 # %NICK% = The nickname of the sender
 # %SERVER% = The server of the sender
+# %WORLD% = The world of the sender
 # %MODE% = The chat mode of the player, "Global" or "Local", %M% will do "G" or "L"
 
 # Global Chat Format
 # Will display as [FORMAT] [MESSAGE]
 
 globalformat: "&f%DISPLAYNAME%&f: "
+```
+Allows you to set the chat format for global chat. This is how player's messages will be displayed.
+
+***
+
+```yaml
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -250,6 +275,12 @@ groupchat:
     format: "%CC%(%NC%%GROUPNAME%%CC%)(%NC%%NAME%%CC%) %MESSAGE%"
     ccdefault: "a"
     ncdefault: "f"
+```
+This section lets you control the format of the group chats in game. There are two customisable colours that can be set for a group chat. The CHAT COLOUR, and the NAME COLOUR. Players can control these in game using the /group color command. %CC% represents the colour code they have chosen for chat colour, and %NC% represents the colour code set for name colour. `ccdefault` is the default chat colour, and `ncdefault` is the default name colour. These settings use the standard Minecraft colour codes.
+
+***
+
+```yaml
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -265,6 +296,7 @@ groupchat:
 # %NAME% = The name of the sender
 # %DISPLAYNAME% = The display name of the sender
 # %SERVER% = The server of the sender
+# %WORLD% = The world of the sender
 # %MESSAGE% = The sent message
 # %CC% = The chat color set by players
 # %NC% = The name color set by players
@@ -278,6 +310,12 @@ adminchat:
     format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
     ccdefault: "d"
     ncdefault: "b"
+```
+This section lets you control the format of the staff chats in game. There are two customisable colours that can be set for staff chat. The CHAT COLOUR, and the NAME COLOUR. Players can control these in game using the /mcc (for mod chat) and /acc (for admin chat) commands. %CC% represents the colour code they have chosen for chat colour, and %NC% represents the colour code set for name colour. `ccdefault` is the default chat colour, and `ncdefault` is the default name colour. These settings use the standard Minecraft colour codes.
+
+***
+
+```yaml
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -287,169 +325,43 @@ adminchat:
 
 # Set to false to disable the '/staff' staff list command
 staff_list: true
+```
+Allows you to enable/disable the staff list command
+
+***
+
+```yaml
 
 # MultiChat bypass command aliases (other than /multichatbypass)
 multichatbypasscommand:
 - mcb
 - bypass
 ```
+Allows you to set the command aliases for the multichatbypass command. Useful for giving it a more memorable name, or if you have a conflict between plugins.
 
+***
 
-Most of the file is fairly self explanatory but I will explain each item in the YML file nonetheless.
+```yaml
+# MultiChat execute command aliases (other than /multichatexecute)
+multichatexecutecommand:
+- mcexecute
+- mce
+- gexecute
+- gexe
+- gcommand
+```
+Allows you to set the command aliases for the multichatbypass command. Useful for giving it a more memorable name, or if you have a conflict between plugins.
 
-`version: "1.3"`
+***
 
-This is the config version. The plugin uses this to determine if the config file is appropriate for the plugin version, editing this value can result in your file corrupting or the plugin not working so **DO NOT CHANGE IT**. The plugin will automatically update it on updates. Some updates you may be asked to delete your config to let the plugin create a new one.
+### NOTE:
 
-Immediately after this are the chat format settings to change how the plugin looks on the server:
-
-`pmout: "&6[&cYou &6-> &c%DISPLAYNAMET%&6] &f%MESSAGE%"`
-
-`pmin: "&6[&c%DISPLAYNAME% &6-> &cMe&6] &f%MESSAGE%"`
-
-`pmspy: "&8&l<< &f%NAME% &7-> &f%NAMET%&8: &7%MESSAGE% &8&l>>"`
-
-The first of these is for a private message being sent. The second for a private message being received. And the last for how social spy will appear to the server staff if they turn it on.
-
-You may use the following variables in these formats:
-
-%MESSAGE% = The sent message
-
-_%NAME% = The name of the sender_
-
-_%NAMET% = The name of the target player_
-
-_%DISPLAYNAME% = The display name of the sender_
-
-_%DISPLAYNAMET% = The display name of the target player_
-
-_%SERVER% = The server of the sender_
-
-_%SERVERT% = The server of the target player_
-
-You may also use the standard minecraft format codes using the '&' symbol in these formats.
-
-Next are the chat formats for the global chat:
-
-`globalformat: "&f%DISPLAYNAME%&f: "`
-
-If you have global chat enabled on your server then this is how the messages will be displayed. You can use the following variables in the chat format as well as the minecraft format codes:
-
-_%NAME% = The name of the sender_
-
-_%DISPLAYNAME% = The display name of the sender_
-
-_%SERVER% = The server of the sender_
-
-_%MODE% = The chat mode of the sender: Local or Global_
-
-_%M% = Shorthand chat mode of the sender: L or G_
-
-After this are the formats for the staff chats and group chats:
-
-    modchat:
-        format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
-        ccdefault: "b"
-        ncdefault: "d"
-    
-    adminchat:
-        format: "%CC%{%NC%%NAME%%CC%} %MESSAGE%"
-        ccdefault: "d"
-        ncdefault: "b"
-
-    groupchat:
-        format: "%CC%(%NC%%GROUPNAME%%CC%)(%NC%%NAME%%CC%) %MESSAGE%"
-        ccdefault: "a"
-        ncdefault: "f"
-
-'format:' is how the message will look, 'ccdefault' is the default colour for the chat part of the message, and 'ncdefault' is the default colour for the name part of the message. When using the mod and admin chats the staff can customize how it looks to them by setting a colour for the "name" and a colour for the "chat", this is self explanatory looking at the default format for these and by using the variables listed below. The commands will be explained in the command sections of this wiki, but the format is /mcc <chat color code> <name color code>, and /acc for admin chat. Group colours are changed with /group color <group name> <chat color code> <name color code>.
-
-_%NAME% = The name of the sender_
-
-_(%DISPLAYNAME% = The display name of the sender) **STAFF CHAT ONLY**_
-
-_(%SERVER% = The server of the sender) **STAFF CHAT ONLY**_
-
-_%MESSAGE% = The sent message_
-
-_%CC% = The chat color set by players_
-
-_%NC% = The name color set by players_
-
-_(%GROUPNAME% = Name of the group chat) **GROUP CHAT ONLY**_
-
-As always you can also use the standard minecraft color codes to hard code certain colors into the formats.
-
-The next section allows you to list command aliases for some commands. You must restart your server in order for these to work correctly:
-
-    #NOTE FOR COMMAND ALIASES TO TAKE EFFECT YOU MUST RESTART YOUR BUNGEECORD SERVER (/MULTICHAT RELOAD WONT WORK)
-    
-    #The /msg command has the following aliases (other than /msg)
-    msgcommand:
-    - m
-    - message
-    - t
-    - tell
-    - w
-    - whisper
-    - chat
-    - pm
-    
-    #The /r command has the following aliases (other than /r)
-    rcommand:
-    - reply
-    - respond
-    
-    #The /socialspy command has the following aliases (other than /socialspy)
-    socialspycommand:
-    - spy
-    - sspy
-
-The next option asks if you would like to fetch spigot display names.
-
-`fetch_spigot_display_names: true`
-
-This means, do you want MultiChat to use the display names for players that are handled by the individual servers on your network, not ones set by bungeecord. If you want to use Essentials, Vault, GroupManager, PEX, BPermissions etc. then you will want to set this setting to true. But if you want bungeecord to handle the setting of display names from a plugin such as BungeePerms then you will want to set this to false. This can be reloaded using /multichat reload but any display names already fetched will remain until another plugin sets them so it is best to restart your server.
-
-**PLEASE NOTE IF YOU DO WISH TO FETCH SPIGOT DISPLAY NAMES THEN YOU MUST ALSO PLACE YOUR MULTICHAT .JAR file in each individual spigot server's plugins folder.**
-
-Finally are the global chat and messaging options:
-
-    #Use global public chat?
-    global: true
-    
-    # Servers to exclude from global chat
-    # List like:
-    # no_global:
-    # - Server1
-    # - Server2
-    # etc.
-    
-    no_global: []
-    
-    #Use private messaging?
-    #(MUST REBOOT THE BUNGEECORD SERVER TO TAKE EFFECT)
-    pm: true
-    
-    # Servers to exclude from private messaging
-    # List like:
-    # no_pm:
-    # - Server1
-    # - Server2
-    # etc.
-    
-    no_pm: []
-
-Global chat means that all servers attatched to your bungeecord network will share the same chat stream so that players can communicate between servers. You can exclude servers from this global chat by listing their name. If I had 2 servers, lobby, smp and pvp, but I wanted pvp to have a separate chat stream then I would have my config as such:
+Global chat means that all servers attatched to your bungeecord network will share the same chat stream so that players can communicate between servers. You can exclude servers from this global chat by listing their name. If I had 3 servers, lobby, smp and pvp, but I wanted pvp to have a separate chat stream then I would have my config as such:
 
     global: true
     no_global:
     - pvp
 
-Private messaging commands are /msg, /r and /socialspy. If you wish to use private messaging then leave this option as true. If you want it to be disabled on some servers then you can list these servers as you would for global chat.
-
-And voila!
-
-You are all configured! Time to restart your server to apply all changes, or if not /multichat reload will apply most :)
+You can load your config changes in game without restarting your server by using `/multichat reload`
 
 Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
