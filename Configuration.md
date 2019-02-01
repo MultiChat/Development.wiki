@@ -14,6 +14,9 @@ All these config files use the YAML format. **This means you should take extra c
 Clicking the links below will take you to detailed guidance for each individual file:
 
 * [**config.yml**](https://github.com/MultiChat/Development/wiki/config.yml)
+* **joinmessages.yml** _coming soon_
+* **chatcontrol.yml** _coming soon_
+* **messages.yml** _coming soon_
 
 You can load your config changes in game without restarting your server by using `/multichat reload`
 
