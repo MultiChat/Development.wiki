@@ -1,13 +1,13 @@
-MultiChat v1.6 has FOUR configuration files that allow you to manage different aspects of the plugin.
+There are FOUR configuration files that allow you to manage different aspects of the plugin:
 
-1. config.yml - Most plugin settings can be found here, including: display name options, global chat settings, private messaging, staff chats, group chats.
-2. joinmessages.yml - Used to control the join/quit messages feature of the plugin.
-3. chatcontrol.yml - Contains the config options for the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
-4. messages.yml - Allows you to change, customise or translate EVERY message in the plugin.
+1. `config.yml` - Most plugin settings can be found here, including: display name options, global chat settings, private messaging, staff chats, group chats.
+2. `joinmessages.yml` - Used to control the join/quit messages feature of the plugin.
+3. `chatcontrol.yml` - Contains the regex (regular-expression) chat rules, anti-spam, and mute/ignore settings.
+4. `messages.yml` - Allows you to change, customise or translate EVERY message in the plugin.
 
-These files are all found in the PROXY plugins folder (This is the plugins folder in the same directory as your Bungeecord.jar or Waterfall.jar file). Simply navigate to /plugins/MultiChat/
+These files are all found in the _**Proxy**_ plugins folder (This is the `plugins` folder in the same directory as your Bungeecord.jar or Waterfall.jar file). Simply navigate to `/plugins/MultiChat/`
 
-All these config files use the YAML format. **This means you should take extra care when editing them!** If you incorrectly add an extra space, or delete a single "quotation mark", then you could stop the entire plugin from working correctly! Also make sure that you DO NOT use tabs in the file. Only spaces work correctly with YAML. To be on the safe side, you can use an online resource like [this one](http://yaml-online-parser.appspot.com/) to check your YAML file for syntax errors.
+All these config files use the YAML format. **This means you should take extra care when editing them!** If you incorrectly add an extra space, or delete a single _"quotation mark"_, then you could stop the entire plugin from working correctly. Also make sure that you **DO NOT use tabs** in the file. Only spaces work correctly with YAML. To be on the safe side, you can use an online resource like [this one](http://yaml-online-parser.appspot.com/) to check your YAML file for syntax errors.
 
 ##  CONFIG.YML
 
