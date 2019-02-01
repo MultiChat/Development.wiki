@@ -95,6 +95,12 @@ no_pm: []
 If you want some servers to not have access to the private messaging system, then list them here!
 
 ```yaml
+# Allow players to toggle PMs by just typing /msg <playername>
+toggle_pm: false
+```
+Use this setting to disable the private messaging toggle feature. This causes an issue with some muting plugins where players are still able to communicate when muted.
+
+```yaml
 ##############
 # PM FORMATS #
 ##############
