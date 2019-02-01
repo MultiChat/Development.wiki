@@ -1,4 +1,4 @@
-* MultiChat is one of the **top-rated** chat management systems for BungeeCord
+* MultiChat is rated 5 stars on [spigotmc.org](https://www.spigotmc.org/resources/multichat.26204/)
 * MultiChat is compatible with **BungeeCord**, **Waterfall**, **Spigot**, **Paper**, **Bukkit** and **Sponge**
 * MultiChat can pull players prefixes from **LuckPerms**, **PEX**, **GroupManager** and any plugin that uses **Vault**
 * MultiChat has a huge **range of config options** and **entirely customisable messages**
