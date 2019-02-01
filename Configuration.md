@@ -22,10 +22,10 @@ All these config files use the YAML format. **This means you should take extra c
 
 # By Revilo410
 
-################
-#  DON'T EDIT  #
-version: "1.6" #
-################
+##################
+#   DON'T EDIT   #
+version: "1.6.2" #
+##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
 
