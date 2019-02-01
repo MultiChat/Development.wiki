@@ -3,6 +3,9 @@
 * Home
 * Why MultiChat?
 * Installing MultiChat
+* Configuration
 
-### Configuration
+### Modules
+
+* StaffChat
 
