@@ -14,6 +14,4 @@ Simply drop the multichat.jar file in the plugins folder of your proxy and local
 
 5. Start your Bungeecord/Waterfall server and any Spigot/Bukkit/Paper/Sponge servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
 
-6. A message will display in the start-up log indicating MultiChat has been loaded on Bungeecord/Waterfall, and that MultiChatBridge has been loaded on Spigot/Bukkit/Paper/Sponge.
-
-7. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
+6. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
