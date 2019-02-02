@@ -15,7 +15,7 @@ Clicking the links below will take you to detailed guidance for each individual 
 
 * [**config.yml**](https://github.com/MultiChat/Development/wiki/config.yml)
 * [**joinmessages.yml**](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
-* **chatcontrol.yml** _coming soon_
+* [**chatcontrol.yml**](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
 * **messages.yml** _coming soon_
 
 ***
