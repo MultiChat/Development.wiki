@@ -8,6 +8,7 @@
 * [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
 * [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
   * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
+  * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 
 ### Modules
