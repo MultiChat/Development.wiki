@@ -10,6 +10,7 @@
   * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
   * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
   * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
+  * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 
 ### Modules
