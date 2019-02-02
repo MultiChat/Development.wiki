@@ -366,4 +366,4 @@ ignore_cannot_ignore_yourself: "&cYou cannot ignore yourself!"
 
 anti_spam_cooldown: "&cANTI-SPAM: Your messages have been blocked. You cannot chat for another %SPECIAL% seconds."
 ```
-These are all the messages sent by the plugin. You can customise there here!
+These are all the messages sent by the plugin. You can customise there here! The `%SPECIAL%` placeholder is used in some commands to specify specific values that will be put in before displaying. For example, it can be used to represent the name of a group chat, the name of a player, the time remaining before you can chat again etc.
