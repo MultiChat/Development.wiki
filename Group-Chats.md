@@ -36,17 +36,53 @@ Permission: `multichat.group`
 
 ***
 
-**`/group join <group name> [password]`**
+**`/group colour/color <group name> <chat colour code> <name colour code>`**
 
-Join an existing group chat with the specified name. If the chat is password protected then you will also need to provide the correct password.
+Set the colours of the specified group chat. This uses the same format as for the staff chats. However, unlike the mod and admin chat commands, the /group colour commands are specific to an entire group chat. If I created a group called TEST, and I changed the colours using /group color TEST 6 f, then this would display to all members in the group chat, not just yourself.
 
 Permission: `multichat.group`
 
 ***
 
-Unlike the mod chat and admin chat commands, the /group colour commands are specific to an entire group chat.
+**`/group transfer <group name> <player name>`**
 
-So if I created a group called TEST, and I changed the colours using /group color TEST 6 f, then this would display to all members in the group chat, not just yourself!
+Transfers ownership of your (informal) group chat to the specified player.
+
+Permission: `multichat.group`
+
+***
+
+**`/group transfer <group name> <player name>`**
+
+Transfers ownership of your (informal) group chat to the specified player.
+
+Permission: `multichat.group`
+
+***
+
+**`/group delete <group name>`**
+
+Deletes the specified group chat.
+
+Permission: `multichat.group`
+
+***
+
+**`/group list/members <group name>`**
+
+List all the members of a specified group.
+
+Permission: `multichat.group`
+
+***
+
+**`/gc <message>`**
+
+Send a message to your currently selected group chat.
+
+Permission: `multichat.group`
+
+***
 
 There are 2 kinds of group chats that players can create:
 
