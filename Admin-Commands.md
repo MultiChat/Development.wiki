@@ -52,6 +52,24 @@ Permission: `multichat.bypass`
 
 ***
 
+**`/multichatexecute`**
+
+This command allows you to execute commands across all of your servers. For example, if you want to kick everyone on your network, you can do `/mce kickall`. This will make all your server consoles execute the /kickall command.
+
+It is simple, but can be used for a few useful tasks.
+
+I have added some more powerful options to this command as well. For example, you can limit what servers the command executes on using regular expressions. Simply use the -s flag.
+
+`/mce -s minigames.* broadcast You are on a minigames server!` Will execute the broadcast command on all servers whose names start with "minigames".
+
+There is also a function to cause players to execute the command instead of the console. This is using the -p flag. Like the -s flag you provide it with a regex to decide what players will use the command. `/mce -p .* spawn` will cause all your players to execute the /spawn command.
+
+If you dont understand regular expressions (regex), just Google it!
+
+Permission: `multichat.execute`
+
+***
+
 **`/display <message>`**
 
 Will display the message to all players on the network. You may use any color or format codes in this message. It will default to just white text.
