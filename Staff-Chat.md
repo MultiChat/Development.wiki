@@ -10,7 +10,7 @@ for admin chat.
 
 Using just /ac or /mc on their own will toggle the chat until another chat is toggled or the same command is executed again to toggle it off.
 
-(Permissions: multichat.staff.mod and multichat.staff.admin)
+(Permissions: `multichat.staff.mod` and `multichat.staff.admin`)
 
 The format for these staff chats can be set in the configuration file. The default formats are shown below:
 
