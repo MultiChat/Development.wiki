@@ -14,7 +14,7 @@ You can prevent a player from being muted by using the `multichat.mute.bypass` p
 
 ## Ignore
 
-**`/ignore <player`**
+**`/ignore <player>`**
 
 MultiChat also provides a full fledged /ignore command to allow players to ignore each others messages with many config options! (See [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.ymlchatcontrol))
 
