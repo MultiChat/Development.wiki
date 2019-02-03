@@ -34,6 +34,14 @@ Permission: `multichat.admin`
 
 ***
 
+**`/multichat debug`**
+
+Turns on MultiChat's debug messages in the console logs. Useful for troubleshooting.
+
+Permission: `multichat.admin`
+
+***
+
 **`/display <message>`**
 
 Will display the message to all players on the network. You may use any color or format codes in this message. It will default to just white text.
