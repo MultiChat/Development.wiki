@@ -29,7 +29,7 @@ Here you will find all the information you need to install, configure and use Mu
 * [**HelpMe**](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
 * [**Announcements**](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 * [**Custom Broadcasts**](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
-* **Chat Control**
+* [**Chat Control**](https://github.com/MultiChat/Development/wiki/Chat-Control)
 * [**Local Nicknames**](https://github.com/MultiChat/Development/wiki/Local-Nicknames)
 
 ***
