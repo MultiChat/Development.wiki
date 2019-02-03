@@ -8,3 +8,36 @@ Here you will find all the information you need to install, configure and use Mu
 **IN DEVELOPMENT**: 1.7
 
 ***
+
+## Navigation
+
+* [**Home**](https://github.com/MultiChat/Development/wiki)
+* [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
+
+### Setup
+
+* [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
+* [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
+  * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
+  * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
+  * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
+  * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
+* [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
+* [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
+
+### Modules
+
+* [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
+* [**Group Chats**](https://github.com/MultiChat/Development/wiki/Group-Chats)
+* [**Global Chat**](https://github.com/MultiChat/Development/wiki/Global-Chat)
+* [**Private Messages**](https://github.com/MultiChat/Development/wiki/Private-Messaging)
+* [**Join Messages**](https://github.com/MultiChat/Development/wiki/Network-Join-Messages)
+* [**HelpMe**](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
+* [**Announcements**](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
+* [**Custom Broadcasts**](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
+* **Chat Control**
+* [**Local Nicknames**](https://github.com/MultiChat/Development/wiki/Local-Nicknames)
+
+### API
+
+* [**Chat Events**](https://github.com/MultiChat/Development/wiki/Chat-Events)
