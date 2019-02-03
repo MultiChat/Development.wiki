@@ -22,4 +22,5 @@
 * [**Private Messages**](https://github.com/MultiChat/Development/wiki/Private-Messaging)
 * [**Join Messages**](https://github.com/MultiChat/Development/wiki/Network-Join-Messages)
 * [**HelpMe**](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
+* [**Announcements**](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 * **Chat Control**
