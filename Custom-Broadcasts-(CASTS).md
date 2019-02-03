@@ -11,9 +11,7 @@ If you wish to add a cast simply do:
 **For example:**
 _`/cast add supercast &5[&6SUPERCAST&5]&c`_
 
-Then I could use this by doing:
-
-_`/supercast This is a message I want to display`_
+Then I could use this by doing: _`/supercast This is a message I want to display`_
 
 **NOTE:** Whatever you call your cast will override any existing commands of the same name... For safety reasons you cannot call your cast "cast" otherwise you would never be able to remove it! Keep this in mind when choosing what to name casts, otherwise you could be very confused when you do /msg and its displayed to the entire server in a [MSGCAST] !!!
 
