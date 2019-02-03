@@ -20,19 +20,19 @@ By default all players will be in "global mode", meaning that they will see the 
 
 If a player uses /local to go into local chat mode, they will only see messages from the server they are currently on. Additionally, only players on the same server as them will be able to see their messages. This is regardless of if the other player is in global mode or not. Here are some examples:
 
-**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!  
 **PlayerTwo:** LOBBY2: LOCAL MODE: I CANNOT SEE ANYTHING
 
-**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!  
 **PlayerTwo:** LOBBY2: GLOBAL MODE: I CANNOT SEE ANYTHING
 
-**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!  
 **PlayerTwo:** LOBBY: LOCAL MODE: Hey there, I see your message!
 
-**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!  
 **PlayerTwo:** LOBBY: GLOBAL MODE: Hey there, I see your message!
 
-**PlayerOne:** LOBBY: GLOBAL MODE: Hello!
+**PlayerOne:** LOBBY: GLOBAL MODE: Hello!  
 **PlayerTwo:** LOBBY: LOCAL MODE: Hey there, I see your message!
 
 Permission: `multichat.chat.mode`
