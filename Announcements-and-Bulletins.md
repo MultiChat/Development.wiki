@@ -34,6 +34,8 @@ The permission to use all the announcements commands is:
 
 `multichat.announce`
 
+***
+
 ## Bulletins
 
 At first you will probably get confused between announcements and bulletins as they are very similar! The bulletin is a list of messages that display one after another, separated by a defined interval in minutes. For example, if you have basic informationt that you always want to display periodically on the server such as how to get to your website, how to get ranks etc. Then all of this can be added to the bulletin and they will display periodically. To view the bulletin commands do:
@@ -66,4 +68,6 @@ The permission to use bulletins is:
 
 `multichat.bulletin`
 
-The last functionality of the plugin is CUSTOM BROADCASTS, find them [here](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS)).
+***
+
+Another similar feature is the CUSTOM BROADCAST module, read more [here](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS)).
