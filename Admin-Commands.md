@@ -42,6 +42,16 @@ Permission: `multichat.admin`
 
 ***
 
+**`/multichatbypass`**
+
+This is a "quick fix" to allow you to send chat directly to the spigot chat stream, and not have it handled by multichat. This can be used to type into spigot plugins such as 'quests' which require access to chat events. A better solution will be implemented in future updates.
+
+There are many aliases to this command that can be configured in `config.yml`. (`/mcb` etc.)
+
+Permission: `multichat.bypass`
+
+***
+
 **`/display <message>`**
 
 Will display the message to all players on the network. You may use any color or format codes in this message. It will default to just white text.
