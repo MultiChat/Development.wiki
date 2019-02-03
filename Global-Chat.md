@@ -1,37 +1,43 @@
-Global Chat is the main chat stream of your server if you enabled this option in your config file. It means that all the servers connected to your bungeecord network can communicate with the same chat! You can also exempt any number of servers from this by listing them in the config file! This means they will use the default chat managed by the spigot server and whatever plugins you have installed there.
+If you enable global chat in your config file then it means that all the servers connected to your bungeecord network can communicate with the same chat stream. You can also exclude any number of servers from this using the config file. (This means they will use the default chat managed by the spigot server and whatever plugins you have installed there)
 
-Please see the configuration section for information about fetching display names from spigot servers etc.
+**Please see the configuration section for information about fetching display names from spigot servers etc.**
+
+***
+
+## Chat Mode
+
+_MultiChat uses the following commands to differentiate between local and global chat. This is an OUTDATED feature which isn't very useful! In future versions this method of handling the chat will be replaced with something much better._
 
 There are 2 commands associated with local and global chat:
 
-`/local`
+**`/local`**
 
 and 
 
-`/global`
+**`/global`**
 
-By default all players will be in "global mode", meaning that they will see the messages from all servers connected to the global chat. If a server is exempt from the global chat in the config file they will not see that server's messages. However; if a player uses /local to go into local chat mode, they will only see messages from the server they are currently on. Additionally, only players on the same server as them will be able to see their messages. This is regardless of if the other player is in global mode or not. Here are some examples:
+By default all players will be in "global mode", meaning that they will see the messages from all servers connected to the global chat. If a server is exempt from the global chat in the config file they will not see that server's messages. 
 
-PlayerOne: LOBBY: LOCAL MODE: Hello!
-PlayerTwo: LOBBY2: LOCAL MODE: I CANNOT SEE ANYTHING
+If a player uses /local to go into local chat mode, they will only see messages from the server they are currently on. Additionally, only players on the same server as them will be able to see their messages. This is regardless of if the other player is in global mode or not. Here are some examples:
 
-PlayerOne: LOBBY: LOCAL MODE: Hello!
-PlayerTwo: LOBBY2: GLOBAL MODE: I CANNOT SEE ANYTHING
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerTwo:** LOBBY2: LOCAL MODE: I CANNOT SEE ANYTHING
 
-PlayerOne: LOBBY: LOCAL MODE: Hello!
-PlayerTwo: LOBBY: LOCAL MODE: Hey there, I see your message!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerTwo:** LOBBY2: GLOBAL MODE: I CANNOT SEE ANYTHING
 
-PlayerOne: LOBBY: LOCAL MODE: Hello!
-PlayerTwo: LOBBY: GLOBAL MODE: Hey there, I see your message!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerTwo:** LOBBY: LOCAL MODE: Hey there, I see your message!
 
-PlayerOne: LOBBY: GLOBAL MODE: Hello!
-PlayerTwo: LOBBY: LOCAL MODE: Hey there, I see your message!
+**PlayerOne:** LOBBY: LOCAL MODE: Hello!
+**PlayerTwo:** LOBBY: GLOBAL MODE: Hey there, I see your message!
 
-To change this the player will need the
+**PlayerOne:** LOBBY: GLOBAL MODE: Hello!
+**PlayerTwo:** LOBBY: LOCAL MODE: Hey there, I see your message!
 
-`multichat.chat.mode`
+Permission: `multichat.chat.mode`
 
-permission.
+***
 
 To use the minecraft formatting codes in GLOBAL chat, players will need:
 
