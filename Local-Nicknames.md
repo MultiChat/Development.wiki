@@ -38,6 +38,7 @@ Permission: `multichatbridge.realname`
 The realname command also supports partial matches (if you have the appropriate permission). These are by default limited to 10 results, but you can list ALL the results that match if you have the right permission. The reason this limit is in place by default is that the task could be computationally expensive, and you dont want players spamming `/realname .*` and listing everyone on your entire network's nickname...
 
 `multichatbridge.realname.partial` (Permission to allow partial nicknames to be found for a /realname query) 
+
 `multichatbridge.realname.nolimit` (Allows ALL matches for a realname query to be shown instead of limit 10)
 
 **How do partial matches work in /realname?**
