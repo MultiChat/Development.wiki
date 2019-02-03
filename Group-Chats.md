@@ -84,16 +84,18 @@ Permission: `multichat.group`
 
 ***
 
+## Group Chat Types
+
 There are 2 kinds of group chats that players can create:
 
 * Informal group chats
 * Formal group chats
 
-**INFORMAL GROUPS**
+### INFORMAL GROUPS
 
 All group chats are by default are informal. In an informal group chat, people can join and leave as they wish, and anyone can change things such as group colours.
 
-NOTE: If you are the person who created the group then you are the group owner and cannot leave the group without transferring ownership to another member of the group using
+**NOTE:** If you are the person who created the group then you are the group owner and cannot leave the group without transferring ownership to another member of the group using
 
 `/group transfer <group name> <player>`
 
@@ -101,19 +103,21 @@ You can delete the group at any time if you are the group owner by using
 
 `/group delete <group name>`
 
-**FORMAL GROUPS**
+### FORMAL GROUPS
 
-If you want a more controlled group chat then a formal group is for you. Simply run the /group formal <group name> command.
+If you want a more controlled group chat, then a formal group is for you. Simply run the **`/group formal <group name>`** command.
 
-NOTE: This command is irreversible! Formal groups cannot be converted back to informal ones! This command can also only be run by the group owner!
+**NOTE:** This command is irreversible! Formal groups cannot be converted back to informal ones! This command can only be run by the group owner.
 
 When you convert to a formal group, you become a group admin instead of the group owner. You can appoint new admins using the command:
 
-`/group admin <group> <player>`
+**`/group admin <group> <player>`**
 
 You can have as many as you like. You CANNOT remove admins from a group, they must step down as an admin by using the above command on themselves. Admins can leave a group chat as long as they aren't the only admin left. In order to leave they need to add a new admin to the group or leave the group.
 
-What are the benefits of a formal group?
+There is also an option to ban players from a formal group chat with **`/group ban <group name> <player name>`**.
+
+_**What are the benefits of a formal group?**_
 
 * Only group admins can change the colours of the group
 * Group admins name's will display in italics
@@ -122,26 +126,31 @@ What are the benefits of a formal group?
 
 To list the formal group chat commands in game do `/group help 2`
 
-![GroupHelp2](http://i35.servimg.com/u/f35/17/28/12/77/group210.png)
+## MORE GROUP COMMANDS
 
-**GROUP USE EXAMPLE:**
+Here is a list of some more group-chat related commands
 
-![GroupUseExample](http://i35.servimg.com/u/f35/17/28/12/77/groupe10.png)
+***
 
-**MORE GROUP COMMANDS**
+**`/groups`**
 
-You can use /groups to list all group chats!
-(Need multichat.staff.listgroups)
+Allows you to list all existing groups
+
+Permission: `multichat.staff.listgroups`
+
+***
 
 If your staff require to monitor all player chat including that in messaging commands and group chats, then you will need to turn on the spy option. We recommend this is only used in very important situations as it is nice to give the players some privacy.
 
-`/group spy <group name>`
+**`/group spy <group name>`**
 
 Will allow you to see all messages in a specific group, and:
 
-`/group spy all`
+**`/group spy all`**
 
 Will show you all group chat messages on the whole network
-You will need `multichat.staff.spy`
 
-The next section is on the [global chat](https://github.com/MultiChat/Development/wiki/Global-Chat), so I recommend you view that next!
+Permission: `multichat.staff.spy`
+
+***
+The next section is on the [global chat](https://github.com/MultiChat/Development/wiki/Global-Chat), I recommend you look at that page next.
