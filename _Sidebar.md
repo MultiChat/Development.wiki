@@ -16,4 +16,4 @@
 ### Modules
 
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
-* _**MORE COMING SOON**__
+* _**MORE COMING SOON**_
