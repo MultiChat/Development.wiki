@@ -1,6 +1,6 @@
 The chat control module of MultiChat features commands including mute and ignore, as well as a powerful regular expression find and replace tool allowing for commands to be performed when phrases are matched etc.
 
-A range of information about this module (especially for the regular expression system) can be found in the config file: [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.ymlchatcontrol)
+A range of information about this module (especially for the regular expression system) can be found in the config file: [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
 
 ## Mute
 
@@ -16,7 +16,7 @@ You can prevent a player from being muted by using the `multichat.mute.bypass` p
 
 **`/ignore <player>`**
 
-MultiChat also provides a full fledged /ignore command to allow players to ignore each others messages with many config options! (See [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.ymlchatcontrol))
+MultiChat also provides a full fledged /ignore command to allow players to ignore each others messages with many config options! (See [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml))
 
 Permission: `multichat.ignore`
 
@@ -24,6 +24,6 @@ You can prevent a player from being ignored by using the `multichat.ignore.bypas
 
 ## Anti-Spam
 
-There is a basic Anti-Spam feature for people without a dedicated plugin to do so. It also has many config options to customise it to work how you want. (See [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.ymlchatcontrol))
+There is a basic Anti-Spam feature for people without a dedicated plugin to do so. It also has many config options to customise it to work how you want. (See [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml))
 
 Bypass permission: `multichat.spam.bypass` (Prevents a player being checked for spam)
