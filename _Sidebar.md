@@ -25,6 +25,7 @@
 * [**Announcements**](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 * [**Custom Broadcasts**](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
 * **Chat Control**
+* [**Local Nicknames**](https://github.com/MultiChat/Development/wiki/Local-Nicknames)
 
 ### API
 
