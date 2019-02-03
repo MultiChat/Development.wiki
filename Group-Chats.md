@@ -12,6 +12,38 @@ Permission: `multichat.group.create`
 
 ***
 
+**`/group join <group name> [password]`**
+
+Join an existing group chat with the specified name. If the chat is password protected then you will also need to provide the correct password.
+
+Permission: `multichat.group`
+
+***
+
+**`/group leave/quit <group name>`**
+
+Leave the group chat with the specified name. (If you are a member of the chat)
+
+Permission: `multichat.group`
+
+***
+
+**`/group <group name>`**
+
+Select the group chat with the specified name. (_This makes your messages sent with `/gc` go to this group._)
+
+Permission: `multichat.group`
+
+***
+
+**`/group join <group name> [password]`**
+
+Join an existing group chat with the specified name. If the chat is password protected then you will also need to provide the correct password.
+
+Permission: `multichat.group`
+
+***
+
 Unlike the mod chat and admin chat commands, the /group colour commands are specific to an entire group chat.
 
 So if I created a group called TEST, and I changed the colours using /group color TEST 6 f, then this would display to all members in the group chat, not just yourself!
