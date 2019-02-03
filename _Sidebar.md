@@ -21,4 +21,5 @@
 * [**Global Chat**](https://github.com/MultiChat/Development/wiki/Global-Chat)
 * [**Private Messages**](https://github.com/MultiChat/Development/wiki/Private-Messaging)
 * [**Join Messages**](https://github.com/MultiChat/Development/wiki/Network-Join-Messages)
+* [**HelpMe**](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
 * **Chat Control**
