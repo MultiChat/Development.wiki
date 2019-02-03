@@ -12,6 +12,7 @@
   * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
   * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
+* **Admin Commands**
 
 ### Modules
 
