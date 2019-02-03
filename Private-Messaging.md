@@ -62,6 +62,6 @@ If you want higher ranked staff to be able to chat without other staff online se
 
 `multichat.staff.spy.bypass`
 
-**NOTE: **that their messages will still be recorded in the console.
+**NOTE:** that their messages will still be recorded in the console.
 
 Next, why not take a look at the [helpme command](https://github.com/MultiChat/Development/wiki/HelpMe-Command)
