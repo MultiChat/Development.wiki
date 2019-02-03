@@ -9,13 +9,7 @@ Here you will find all the information you need to install, configure and use Mu
 
 ***
 
-## Navigation
-
-* [**Home**](https://github.com/MultiChat/Development/wiki)
 * [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
-
-### Setup
-
 * [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
 * [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
   * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
@@ -25,7 +19,6 @@ Here you will find all the information you need to install, configure and use Mu
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 
-### Modules
 
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
 * [**Group Chats**](https://github.com/MultiChat/Development/wiki/Group-Chats)
