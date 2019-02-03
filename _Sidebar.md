@@ -19,5 +19,6 @@
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
 * [**Group Chats**](https://github.com/MultiChat/Development/wiki/Group-Chats)
 * [**Global Chat**](https://github.com/MultiChat/Development/wiki/Global-Chat)
+* [**Private Messages**]((https://github.com/MultiChat/Development/wiki/Private-Messaging)
 * [**Join Messages**](https://github.com/MultiChat/Development/wiki/Network-Join-Messages)
 * **Chat Control**
