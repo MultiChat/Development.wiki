@@ -25,3 +25,7 @@
 * [**Announcements**](https://github.com/MultiChat/Development/wiki/Announcements-and-Bulletins)
 * [**Custom Broadcasts**](https://github.com/MultiChat/Development/wiki/Custom-Broadcasts-(CASTS))
 * **Chat Control**
+
+### API
+
+* [**Chat Events**](https://github.com/MultiChat/Development/wiki/Chat-Events)
