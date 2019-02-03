@@ -12,8 +12,10 @@ This will make my name in chat display as Revilo instead of Revilo410. To disabl
 
 **`/nick Revilo410 off`**
 
-Permission (to set your own nickname): `multichatbridge.nick.self` (`multichatsponge.nick.self` for SPONGE)
-Permission (to set others nicknames): `multichatbridge.nick.others` (`multichatsponge.nick.others` for SPONGE)
+Permission (to set your own nickname): `multichatbridge.nick.self`  
+_(`multichatsponge.nick.self` for SPONGE)_  
+Permission (to set others nicknames): `multichatbridge.nick.others`  
+_(`multichatsponge.nick.others` for SPONGE)_  
 
 Other permissions (SPIGOT ONLY):
 
