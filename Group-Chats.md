@@ -52,14 +52,6 @@ Permission: `multichat.group`
 
 ***
 
-**`/group transfer <group name> <player name>`**
-
-Transfers ownership of your (informal) group chat to the specified player.
-
-Permission: `multichat.group`
-
-***
-
 **`/group delete <group name>`**
 
 Deletes the specified group chat.
