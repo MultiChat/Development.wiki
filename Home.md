@@ -19,6 +19,7 @@ Here you will find all the information you need to install, configure and use Mu
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 
+***
 
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
 * [**Group Chats**](https://github.com/MultiChat/Development/wiki/Group-Chats)
@@ -31,6 +32,6 @@ Here you will find all the information you need to install, configure and use Mu
 * **Chat Control**
 * [**Local Nicknames**](https://github.com/MultiChat/Development/wiki/Local-Nicknames)
 
-### API
+***
 
 * [**Chat Events**](https://github.com/MultiChat/Development/wiki/Chat-Events)
