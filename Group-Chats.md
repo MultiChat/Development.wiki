@@ -1,10 +1,16 @@
-Group chats are really similar to the staff chats. Players can create group chats whenever they need and join as many as they want to be a part of!
+Group chats function similarly to the staff chats. Players can create group chats whenever they need and join as many as they want.
 
-You can see a detailed list of group chat commands by using /group in game.
+You can see a detailed list of group chat commands by using **`/group`** in game. Below are the basic commands:
 
-These are the general commands:
+***
 
-![GroupHelp1](http://i35.servimg.com/u/f35/17/28/12/77/group110.png)
+**`/group create/make <group name> [password]`**
+
+Creates a new group chat with the specified group name. You can specify an optional password that players will require to join the chat.
+
+Permission: `multichat.group.create`
+
+***
 
 Unlike the mod chat and admin chat commands, the /group colour commands are specific to an entire group chat.
 
