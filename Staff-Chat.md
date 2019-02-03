@@ -34,4 +34,6 @@ To make chat colour purple, and name colour gray
 
 `/acc 5 7`
 
+![Example of changing chat colours in game](https://i.imgur.com/bvSCIQf.png)
+
 Group chats work in a similar way to the staff chats, so I recommend looking at those next: [Click Here](https://github.com/MultiChat/Development/wiki/Group-Chats)
