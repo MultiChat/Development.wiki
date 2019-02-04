@@ -9,6 +9,10 @@ Here you will find all the information you need to install, configure and use Mu
 
 ***
 
+Need support? Use the [**GitHub Issues**](https://github.com/MultiChat/Development/issues) tracking feature, or visit our [**Discord**](https://discord.gg/PVreERC)!
+
+***
+
 * [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
 * [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
 * [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
