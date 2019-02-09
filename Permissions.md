@@ -56,6 +56,8 @@ The /nick command allows you to give a player a nickname. For example `/nick Rev
 
 The /realname command allows a player to find the real name of someone with a nickname. It is currently only avaliable on SPIGOT.
 
+_AS OF 1.7 THESE PERMISSIONS WILL NO LONGER BE **MULTICHATBRIDGE** AND WILL INSTEAD BE **MULTICHATSPIGOT**_
+
     multichatbridge.nick.self (Ability to set a nickname for yourself)
     multichatbridge.nick.others (Allows player to nickname any players)
     multichatbridge.nick.format (Ability to use format codes in nicknames)
