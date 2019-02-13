@@ -1,3 +1,17 @@
+## _v1.7 **IN DEVELOPMENT**_
+* _Fixed some null pointer exceptions_
+* _Refactored large amounts of code to avoid code duplication_
+* _Added an informative message for when Vault is found but a permissions plugin is not registered (this prevents Vault enabling its chat module)_
+* _Chat events are created on the origin spigot server when a message is sent to add compatibility with some plugins_
+* _Now compatible with logging plugins such as DiscordSRV_
+* _Chat events are now handled by spigot which adds support for nearly every spigot chat plugin in existance_
+* _Support for factions/clans/towny prefixes etc..._
+* _Updates made to players meta (i.e. prefixes) are now used immediately_
+* _Support for PlaceholderAPI (on Spigot and Sponge)_
+* _MultiChatBridge renamed to MultiChatSpigot and all permission nodes updated to reflect this_
+* _Local overrides to the global chat format present on Spigot and Sponge_
+* _Added reload command to MultiChatSpigot_
+
 ## v1.6.2
 * Staff list now only shows servers with staff online
 * Added `%WORLD%` placeholder
