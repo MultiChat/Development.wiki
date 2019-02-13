@@ -30,3 +30,7 @@
 ### API
 
 * [**Chat Events**](https://github.com/MultiChat/Development/wiki/Chat-Events)
+
+### Development
+
+* [**Changelog**](https://github.com/MultiChat/Development/wiki/Changelog)
