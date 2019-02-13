@@ -1,3 +1,44 @@
+## v1.4
+* Implemented a chat stream class to be used by global chat
+* Fixed a bug that caused formatting codes to be 'lost' when the global chat colour was not white (&f)
+* Added `/announcement list` command to view existing announcements
+* Staff MUST now have the `multichat.staff` permission to appear in staff list. (Before the mod and admin chat nodes were used in addition to the plain staff node)
+* Added custom broadcasts with `/cast`
+* Added feedback to bulletin commands
+* Added feedback to the helpme command
+* Fixed stability issues to prevent unhandled exceptions occuring
+* Fixed issues that prevented MultiChat working correctly with LuckPerms
+* Fixed 'double prefixes' showing after being changed
+* Implemented `/nick` command into MultiChatBridge
+* Fixed silent quit messages not displaying in chat
+* Added a social spy bypass node
+* Cut down the amount of console logging
+* Changed functionality of `/local` command to only send your messages to people on the same server, and only receive messages from people on the same server. (Previously, your messages would be sent globally, but you would only see responses from those on the same server)
+
+## v1.3.4
+* Fixed a bug preventing the correct displaying of nicknames when using vault
+
+## v1.3.3
+* Now supports Vault
+* Prefixes and suffixes are fetched if they are not already in the fetched displayname
+
+## v1.3.2
+* Added tab complete for private messaging and group chats
+* Added `/clearchat` command with options for your own chat stream, all servers, the global chat, or current server
+* Made it so that staff chats could be used from console
+* Optimised group chat management code
+* Added announcements allowing you to display a message on a timer, or on demand
+* Added bulletins allowing you to cycle through a list of a list of messages at regular intervals
+* Added SPONGE support so that displays can be fetched from Sponge servers as well as Spigot
+
+## v1.3.1
+* Fixed an issue that prevented muting plugins from working
+* Added `multichat.staff` permission for appearing in staff list (previous used mod or admin chat nodes)
+* Fixed a bug that prevented you turning off a private message toggle if the target went offline
+* Added a barebones `/helpme` command
+* Fixed an issue preventing players from seeing the mod chat even with the correct permission
+* Added network join and quit messages (and silent join) via the `joinmessages.yml` file
+
 ## v1.3
 * Added global chat
 * Added spigot display name fetching
