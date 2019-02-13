@@ -1,3 +1,37 @@
+## v1.6
+
+## v.1.5.2
+* Fixed 1.13 support for Sponge servers
+* A very significant amount of code refactoring behind the scenes
+
+## v.1.5.1
+* Added support for Minecraft 1.13
+
+## v1.5
+* An end to many null pointer exceptions, thread safety has arrived!
+* Nicknames now show up in the tablist and other places
+* Colour codes have been fixed in the main chat
+* Multiple hyperlinks can be sent and clicked on in one message
+* Fixed an issue that prevented some types of hyperlink from being clickable
+* Group create permission node added
+* You can now nickname yourself by not specifying a player argument (spigot only)
+* Added a `/realname` command to get the real name of a player with a nickname (spigot only)
+* Added the `/usecast` command to allow console to use custom broadcasts
+
+## v1.4.2
+* Added `multichatbridge/sponge.nick.others` and `multichatbridge/sponge.nick.self` permission nodes
+* Removed left over debug messages from Sponge
+
+## v1.4.1
+* Fixed Sponge version info
+* Fixed cast command displaying multiple times in console
+* Added `%MODE%` and `%M%` placeholders to global chat
+* Fixed a bug that caused the second page of help to not display in `/group`
+* Prevented local and global commands from being registered if global chat is disabled at start up
+* Global chat is now logged in console with the correct chat colours
+* Nickname command added to Sponge
+* Fixed various null pointer exceptions
+
 ## v1.4
 * Implemented a chat stream class to be used by global chat
 * Fixed a bug that caused formatting codes to be 'lost' on subsequent lines when the global chat text colour was not white (&f)
