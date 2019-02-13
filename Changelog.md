@@ -1,4 +1,28 @@
 ## v1.6
+* Many back-end optimisations
+* All plugin messages are now customisable
+* Much more powerful nickname system (spigot only)
+* Realname command works for offline players (spigot only)
+* Realname command works regardless of format codes (spigot only)
+* Nicknames will now show in the 'Essentials' `/whois` command (spigot only)
+* Separate permission node added to allow format codes in nicknames (spigot only)
+* Fixed a large number of null pointer exceptions
+* Refactored the main config file `config.yml`
+* Added option to disable the staff list in `config.yml`
+* All command aliases now reload with `/multichat reload` (before a restart was required)
+* Added debug mode for troubleshooting
+* Added more placeholders inlcuding `%NICK%`, `%PREFIX%` and `%SUFFIX%`
+* Added option to prevent MultiChat setting the displayname
+* Added option to specify the format in which MultiChat should set the displayname
+* Added MultiChat Bypass command
+* Added chat control rules to find and replace with regex via the `chatcontrol.yml` file
+* Added chat control actions to run commands on regex match via the `chatcontrol.yml` file
+* Added `/mute` command with additional bypass permission
+* Added `/ignore` command with additional bypass permission
+* Added Anti-Spam module with bypass permission
+* Added a size limit for nicknames with a bypass permission node (spigot only)
+* Staff no longer show up in private message tab complete until they have sent a message
+
 
 ## v.1.5.2
 * Fixed 1.13 support for Sponge servers
