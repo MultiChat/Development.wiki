@@ -1,3 +1,19 @@
+## v1.6.2
+* Staff list now only shows servers with staff online
+* Added `%WORLD%` placeholder
+* Added a config option to disable toggling the `/msg` commands
+* Huge improvements made to console logging
+* Console logging formats now customisable in `messages.yml`
+* Fixed an issue with the MultiChatExecute command (however this change was not present in the release on spigotmc.org, will be released with the next version)
+
+## v1.6.1
+* Fixed a bug in nickname permissions (spigot only)
+* More powerful realname command can now find partial matches (spigot only)
+* Separate permission nodes for colour codes, format codes, and special characters in nicknames (spigot only)
+* Private messaging can now be used from console
+* Added MultiChatExecute command to remotely execute commands across your network using regular expressions
+* Added 'PostMessage' events for plugins to hook into. (Namely PurpleBungeeIRC)
+
 ## v1.6
 * Many back-end optimisations
 * All plugin messages are now customisable
