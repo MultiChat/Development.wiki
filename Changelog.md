@@ -1,6 +1,6 @@
 ## v1.4
 * Implemented a chat stream class to be used by global chat
-* Fixed a bug that caused formatting codes to be 'lost' when the global chat colour was not white (&f)
+* Fixed a bug that caused formatting codes to be 'lost' on subsequent lines when the global chat text colour was not white (&f)
 * Added `/announcement list` command to view existing announcements
 * Staff MUST now have the `multichat.staff` permission to appear in staff list. (Before the mod and admin chat nodes were used in addition to the plain staff node)
 * Added custom broadcasts with `/cast`
