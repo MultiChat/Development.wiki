@@ -1,3 +1,24 @@
+## v1.3
+* Added global chat
+* Added spigot display name fetching
+* Added the `/multichat` command
+* Added private messaging via `/msg` and `/r`
+* Added social spy
+* Console logging now colour coded
+* Ability to toggle private messages
+* Ability to switch between local and global chat modes with `/local` and `/global`
+* Added `/display` command
+* Added `config.yml` file to customise various settings for the plugin
+  * Disable global chat or private messaging for each server
+  * Customise the global chat and private message formats in `config.yml`
+* Changed `/staff` command to now used display names fetched from spigot
+* Can send links and use colour codes in all chat types
+* Added a large number of permission nodes to control the above features
+* Added the `/freezechat` command
+
+## v1.2.3
+* Changed the current plugin.yml file to bungee.yml to facilitate future spigot integration
+
 ## v1.2.2
 * Added `/group list/members <group>` command
 * Added UUID-Name conversion file
