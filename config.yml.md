@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.6.2" #
+version: "1.7"   #
 ##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
@@ -181,6 +181,40 @@ This section allows you to set command aliases for the messaging commands. This 
 ***
 
 ```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                    Chat Channels                     | #
+# +------------------------------------------------------+ #
+############################################################
+
+# The default chat channel that players will be assigned when they first join
+# Must be "local" or "global", if anything else is specified then will default to "global"
+default_channel: "global"
+```
+This is the default channel that players will have selected when they join the server. Currently the only options are "local" or "global". If local chat is selected then players messages will by default go to only those on the same server, if global chat is selected then their messages will be seen by everyone on the network.
+
+***
+
+```yaml
+
+# Force players into default channel when they join the server?
+force_channel_on_join: false
+```
+If this setting is true, then players will automatically be set to the default channel every time they join the server. Otherwise the channel they select will be remembered between sessions.
+
+***
+
+```yaml
+
+# The /channel command has the following aliases (other than /channel)
+channelcommand:
+- ch
+```
+This allows you to define aliases for the channel command.
+
+***
+
+```yaml
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -228,7 +262,6 @@ Servers listed here will not be a part of the global chat
 # %NICK% = The nickname of the sender
 # %SERVER% = The server of the sender
 # %WORLD% = The world of the sender
-# %MODE% = The chat mode of the player, "Global" or "Local", %M% will do "G" or "L"
 
 # Global Chat Format
 # Will display as [FORMAT] [MESSAGE]
