@@ -56,19 +56,20 @@ The /nick command allows you to give a player a nickname. For example `/nick Rev
 
 The /realname command allows a player to find the real name of someone with a nickname. It is currently only avaliable on SPIGOT.
 
-_AS OF 1.7 THESE PERMISSIONS WILL NO LONGER BE **MULTICHATBRIDGE** AND WILL INSTEAD BE **MULTICHATSPIGOT**_
+_Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`_
 
-    multichatbridge.nick.self (Ability to set a nickname for yourself)
-    multichatbridge.nick.others (Allows player to nickname any players)
-    multichatbridge.nick.format (Ability to use format codes in nicknames)
-    multichatbridge.nick.anylength (Allows nickname longer than 20 characters)
-    multichatbridge.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
-    multichatbridge.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
-    multichatbridge.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
-    multichatbridge.nick.anylength (Allows nickname longer than 20 characters)
-    multichatbridge.realname (Allows player to use the /realname command)
-    multichatbridge.realname.partial (Allows partial nicknames to be found for a /realname query)
-    multichatbridge.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
+    multichatspigot.nick.self (Ability to set a nickname for yourself)
+    multichatspigot.nick.others (Allows player to nickname any players)
+    multichatspigot.nick.format (Ability to use format codes in nicknames)
+    multichatspigot.nick.anylength (Allows nickname longer than 20 characters)
+    multichatspigot.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
+    multichatspigot.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
+    multichatspigot.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
+    multichatspigot.nick.anylength (Allows nickname longer than 20 characters)
+    multichatspigot.realname (Allows player to use the /realname command)
+    multichatspigot.realname.partial (Allows partial nicknames to be found for a /realname query)
+    multichatspigot.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
+    multichatspigot.reload (Reload MultiChatSpigot)
 
 ***
 
