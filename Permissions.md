@@ -7,11 +7,15 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 ### Player Permissions
 
     multichat.chat.mode (Use /local and /global)
+    multichat.chat.channel (Use the basic /channel command)
+    multichat.chat.channel.switch (Switch channels with the /channel command)
+    multichat.chat.channel.hide (Hide channels)
+    multichat.chat.channel.show (Show channels)
     multichat.chat.msg (Use /message and /reply)
-    multichat.group (Use all regular /group and /gc commands except creating new groups)
-    multichat.group.create (Allows the player to create new group chats)
     multichat.chat.helpme (Use the /helpme command)
     multichat.chat.clear (Clear player's own chat stream)
+    multichat.group (Use all regular /group and /gc commands except creating new groups)
+    multichat.group.create (Allows the player to create new group chats)
     multichat.ignore (Ability to use /ignore <player>)
 
 ### Staff Permissions
