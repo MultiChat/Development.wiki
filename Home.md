@@ -13,9 +13,6 @@ Need support? Use the [**GitHub Issues**](https://github.com/MultiChat/Developme
 
 ***
 
-* [**Home**](https://github.com/MultiChat/Development/wiki)
-* [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
-
 ### Setup
 
 * [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
