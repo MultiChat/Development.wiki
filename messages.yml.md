@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.6.2" #
+version: "1.7"   #
 ##################
 ```
 Config version, do not edit or it will break the plugin!
@@ -17,12 +17,6 @@ Config version, do not edit or it will break the plugin!
 ***
 
 ```yaml
-
-############################################################
-# +------------------------------------------------------+ #
-# |                  Customise Messages                  | #
-# +------------------------------------------------------+ #
-############################################################
 
 # Console log formats
 console_main_prefix: "&8[&2M&aC&8]&f "
@@ -33,21 +27,9 @@ console_groupchat_prefix": "&2GROUPCHAT &f> &2"
 console_display_prefix: "&fDISPLAY &f> "
 console_socialspy_prefix: "&cSOCIALSPY &f> &c"
 console_helpme_prefix: "&4HELPME &f> &4"
-```
-These are the prefixes used in the console logs, you can edit them here
-
-***
-
-```yaml
 
 # Prefix to be shown in front of all plugin messages
 prefix: "&8&l[&2&lM&a&lC&8&l]&f "
-```
-This is the prefix displayed before the other messages the plugin sends.
-
-***
-
-```yaml
 
 # Plugin messages
 command_acc_usage: "&aUsage: /acc <chatcolorcode> <namecolorcode>"
@@ -89,6 +71,24 @@ command_cast_does_not_exist: "&cSorry, no such cast found: %SPECIAL%"
 command_cast_added: "&aAdded cast: %SPECIAL%"
 command_cast_added_error: "&cSorry, cast already exists: %SPECIAL%"
 
+command_channel_help: |
+ &3&lChannel Command Help
+ &bSwitch channel
+ &f&o/channel switch <channel>
+ &bShow/Hide channel
+ &f&o/channel show/hide <channel>
+command_channel_switch: "&bSwitched to channel: &f&o%SPECIAL%"
+command_channel_hide: "&bYou have hidden channel: &f&o%SPECIAL%"
+command_channel_show: "&bYou have un-hidden channel: &f&o%SPECIAL%"
+command_channel_already_hide: "&bYou have already hidden channel: &f&o%SPECIAL%"
+command_channel_already_show: "&bYou have already un-hidden channel: &f&o%SPECIAL%"
+command_channel_does_not_exist: "&cSorry, that channel does not exist"
+command_channel_only_players: "&cSorry, only players can use chat channel commands"
+command_channel_switch_no_permission: "&cYou are unable to switch channels"
+command_channel_hide_no_permission: "&cYou are unable to hide channels"
+command_channel_show_no_permission: "&cYou are unable to show channels"
+command_channel_cannot_hide: "&cYou cannot hide your currently selected channel"
+
 command_clearchat_self: "&bYour chat has been cleared"
 command_clearchat_server: "&bServer chat has been cleared"
 command_clearchat_global: "&bGlobal chat has been cleared"
@@ -110,7 +110,7 @@ command_gc_no_chat_selected: "&cPlease select the chat you wish to message using
 command_gc_only_players_speak: "&cOnly players can speak in group chats"
 
 command_global_enabled_1: "&3GLOBAL CHAT ENABLED"
-command_global_enabled_2: "&bYou will see messages from players on all servers!"
+command_global_enabled_2: "&bYour messages will go to all servers!"
 command_global_only_players: "&cOnly players can change their chat state"
 
 command_group_selected: "&aYour /gc messages will now go to group: %SPECIAL%"
@@ -163,7 +163,7 @@ command_helpme_only_players: "&4Only players can request help!"
 command_helpme_format: "&c&l<< &4HELPME &c&l>> &f&o%SPECIAL%"
 
 command_local_enabled_1: "&3LOCAL CHAT ENABLED"
-command_local_enabled_2: "&bYou will only see messages from players on the same server!"
+command_local_enabled_2: "&bYour messages will only go to this server!"
 command_local_only_players: "&cOnly players can change their chat state"
 
 command_mcc_usage: "&aUsage: /mcc <chatcolorcode> <namecolorcode>"
