@@ -1,16 +1,28 @@
-## _v1.7 **IN DEVELOPMENT**_
-* _Fixed some null pointer exceptions_
-* _Refactored large amounts of code to avoid code duplication_
-* _Added an informative message for when Vault is found but a permissions plugin is not registered (this prevents Vault enabling its chat module)_
-* _Chat events are created on the origin spigot server when a message is sent to add compatibility with some plugins_
-* _Now compatible with logging plugins such as DiscordSRV_
-* _Chat events are now handled by spigot which adds support for nearly every spigot chat plugin in existance_
-* _Support for factions/clans/towny prefixes etc..._
-* _Updates made to players meta (i.e. prefixes) are now used immediately_
-* _Support for PlaceholderAPI (on Spigot and Sponge)_
-* _MultiChatBridge renamed to MultiChatSpigot and all permission nodes updated to reflect this_
-* _Local overrides to the global chat format present on Spigot and Sponge_
-* _Added reload command to MultiChatSpigot_
+## v1.7
+* ChatEvent no longer cancelled
+* Support for PlaceholderAPI
+* Support added for all* **Spigot** plugins that modify chat messages or formats
+  * *Some plugins are just coded badly and hence will always be incompatible with bungeecord
+	- DiscordSRV
+	- Factions/Clans prefixes
+	- Towny prefixes
+	- Message translation plugins and mods
+	- VanishNoPackets chat functionality
+	- Using towny / essentials per-group message formatting
+	etc.
+	Note that some of these are done on a best effort basis. Bungeecord and spigot are inherently incompatible when it comes to chat, so some plugins will not play nicely.
+	Player meta such as prefixes now update immediately
+	MultiChatBridge renamed to MultiChatSpigot
+	Global chat format can be customised on a per-server basis
+	MultiChatSpigot now has a re-load command
+	Added the channel command (direct standin for global and local)
+	Added channel switch command
+	Added channel show / hide commands
+	Added default channel option to config
+	Added force channel option to config
+	Added first-join welcome message
+	Many back end-optimisations, especially for private messaging and local/global chat
+	Added info message for when vault is found but a permissions plugin isn't registered (which prevents the chat aspect working)
 
 ## v1.6.2
 * Staff list now only shows servers with staff online
