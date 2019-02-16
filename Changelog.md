@@ -13,6 +13,7 @@
   * Note that some functionality is done on a best effort basis depending on the plugin
   * *Some plugins are just coded badly and hence will always be incompatible with bungeecord
 * Player meta such as prefixes now update immediately
+* Completely re-designed local chat so that it now functions as a true local chat
 * Added first-join welcome message
 * MultiChatBridge renamed to MultiChatSpigot
 * All `multichatbridge....` permission nodes renamed to `multichatspigot...`
