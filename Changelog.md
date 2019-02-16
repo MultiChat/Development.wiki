@@ -15,6 +15,7 @@
 * Player meta such as prefixes now update immediately
 * Added first-join welcome message
 * MultiChatBridge renamed to MultiChatSpigot
+* All `multichatbridge....` permission nodes renamed to `multichatspigot...`
 * Added config file to MultiChatSpigot
 * Added reload command to MultiChatSpigot
 * Added config file to MultiChatSponge
