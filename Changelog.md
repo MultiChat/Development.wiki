@@ -24,6 +24,7 @@
 * Added `/channel show/hide` commands
 * Added default channel option to config
 * Added force channel option to config
+* Removed legacy %MODE% placeholder
 * Many back end-optimisations, especially for private messaging and local/global chat
 * Added info message for when vault is found but a permissions plugin isn't registered (which prevents the chat aspect working)
 
