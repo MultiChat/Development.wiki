@@ -2,16 +2,16 @@
 * ChatEvent no longer cancelled
 * Support for PlaceholderAPI
 * Support added for all* **Spigot** plugins that modify chat messages or formats
+  * Support includes the following:
+    * DiscordSRV
+    * Most factions/clains plugins
+    * Towny prefixes
+    * Message translation plugins
+    * VanishNoPackets chat functionality
+    * EssentialsChat functionality
+  * Note that some functionality is done on a best effort basis depending on the plugin
   * *Some plugins are just coded badly and hence will always be incompatible with bungeecord
-	- DiscordSRV
-	- Factions/Clans prefixes
-	- Towny prefixes
-	- Message translation plugins and mods
-	- VanishNoPackets chat functionality
-	- Using towny / essentials per-group message formatting
-	etc.
-	Note that some of these are done on a best effort basis. Bungeecord and spigot are inherently incompatible when it comes to chat, so some plugins will not play nicely.
-	Player meta such as prefixes now update immediately
+* Player meta such as prefixes now update immediately
 	MultiChatBridge renamed to MultiChatSpigot
 	Global chat format can be customised on a per-server basis
 	MultiChatSpigot now has a re-load command
