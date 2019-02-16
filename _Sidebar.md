@@ -11,6 +11,7 @@
   * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
   * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
   * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
+  * [spigotconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 
