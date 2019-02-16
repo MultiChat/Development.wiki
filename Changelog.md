@@ -4,7 +4,7 @@
 * Support added for all* **Spigot** plugins that modify chat messages or formats
   * Support includes the following:
     * DiscordSRV
-    * Most factions/clains plugins
+    * Most factions/clans plugins
     * Towny prefixes
     * Message translation plugins
     * VanishNoPackets chat functionality
@@ -12,17 +12,17 @@
   * Note that some functionality is done on a best effort basis depending on the plugin
   * *Some plugins are just coded badly and hence will always be incompatible with bungeecord
 * Player meta such as prefixes now update immediately
-	MultiChatBridge renamed to MultiChatSpigot
-	Global chat format can be customised on a per-server basis
-	MultiChatSpigot now has a re-load command
-	Added the channel command (direct standin for global and local)
-	Added channel switch command
-	Added channel show / hide commands
-	Added default channel option to config
-	Added force channel option to config
-	Added first-join welcome message
-	Many back end-optimisations, especially for private messaging and local/global chat
-	Added info message for when vault is found but a permissions plugin isn't registered (which prevents the chat aspect working)
+* MultiChatBridge renamed to MultiChatSpigot
+* Global chat format can be customised on a per-server basis
+* MultiChatSpigot has a reload command
+* Added the channel command (direct standin for global and local)
+* Added channel switch command
+* Added channel show / hide commands
+* Added default channel option to config
+* Added force channel option to config
+* Added first-join welcome message
+* Many back end-optimisations, especially for private messaging and local/global chat
+* Added info message for when vault is found but a permissions plugin isn't registered (which prevents the chat aspect working)
 
 ## v1.6.2
 * Staff list now only shows servers with staff online
