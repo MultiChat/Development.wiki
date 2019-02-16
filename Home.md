@@ -13,17 +13,25 @@ Need support? Use the [**GitHub Issues**](https://github.com/MultiChat/Developme
 
 ***
 
+## Navigation
+
+* [**Home**](https://github.com/MultiChat/Development/wiki)
 * [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
+
+### Setup
+
 * [**Installing MultiChat**](https://github.com/MultiChat/Development/wiki/MultiChat-Installation)
 * [**Configuration**](https://github.com/MultiChat/Development/wiki/Configuration)
   * [config.yml](https://github.com/MultiChat/Development/wiki/config.yml)
   * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
   * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
   * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
+  * [spigotconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml)
+  * [multichatsponge.yml](https://github.com/MultiChat/Development/wiki/multichatsponge.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 
-***
+### Modules
 
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
 * [**Group Chats**](https://github.com/MultiChat/Development/wiki/Group-Chats)
@@ -36,6 +44,10 @@ Need support? Use the [**GitHub Issues**](https://github.com/MultiChat/Developme
 * [**Chat Control**](https://github.com/MultiChat/Development/wiki/Chat-Control)
 * [**Local Nicknames**](https://github.com/MultiChat/Development/wiki/Local-Nicknames)
 
-***
+### API
 
 * [**Chat Events**](https://github.com/MultiChat/Development/wiki/Chat-Events)
+
+### Development
+
+* [**Changelog**](https://github.com/MultiChat/Development/wiki/Changelog)
