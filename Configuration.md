@@ -22,7 +22,7 @@ Clicking the links below will take you to detailed guidance for each individual 
 * [**messages.yml**](https://github.com/MultiChat/Development/wiki/messages.yml)
 
 **Spigot**
-* [**spigotconfig.yml](
+* [**spigotconfig.yml**](
 https://github.com/MultiChat/Development/wiki/spigotconfig.yml)
 
 **Sponge**
