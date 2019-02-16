@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.6.2" #
+version: "1.7"   #
 ##################
 ```
 Plugin version, DO NOT EDIT OR YOUR CONFIG WILL BREAK!
@@ -62,3 +62,19 @@ silentquit: "&b&o%NAME% &b&oleft the network silently"
 ##############################################################
 ```
 These are the message formats for joining and leaving the server. `silentjoin` and `silentquit` are the messages displayed to other staff when a staff member joins and has the multichat silent join permissions. Regular MC colour codes can be used in all these messages, and the `%NAME%` placeholder will be replaced with the username of the player.
+
+***
+
+```yaml
+
+# Should a welcome message be displayed the first time a player joins the network?
+
+welcome: true
+
+# Define the welcome message here
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %NAME% = The name of the sender
+
+welcome_message: "&dWelcome %NAME% to the network for the first time!"
+```
+This section allows you to set a message to welcome players to your network for the first time. This means if a new player joins your server who hasn't logged in before, then this message will be displayed in addition to the regular join message.
