@@ -33,4 +33,4 @@ https://github.com/MultiChat/Development/wiki/multichatsponge.yml)
 
 You can load config changes in game by using `/multichat reload` (`/multichatspigot reload` for Spigot)
 
-Next I recommend you take a look at the [admin commands](https://github.com/MultiChat/Development/wiki/Admin-Commands)
+Next I recommend you take a look at the [permissions](https://github.com/MultiChat/Development/wiki/Permissions)
