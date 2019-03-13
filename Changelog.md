@@ -1,3 +1,11 @@
+## v1.7.1
+* Fixed a bug preventing Sponge nickname data being saved persistently
+* Added the "MultiChat Placeholders" feature
+* Added more debug messages
+* Added French translations by Nogapra - Thankyou!
+* Added /username command to go along with the /realname command
+* Other general code refactoring and efficiency enhancements
+
 ## v1.7
 * ChatEvent no longer cancelled
 * Support for PlaceholderAPI
