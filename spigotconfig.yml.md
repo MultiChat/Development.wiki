@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7"   #
+version: "1.7.1" #
 ##################
 ```
 This is the config file version, do not edit or it could break your plugin!
@@ -95,3 +95,24 @@ set_local_format: true
 local_chat_format: "&3[&bL&3] &f%DISPLAYNAME%&f: &7"
 ```
 This section allows you to define how the local chat works for this server. By default MultiChat will take control of the formatting for the local chat, but if you have a plugin such as towny which presents different channels etc, then you may want to set this to false so that MultiChat does not do any formatting. You can set the format multichat will use if it is enabled above.
+
+***
+
+```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                MultiChat Placeholders                | #
+# +------------------------------------------------------+ #
+############################################################
+
+# This setting lets you use multichat variables in other plugins!
+# For example, if you use essentials chat for your local chat, but wanted to use a multichat nickname.
+# You can specify the {multichat_nickname} placeholder as defined below. MultiChat will parse it as usual.
+# Essentials doesn't support placeholder API by default, but you can still use PAPI placeholders by making one below!
+# {multichat_papi_displayname} will be replaced using the example below and parsed by multichat.
+multichat_placeholders:
+  nickname: "%NICK%"
+  papi_displayname: "%player_displayname%"
+```
+
+Here you can define additional placeholder (the defaults are "nickname" and "papi_displayname", just replace these or add more underneath). These placeholders will be available in other plugins such as essentials chat. If I defined a new placeholder called "server", then it would be usable with the placeholder "{multichat_server}".
