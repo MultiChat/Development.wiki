@@ -12,20 +12,20 @@ This will make my name in chat display as Revilo instead of Revilo410. To disabl
 
 **`/nick Revilo410 off`**
 
-Permission (to set your own nickname): `multichatbridge.nick.self`  
+Permission (to set your own nickname): `multichatspigot.nick.self`  
 _(`multichatsponge.nick.self` for SPONGE)_  
-Permission (to set others nicknames): `multichatbridge.nick.others`  
+Permission (to set others nicknames): `multichatspigot.nick.others`  
 _(`multichatsponge.nick.others` for SPONGE)_  
 
 Other permissions (SPIGOT ONLY):
 
-`multichatbridge.nick.special` Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$")
+`multichatspigot.nick.special` Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$")
 
-`multichatbridge.nick.color/colour` (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.) 
+`multichatspigot.nick.color/colour` (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.) 
 
-`multichatbridge.nick.format` (Ability to use format codes in nicknames) (&l &o etc.)
+`multichatspigot.nick.format` (Ability to use format codes in nicknames) (&l &o etc.)
 
-`multichatbridge.nick.anylength` (Allows nickname longer than 20 characters)
+`multichatspigot.nick.anylength` (Allows nickname longer than 20 characters)
 
 ***
 
@@ -33,13 +33,13 @@ The /realname command allows a player to find the real name of someone with a ni
 
 **`/realname <nickname>`**
 
-Permission: `multichatbridge.realname`
+Permission: `multichatspigot.realname`
 
 The realname command also supports partial matches (if you have the appropriate permission). These are by default limited to 10 results, but you can list ALL the results that match if you have the right permission. The reason this limit is in place by default is that the task could be computationally expensive, and you dont want players spamming `/realname .*` and listing everyone on your entire network's nickname...
 
-`multichatbridge.realname.partial` (Permission to allow partial nicknames to be found for a /realname query) 
+`multichatspigot.realname.partial` (Permission to allow partial nicknames to be found for a /realname query) 
 
-`multichatbridge.realname.nolimit` (Allows ALL matches for a realname query to be shown instead of limit 10)
+`multichatspigot.realname.nolimit` (Allows ALL matches for a realname query to be shown instead of limit 10)
 
 **How do partial matches work in /realname?**
 
@@ -58,3 +58,21 @@ The way this search for partial matches works is as follows:
 * If still no match was found, then MultiChat will treat the search term as a regular expression (regex) and see if it finds anyone that way.
 
 This means that the most relevant results will always be displayed. If you have players with nickname MinecraftPlayer123, and IPlayMinecraft, then doing /realname Minecraft will return the former. This makes the most sense! If you were searcing for the latter player, you would likely not search for "Minecraft" in /realname!
+
+***
+
+The /username command allows a player to find the username of someone if you cannot remember it exactly. It is currently only avaliable on **SPIGOT** (not Sponge).
+
+**`/username <query>`**
+
+Permission: `multichatspigot.username`
+
+The username command also supports partial matches (if you have the appropriate permission). These are by default limited to 10 results, but you can list ALL the results that match if you have the right permission. The reason this limit is in place by default is that the task could be computationally expensive, and you dont want players spamming `/username .*` and listing everyone on your entire network's nickname...
+
+`multichatspigot.username.partial` (Permission to allow partial names to be found for a /username query) 
+
+`multichatspigot.username.nolimit` (Allows ALL matches for a name query to be shown instead of limit 10)
+
+**How do partial matches work in /username?**
+
+Exactly the same as for /realname above. Please see that section!
