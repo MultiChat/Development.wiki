@@ -73,6 +73,9 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
     multichatspigot.realname (Allows player to use the /realname command)
     multichatspigot.realname.partial (Allows partial nicknames to be found for a /realname query)
     multichatspigot.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
+    multichatspigot.username (Allows player to use the /username command)
+    multichatspigot.username.partial (Allows partial names to be found for a /username query)
+    multichatspigot.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
     multichatspigot.reload (Reload MultiChatSpigot)
 
 ***
