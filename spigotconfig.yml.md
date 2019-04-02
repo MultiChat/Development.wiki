@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7.1" #
+version: "1.7.2" #
 ##################
 ```
 This is the config file version, do not edit or it could break your plugin!
@@ -116,3 +116,32 @@ multichat_placeholders:
 ```
 
 Here you can define additional placeholder (the defaults are "nickname" and "papi_displayname", just replace these or add more underneath). These placeholders will be available in other plugins such as essentials chat. If I defined a new placeholder called "server", then it would be usable with the placeholder "{multichat_server}".
+
+***
+
+```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                  MultiChat Nicknames                 | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Players will be blocked from using any nicknames on this list!
+# Regular expressions can be used
+# (?i) is the regular expression term to ignore case
+nickname_blacklist:
+- "(?i)Notch"
+- "(?i)Jeb"
+#- "[1234567890]+.*" # <-- Example to block any nicknames starting with a number!
+
+# Should a prefix be displayed before nicknames to differentiate them from real names?
+show_nickname_prefix: false
+
+# What should the prefix before nicknames be?
+nickname_prefix: "~"
+```
+These settings can be used to control how nicknames work on the local server. In the nickname blacklist you can specify nicknames you do not want players to be allowed to use. These work using regular expressions to make it easier. Putting the characters "(?i)" at the start will make it case-insensitive.
+
+If the prefix setting is set to true then MultiChat will display the prefix before a players nickname so it is clear that is not their real name.
+
+For example, if my name is Revilo410, I might be displayed in chat as "[Owner]Revilo410", but if I then nicknamed myself to "Revilo", I would be displayed as "[Owner]~Revilo". This is similar to plugins like Essentials.
