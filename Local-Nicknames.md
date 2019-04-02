@@ -17,6 +17,9 @@ _(`multichatsponge.nick.self` for SPONGE)_
 Permission (to set others nicknames): `multichatspigot.nick.others`  
 _(`multichatsponge.nick.others` for SPONGE)_  
 
+Permission (to be able to impersonate another players real name): `multichatspigot.nick.impersonate`
+_(`multichatsponge.nick.impersonate` for SPONGE)_  
+
 Other permissions (SPIGOT ONLY):
 
 `multichatspigot.nick.special` Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$")
