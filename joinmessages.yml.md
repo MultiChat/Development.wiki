@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7"   #
+version: "1.7.2" #
 ##################
 ```
 Plugin version, DO NOT EDIT OR YOUR CONFIG WILL BREAK!
