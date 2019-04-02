@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7"   #
+version: "1.7.2" #
 ##################
 ```
 Plugin version, do not edit or it will break your plugin!
@@ -296,3 +296,21 @@ ignorecommand:
 - blockchat
 ```
 Allows you to specify other command aliases for the ignore command. Useful if there are conflicts with other plugins.
+
+***
+
+```yaml
+############################################################
+# +------------------------------------------------------+ #
+# |                  Link / URL Controls                 | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Should MultiChat control which players can send links to chat?
+# If set to true, then only players with multichat.chat.link will be able to send links
+link_control: false
+
+# Message to replace links in chat with
+link_removal_message: "[LINK REMOVED]"
+```
+These settings allow you to control who can send links in chat. If "link_control" is set to true, then only players with the permission `multichat.chat.link` will be able to send links in chat. If a player without permission tries to send a link, then it will be replaced with the message in "link_removal_message".
