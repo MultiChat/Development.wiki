@@ -7,6 +7,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 ### Player Permissions
 
     multichat.chat.mode (Use /local and /global)
+    multichat.chat.link (Use links in chat - If this option is enabled in chatcontrol.yml)
     multichat.chat.channel (Use the basic /channel command)
     multichat.chat.channel.switch (Switch channels with the /channel command)
     multichat.chat.channel.hide (Hide channels)
@@ -70,6 +71,7 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
     multichatspigot.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
     multichatspigot.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
     multichatspigot.nick.anylength (Allows nickname longer than 20 characters)
+    multichatspigot.nick.impersonate (Allows use of the real name of another player as their nickname)
     multichatspigot.realname (Allows player to use the /realname command)
     multichatspigot.realname.partial (Allows partial nicknames to be found for a /realname query)
     multichatspigot.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
@@ -86,3 +88,4 @@ The nickname command is available on sponge as of version 1.4.2, it works in exa
 
     multichatsponge.nick.self (Ability to set a nickname for yourself)
     multichatsponge.nick.others (Allows player to nickname any players)
+    multichatsponge.nick.impersonate (Allows use of the real name of another player as their nickname)
