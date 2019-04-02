@@ -1,3 +1,13 @@
+## v1.7.2
+* Fixed a bug that incorrectly created the translations subdirectory on unix systems
+* Fixed a bug that prevented freezechat from working
+* Better error handling when malformed regex used in realname and username commands
+* Added more helpful debug messages when chat messages are sent between local servers and proxy server
+* Added checks for duplicate nicknames and impersonating another player using nicknames
+* Added nickname prefix option
+* Added nickname blacklist
+* Added option to prevent players without a permission node from sending links
+
 ## v1.7.1
 * Fixed a bug preventing Sponge nickname data being saved persistently
 * Added the "MultiChat Placeholders" feature
