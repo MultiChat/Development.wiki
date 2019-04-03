@@ -9,6 +9,7 @@ I'll let our reviews do the talking...
 * MultiChat is rated 5 stars on [spigotmc.org](https://www.spigotmc.org/resources/multichat.26204/)
 * MultiChat is compatible with **BungeeCord**, **Waterfall**, **Spigot**, **Paper**, **Bukkit** and **Sponge**
 * MultiChat can pull players prefixes from **LuckPerms**, **PEX**, **GroupManager** and any plugin that uses **Vault**
+* MultiChat supports plugins such as **DiscordSRV**, **Factions**, **Clans**, **PlaceholderAPI** and more!
 * MultiChat has a huge **range of config options** and **entirely customisable messages**
 
 ***
