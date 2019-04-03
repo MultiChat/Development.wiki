@@ -1,3 +1,7 @@
+## v1.7.3
+* Fixed a bug that caused all colour codes to disappear from the global chat in Sponge when PAPI was installed.
+* Corrections to the French translations
+
 ## v1.7.2
 * Fixed a bug that incorrectly created the translations subdirectory on unix systems
 * Fixed a bug that prevented freezechat from working
