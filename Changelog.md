@@ -1,3 +1,11 @@
+## v1.7.4
+* Better compatibility for Minecraft 1.7.
+* Added configurable nickname max lengths in spigot
+* Changed plugin channel names to be within the old 1.7 16 char limit
+* Spigot displaynames now correctly fetched, even when not set using Vault!
+* Fixed the issue that prevented the plugin working on 1.14
+* Added bstats metrics
+
 ## v1.7.3
 * Fixed a bug that caused all colour codes to disappear from the global chat in Sponge when PAPI was installed.
 * Corrections to the French translations
