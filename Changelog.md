@@ -1,3 +1,14 @@
+## v1.8
+* Added support for MySQL and SQLite for MultiChatSpigot
+* Added MultiChat Database Manager
+* Nicknames can be synced across multiple spigot servers using a MySQL database
+* Added migration command to convert from file based storage to SQL
+* Added "Proxy Execute" function that allows bungeecord commands to be executed from Spigot
+* Added privacy options to config.yml to disable logging for private messages, staff & group chat.
+* Fixed a potential deadlock that could occur if lots of players were online at once
+* Fixed an issue that stopped the MultiChat local format working when no_global was enabled
+* Many other minor bug fixes
+
 ## v1.7.5
 * Full compatibility for Minecraft 1.15
 * Minor bug fixes
