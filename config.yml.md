@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7.2" #
+version: "1.8"   #
 ##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
@@ -371,6 +371,17 @@ multichatexecutecommand:
 - gcommand
 ```
 Allows you to set the command aliases for the multichatexecute command. Useful for giving it a more memorable name, or if you have a conflict between plugins.
+
+***
+
+```yaml
+# Control what aspects of chat are logged by MultiChat (useful for GDPR etc.)
+privacy_settings:
+    log_pms: true
+    log_staffchat: true
+    log_groupchat: true
+```
+This allows you to turn off chat logging for private messages, staff chats and group chats which might cause privacy concerns for some networks due to GDPR etc.
 
 ***
 
