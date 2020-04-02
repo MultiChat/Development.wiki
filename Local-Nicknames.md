@@ -82,7 +82,7 @@ Exactly the same as for /realname above. Please see that section!
 
 ***
 
-##File Based Storage vs SQL Storage (SQLite & MySQL)
+## File Based Storage vs SQL Storage (SQLite & MySQL)
 
 MultiChatSpigot now offers 3 formats for storing nickname data: File based, SQLite and MySQL.
 
