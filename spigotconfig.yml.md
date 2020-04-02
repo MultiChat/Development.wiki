@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7.2" #
+version: "1.8"   #
 ##################
 ```
 This is the config file version, do not edit or it could break your plugin!
