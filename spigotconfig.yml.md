@@ -145,3 +145,24 @@ These settings can be used to control how nicknames work on the local server. In
 If the prefix setting is set to true then MultiChat will display the prefix before a players nickname so it is clear that is not their real name.
 
 For example, if my name is Revilo410, I might be displayed in chat as "[Owner]Revilo410", but if I then nicknamed myself to "Revilo", I would be displayed as "[Owner]~Revilo". This is similar to plugins like Essentials.
+
+***
+
+```yaml
+# Should MultiChat use a database to store nicknames instead of regular files?
+# (PLEASE NOTE THE SERVER MUST BE RESTARTED FOR THIS TO TAKE EFFECT)
+nickname_sql: false
+
+# If the above option is true, MultiChat will use SQLite by default. Set the below to true if you would prefer to use MySQL.
+mysql: false
+mysql_url: "" # For example "localhost:3306"
+mysql_database: "multichatspigot" # Put the name of your MySQL database here
+mysql_user: ""
+mysql_pass: ""
+
+```
+The above settings allow you to configure an SQL database for MultiChatSpigot. By setting nickname_sql to true MultiChat will start using SQLite for nicknames. You can migrate from file based storage to SQL by running /multichatspigot migratetosql from console. If you prefer to use MySQL instead of SQLite then set mysql: true as well as nickname_sql: true. You can then configure the settings for your MySQL below.
+
+Note that while it is possible to convert to SQL from file based storage, it is not yet possible to go back the other way.
+
+In order to run the /multichatspigot migratetosql command you need to have turned on the applicable SQL settings as described above and restarted your server.
