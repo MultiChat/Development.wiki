@@ -5,6 +5,7 @@
 * Added migration command to convert from file based storage to SQL
 * Added "Proxy Execute" function that allows bungeecord commands to be executed from Spigot
 * Added privacy options to config.yml to disable logging for private messages, staff & group chat.
+* Added config option to allow new player welcome messages to be displayed privately rather than broadcast.
 * Fixed a potential deadlock that could occur if lots of players were online at once
 * Fixed an issue that stopped the MultiChat local format working when no_global was enabled
 * Many other minor bug fixes
