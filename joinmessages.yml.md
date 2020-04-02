@@ -78,3 +78,15 @@ welcome: true
 welcome_message: "&dWelcome %NAME% to the network for the first time!"
 ```
 This section allows you to set a message to welcome players to your network for the first time. This means if a new player joins your server who hasn't logged in before, then this message will be displayed in addition to the regular join message.
+
+***
+
+```yaml
+
+# Should the welcome message be broadcast to the entire network?
+# TRUE = BROADCAST
+# FALSE = PRIVATE MESSAGE TO THE INDIVIDUAL PLAYER
+broadcast_welcome_message: true
+
+```
+This section allows you to decide if the welcome message should be a private message just to the new player, or if it should be broadcast to the entire network to announce that a new player has joined.
