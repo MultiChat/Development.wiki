@@ -127,3 +127,11 @@ Permission: `multichat.staff.spy`
 This will stop all chat messages being sent in the global chat until the same command is used. You can bypass this if you have the `multichat.chat.always` permission node.
 
 Permission: `multichat.chat.freeze`
+
+***
+
+**`/multichatspigot migratetosql`** [SPIGOT ONLY]
+
+This causes the migration of file based nickname storage on local spigot servers to an SQL format depending on the spigotconfig.yml file. In order for this command to work, there must be a valid nickname file in the MultiChatSpigot folder, and the server must be restarted with nickname_sql set to true. This command can only be run from the spigot console.
+
+Permission: _CONSOLE ONLY_
