@@ -88,7 +88,7 @@ Exactly the same as for /realname above. Please see that section!
 
 MultiChatSpigot now offers 3 formats for storing nickname data: File based, SQLite and MySQL.
 
-By default the nicknames are stored in a single file in the MultiChatSpigot folder. However, many users wished for a more optimised setup, so now (as of MultiChat 1.8) you can choose to store this nickname data in SQLite or MySQL. SQLite creates a local database file where data is stored. MySQL requires you to have an external MySQL server to connect to. The details for connecting to your server are in spigotconfig.yml.
+By default the nicknames are stored in a single file in the MultiChatSpigot folder. However, many users wished for a more optimised setup, so now (as of MultiChat 1.8) you can choose to store this nickname data in SQLite or MySQL. SQLite creates a local database file where data is stored. MySQL requires you to have an external MySQL server to connect to. The details for connecting to your server are in [spigotconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml).
 
 The benefit of using a MySQL server is that you can **sync your nickname data across all your local servers**. This means that multiple spigot servers can share the same nicknames, and if you set a nickname on one server then it will be mirrored on all the others.
 
