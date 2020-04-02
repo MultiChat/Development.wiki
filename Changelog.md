@@ -1,3 +1,7 @@
+## v1.7.5
+* Full compatibility for Minecraft 1.15
+* Minor bug fixes
+
 ## v1.7.4
 * Better compatibility for Minecraft 1.7.
 * Added configurable nickname max lengths in spigot
