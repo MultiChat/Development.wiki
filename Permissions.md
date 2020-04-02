@@ -79,6 +79,7 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
     multichatspigot.username.partial (Allows partial names to be found for a /username query)
     multichatspigot.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
     multichatspigot.reload (Reload MultiChatSpigot)
+    multichatspigot.pexecute (Allows player to execute proxy commands from local spigot servers)
 
 ***
 
