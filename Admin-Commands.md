@@ -70,6 +70,20 @@ Permission: `multichat.execute`
 
 ***
 
+**`/pexecute` [SPIGOT ONLY]**
+
+This command allows you to execute proxy commands from local spigot servers. For example, if you want to use the alert command from a spigot plugin, you can do `/pexecute alert Hello Everyone` or `/pxe alert Hello Everyone`. This will make the bungeecord / waterfall / other proxy server execute the command.
+
+It is simple, but can be used for a few useful tasks.
+
+There is also a function to cause players to execute the command instead of the console. This is using the -p flag. You can provide it with a regex to decide what players will use the command. `/pxe -p .* server lobby` will cause all your players to execute the proxy command /server lobby.
+
+If you dont understand regular expressions (regex), just Google it!
+
+Permission [SPIGOT ONLY]: `multichatspigot.pexecute`
+
+***
+
 **`/display <message>`**
 
 Will display the message to all players on the network. You may use any color or format codes in this message. It will default to just white text.
