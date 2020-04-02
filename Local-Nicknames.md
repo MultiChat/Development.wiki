@@ -2,6 +2,8 @@ While there is a standard way for spigot plugins to make their set prefixes etc.
 
 MultiChat hence features its own nickname command which can act as a replacement for the nickname command in plugins like Essentials. This command is part of MultiChatSpigot/MultiChatSponge, the local part of MultiChat that runs on your spigot/sponge server rather than on the proxy. This is because it is designed to emulate your normal nicknaming system.
 
+**IF YOU ARE LOOKING FOR THE SQLITE AND MYSQL OPTIONS - [CLICK HERE](https://github.com/MultiChat/Development/wiki/Local-Nicknames#file-based-storage-vs-sql-storage-sqlite--mysql)**
+
 ***
 
 The /nick command allows you to give a player a nickname. For example:
