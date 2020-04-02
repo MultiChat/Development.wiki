@@ -1,6 +1,6 @@
 While there is a standard way for spigot plugins to make their set prefixes etc. available for MultiChat to use (Vault), there is no set way for them to do this with nicknames. As such, it is impossible for MultiChat to use the nicknames set by other plugins.
 
-MultiChat hence features its own nickname command which can act as a replacement for the nickname command in plugins like essentials. This command is part of MultiChatBridge, the local part of MultiChat that runs on your spigot server rather than on bungeecord. This is because it is designed to emulate your normal nicknaming system.
+MultiChat hence features its own nickname command which can act as a replacement for the nickname command in plugins like Essentials. This command is part of MultiChatSpigot/MultiChatSponge, the local part of MultiChat that runs on your spigot/sponge server rather than on the proxy. This is because it is designed to emulate your normal nicknaming system.
 
 ***
 
@@ -79,3 +79,15 @@ The username command also supports partial matches (if you have the appropriate 
 **How do partial matches work in /username?**
 
 Exactly the same as for /realname above. Please see that section!
+
+***
+
+##File Based Storage vs SQL Storage (SQLite & MySQL)
+
+MultiChatSpigot now offers 3 formats for storing nickname data: File based, SQLite and MySQL.
+
+By default the nicknames are stored in a single file in the MultiChatSpigot folder. However, many users wished for a more optimised setup, so now (as of MultiChat 1.8) you can choose to store this nickname data in SQLite or MySQL. SQLite creates a local database file where data is stored. MySQL requires you to have an external MySQL server to connect to. The details for connecting to your server are in spigotconfig.yml.
+
+The benefit of using a MySQL server is that you can **sync your nickname data across all your local servers**. This means that multiple spigot servers can share the same nicknames, and if you set a nickname on one server then it will be mirrored on all the others.
+
+In order to convert existing file based nickname storage to SQL storage you need to run the **multichatspigot migratetosql** command from the spigot console. This goes through each user individually and adds their nicknames to your database. In order for this to work correctly an existing nickname file needs to be in the MultiChatSpigot folder, and the server must be restarted with nickname_sql enabled.
