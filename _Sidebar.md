@@ -17,6 +17,10 @@
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 * [**SQL**](https://github.com/MultiChat/Development/wiki/SQL)
 
+### Updates
+
+* Update from 1.7.5 to 1.8 (COMING SOON)
+
 ### Modules
 
 * [**Staff Chat**](https://github.com/MultiChat/Development/wiki/Staff-Chat)
