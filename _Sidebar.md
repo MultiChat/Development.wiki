@@ -2,6 +2,7 @@
 
 * [**Home**](https://github.com/MultiChat/Development/wiki)
 * [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
+* [**Update Instructions**](https://github.com/MultiChat/Development/wiki/Updates)
 
 ### Setup
 
@@ -16,10 +17,6 @@
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 * [**SQL**](https://github.com/MultiChat/Development/wiki/SQL)
-
-### Updates
-
-* Update from 1.7.5 to 1.8 (COMING SOON)
 
 ### Modules
 
