@@ -1,11 +1,13 @@
 ## v1.8
-* Added support for MySQL and SQLite for MultiChatSpigot
+* Added support for MySQL and SQLite for MultiChatSpigot AND MultiChatSponge
 * Added MultiChat Database Manager
-* Nicknames can be synced across multiple spigot servers using a MySQL database
+* Nicknames can be synced across multiple Spigot and Sponge servers using a MySQL database
 * Added migration command to convert from file based storage to SQL
-* Added "Proxy Execute" function that allows bungeecord commands to be executed from Spigot
+* Added "Proxy Execute" function that allows Proxy commands to be executed from Spigot & Sponge
 * Added privacy options to config.yml to disable logging for private messages, staff & group chat.
 * Added config option to allow new player welcome messages to be displayed privately rather than broadcast.
+* Re-built file based nickname storage in Sponge
+* Added more advanced name management system to Sponge (the same once that is used in Spigot)
 * Fixed a potential deadlock that could occur if lots of players were online at once
 * Fixed an issue that stopped the MultiChat local format working when no_global was enabled
 * Many other minor bug fixes
