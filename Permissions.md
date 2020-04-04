@@ -55,23 +55,21 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ## SPIGOT (MultiChatBridge)
 
-MultiChat features a built-in /nick command which is provided in the MultiChatBridge part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
+MultiChat features a built-in /nick command which is provided in the MultiChatSpigot part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
 
 The /nick command allows you to give a player a nickname. For example `/nick Revilo410 Revilo` will make my name in chat display as Revilo instead of Revilo410. To disable a nickname use `/nick Revilo410 off`.
 
-The /realname command allows a player to find the real name of someone with a nickname. It is currently only avaliable on SPIGOT.
+The /realname command allows a player to find the real name of someone with a nickname.
 
 _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`_
 
     multichatspigot.nick.self (Ability to set a nickname for yourself)
     multichatspigot.nick.others (Allows player to nickname any players)
-    multichatspigot.nick.format (Ability to use format codes in nicknames)
-    multichatspigot.nick.anylength (Allows nickname longer than 20 characters)
+    multichatspigot.nick.impersonate (Allows use of the real name of another player as their nickname)
     multichatspigot.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
     multichatspigot.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
     multichatspigot.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
-    multichatspigot.nick.anylength (Allows nickname longer than 20 characters)
-    multichatspigot.nick.impersonate (Allows use of the real name of another player as their nickname)
+    multichatspigot.nick.anylength (Allows nickname longer than the max value or shorter than the min value)
     multichatspigot.realname (Allows player to use the /realname command)
     multichatspigot.realname.partial (Allows partial nicknames to be found for a /realname query)
     multichatspigot.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
@@ -85,8 +83,18 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
 
 ## SPONGE (MultiChatSponge)
 
-The nickname command is available on sponge as of version 1.4.2, it works in exactly the same way as the spigot version.
+As of version 1.8, the Sponge nickname command is just as powerful as the Spigot one and commands such as /realname and /username are also now on Sponge!
 
     multichatsponge.nick.self (Ability to set a nickname for yourself)
     multichatsponge.nick.others (Allows player to nickname any players)
     multichatsponge.nick.impersonate (Allows use of the real name of another player as their nickname)
+    multichatsponge.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
+    multichatsponge.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
+    multichatsponge.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
+    multichatsponge.nick.anylength (Allows nickname longer than the max value or shorter than the min value)
+    multichatsponge.realname (Allows player to use the /realname command)
+    multichatsponge.realname.partial (Allows partial nicknames to be found for a /realname query)
+    multichatsponge.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
+    multichatsponge.username (Allows player to use the /username command)
+    multichatsponge.username.partial (Allows partial names to be found for a /username query)
+    multichatsponge.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
