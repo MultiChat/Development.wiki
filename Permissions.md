@@ -53,7 +53,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ***
 
-## SPIGOT (MultiChatBridge)
+## SPIGOT (MultiChatSpigot)
 
 MultiChat features a built-in /nick command which is provided in the MultiChatSpigot part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
 
