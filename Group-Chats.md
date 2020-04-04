@@ -70,7 +70,7 @@ Permission: `multichat.group`
 
 **`/gc <message>`**
 
-Send a message to your currently selected group chat.
+Send a message to your currently selected group chat. (Typing /gc on its own will toggle the chat)
 
 Permission: `multichat.group`
 
