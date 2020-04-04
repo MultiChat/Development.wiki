@@ -25,19 +25,15 @@ _(`multichatsponge.nick.impersonate` for SPONGE)_
 Other permissions:
 
 `multichatspigot.nick.special` Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$")
-
 _(`multichatsponge.nick.special` for SPONGE)_  
 
 `multichatspigot.nick.color/colour` (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.) 
-
 _(`multichatsponge.nick.color/colour` for SPONGE)_  
 
 `multichatspigot.nick.format` (Ability to use format codes in nicknames) (&l &o etc.)
-
 _(`multichatsponge.nick.format` for SPONGE)_  
 
 `multichatspigot.nick.anylength` (Allows nickname longer than the max length or shorter than the min length)
-
 _(`multichatsponge.nick.anylength` for SPONGE)_  
 
 ***
