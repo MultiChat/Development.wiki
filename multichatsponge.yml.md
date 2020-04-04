@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.7.2" #
+version: "1.8"   #
 ##################
 ```
 This is the config version, do not touch it or your plugin might break!
@@ -102,9 +102,20 @@ show_nickname_prefix: false
 
 # What should the prefix before nicknames be?
 nickname_prefix: "~"
+
+# The maximum length for nicknames
+nickname_length_limit: 20
+
+# The minimum length for nicknames
+nickname_length_min: 3
+
+# Should formatting codes such as "&3" be counted in the length of the nickname?
+nickname_length_limit_formatting: false
 ```
 These settings can be used to control how nicknames work on the local server. In the nickname blacklist you can specify nicknames you do not want players to be allowed to use. These work using regular expressions to make it easier. Putting the characters "(?i)" at the start will make it case-insensitive.
 
 If the prefix setting is set to true then MultiChat will display the prefix before a players nickname so it is clear that is not their real name.
 
 For example, if my name is Revilo410, I might be displayed in chat as "[Owner]Revilo410", but if I then nicknamed myself to "Revilo", I would be displayed as "[Owner]~Revilo". This is similar to plugins like Essentials.
+
+There are also options to control the min and max lengths of nicknames set (this can be overridden by giving players multichatsponge.nick.anylength permission)
