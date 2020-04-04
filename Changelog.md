@@ -6,8 +6,14 @@
 * Added "Proxy Execute" function that allows Proxy commands to be executed from Spigot & Sponge
 * Added privacy options to config.yml to disable logging for private messages, staff & group chat.
 * Added config option to allow new player welcome messages to be displayed privately rather than broadcast.
+* Added minimum length for nicknames in both Spigot and Sponge
 * Re-built file based nickname storage in Sponge
 * Added more advanced name management system to Sponge (the same once that is used in Spigot)
+* Added colour and format permissions to Sponge nickname command
+* Added special characters permission to Sponge nickname command
+* Added max length to Sponge nicknames and override permission
+* Added realname command to Sponge
+* Added username command to Sponge
 * Fixed a potential deadlock that could occur if lots of players were online at once
 * Fixed an issue that stopped the MultiChat local format working when no_global was enabled
 * Many other minor bug fixes
