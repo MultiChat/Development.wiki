@@ -17,6 +17,7 @@
 * Added max length to Sponge nicknames and override permission
 * Added realname command to Sponge
 * Added username command to Sponge
+* Added French Translation for all config files (Thanks to Nogapra!)
 * Fixed an issue where chat control settings, mute, freeze etc. would not apply to local chat
 * Fixed a potential deadlock that could occur if lots of players were online at once
 * Fixed an issue that stopped the MultiChat local format working when no_global was enabled
