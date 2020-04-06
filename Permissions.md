@@ -98,3 +98,4 @@ As of version 1.8, the Sponge nickname command is just as powerful as the Spigot
     multichatsponge.username (Allows player to use the /username command)
     multichatsponge.username.partial (Allows partial names to be found for a /username query)
     multichatsponge.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
+    multichatsponge.pexecute (Allows player to execute proxy commands from local sponge servers)
