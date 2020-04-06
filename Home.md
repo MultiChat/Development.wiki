@@ -25,6 +25,7 @@ Need support? Use the [**GitHub Issues**](https://github.com/MultiChat/Developme
   * [multichatsponge.yml](https://github.com/MultiChat/Development/wiki/multichatsponge.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
+* [**SQL**](https://github.com/MultiChat/Development/wiki/SQL)
 
 ### Modules
 
