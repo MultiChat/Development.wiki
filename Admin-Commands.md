@@ -70,7 +70,7 @@ Permission: `multichat.execute`
 
 ***
 
-**`/pexecute` [SPIGOT ONLY]**
+**`/pexecute` [SPIGOT & SPONGE]**
 
 This command allows you to execute proxy commands from local spigot servers. For example, if you want to use the alert command from a spigot plugin, you can do `/pexecute alert Hello Everyone` or `/pxe alert Hello Everyone`. This will make the bungeecord / waterfall / other proxy server execute the command.
 
@@ -81,6 +81,7 @@ There is also a function to cause players to execute the command instead of the 
 If you dont understand regular expressions (regex), just Google it!
 
 Permission [SPIGOT ONLY]: `multichatspigot.pexecute`
+Permission [SPONGE ONLY]: `multichatsponge.pexecute`
 
 ***
 
@@ -130,8 +131,8 @@ Permission: `multichat.chat.freeze`
 
 ***
 
-**`/multichatspigot migratetosql`** [SPIGOT ONLY]
+**`/multichatspigot migratetosql`** [SPIGOT & SPONGE ONLY]
 
-This causes the migration of file based nickname storage on local spigot servers to an SQL format depending on the spigotconfig.yml file. In order for this command to work, there must be a valid nickname file in the MultiChatSpigot folder, and the server must be restarted with nickname_sql set to true. This command can only be run from the spigot console.
+This causes the migration of file based nickname storage on local spigot servers to an SQL format depending on the spigotconfig.yml file. In order for this command to work, there must be a valid nickname file in the MultiChatSpigot/Sponge folder, and the server must be restarted with nickname_sql set to true. This command can only be run from the spigot console.
 
 Permission: _CONSOLE ONLY_
