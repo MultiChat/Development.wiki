@@ -25,7 +25,19 @@ If you wish to take option (2) then here is a brief summary of all the new chang
 * In [spigotconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml), added `nickname_length_min` option in the "Nicknames" section, and also added `nickname_sql`, and various MySQL options at the bottom.
 * In [multichatsponge.yml](https://github.com/MultiChat/Development/wiki/multichatsponge.yml), added `nickname_length_limit`, `nickname_length_min` and `nickname_length_limit_formatting` options in the "Nicknames" section, and also added `nickname_sql`, and various MySQL options at the bottom.
 
+#### SQL
 
+The biggest feature of this new update is MySQL and SQLite functionality for Spigot and Sponge nicknames. In order to use this, PLEASE BACKUP YOUR FILES FIRST! We provide a migration command to convert from the old file based storage to SQL, but errors can occur with any process like this so it is not worth risking losing your data!
+
+Please see the new [SQL wiki page](https://github.com/MultiChat/Development/wiki/SQL) for more details on this process.
+
+#### Sponge
+
+This update includes a load of new features for Sponge. Sponge has lagged behind spigot in terms for functionality, especially for things like nicknames, but no longer! This however does mean there could be lots of new bugs introduced!
+
+Please pay careful attention to the [permissions](https://github.com/MultiChat/Development/wiki/permissions) page which features lots of new permissions for sponge!
+
+All of the features for [nicknames](https://github.com/MultiChat/Development/wiki/local-nicknames) are now available for sponge as well as spigot.
 
 ## Updating to v1.7.5 from v1.7.4
 
