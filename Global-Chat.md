@@ -38,6 +38,8 @@ and
 
 These allow you to quickly swap between channels. (Permission: `multichat.chat.mode`)
 
+You can also use these commands to quickly speak into one of the channels using `/local <message>` or `/global <message>`
+
 ***
 
 To use the minecraft formatting codes in chat, players will need:
