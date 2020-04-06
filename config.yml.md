@@ -209,8 +209,16 @@ If this setting is true, then players will automatically be set to the default c
 # The /channel command has the following aliases (other than /channel)
 channelcommand:
 - ch
+
+# The /global command has the following aliases (other than /global)
+globalcommand:
+- g
+
+# The /local command has the following aliases (other than /local)
+localcommand:
+- l
 ```
-This allows you to define aliases for the channel command.
+This allows you to define aliases for the channel, local and global commands.
 
 ***
 
