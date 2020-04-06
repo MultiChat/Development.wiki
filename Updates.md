@@ -1,5 +1,9 @@
 This page provides instructions for updating MultiChat from one version to another. Please read and follow these instructions very carefully to prevent data loss or corruption.
 
+* [Update to 1.8](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v18-from-v175)
+* [Update to 1.8](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v18-from-v175)
+* [Update to 1.8](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v18-from-v175)
+
 ## Updating to v1.8 from v1.7.5
 
 MultiChat 1.8 adds several new features and if you do not follow these steps to update carefully then you may corrupt your server files!
