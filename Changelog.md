@@ -7,6 +7,8 @@
 * Added privacy options to config.yml to disable logging for private messages, staff & group chat.
 * Added config option to allow new player welcome messages to be displayed privately rather than broadcast.
 * Added minimum length for nicknames in both Spigot and Sponge
+* Improved the local and global commands to allow direct messaging with /global <message> etc.
+* Can now add aliases for local and global in the config.yml like /g and /l
 * Re-built file based nickname storage in Sponge
 * Added more advanced name management system to Sponge (the same once that is used in Spigot)
 * Added colour and format permissions to Sponge nickname command
@@ -14,8 +16,10 @@
 * Added max length to Sponge nicknames and override permission
 * Added realname command to Sponge
 * Added username command to Sponge
+* Fixed an issue where chat control settings, mute, freeze etc. would not apply to local chat
 * Fixed a potential deadlock that could occur if lots of players were online at once
 * Fixed an issue that stopped the MultiChat local format working when no_global was enabled
+* Fixed a bug that prevented the MultiChatExecute command working with Sponge
 * Many other minor bug fixes
 
 ## v1.7.5
