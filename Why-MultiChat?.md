@@ -6,7 +6,10 @@ I'll let our reviews do the talking...
 ![review4](https://i.imgur.com/mcreCfJ.png)
 ![review5](https://i.imgur.com/eF9S0KZ.png)
 
+![bstats](https://i.imgur.com/1Ex7Ook.png)
+
 * MultiChat is rated 5 stars on [spigotmc.org](https://www.spigotmc.org/resources/multichat.26204/)
+* MultiChat is one of the most popular Bungeecord plugins according to **bstats**
 * MultiChat is compatible with **BungeeCord**, **Waterfall**, **Spigot**, **Paper**, **Bukkit** and **Sponge**
 * MultiChat can pull players prefixes from **LuckPerms**, **PEX**, **GroupManager** and any plugin that uses **Vault**
 * MultiChat supports plugins such as **DiscordSRV**, **Factions**, **Clans**, **PlaceholderAPI** and more!
