@@ -39,6 +39,14 @@ Please pay careful attention to the [permissions](https://github.com/MultiChat/D
 
 All of the features for [nicknames](https://github.com/MultiChat/Development/wiki/local-nicknames) are now available for sponge as well as spigot.
 
+#### Other Information
+
+This update includes lots of bug fixes and smaller changes. Commands such as /local and /global can now be used to send messages directly to those channels without swapping to them. You can use /local <message> for example. There are also now aliases for these commands in config.yml to let you use things like /g <message> as a shortcut.
+
+This update adds the /pexecute command that lets you execute commands on your proxy server from spigot / sponge servers. This is the opposite of the /mce (multichat execute) command that was introduced a while ago now that lets you run spigot / sponge commands from the proxy server.
+
+Please see the [changelog](https://github.com/MultiChat/Development/wiki/changelog) here for a full list of changes.
+
 ## Updating to v1.7.5 from v1.7.4
 
 * No major steps required, just backup all folders as usual in case of errors
