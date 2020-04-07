@@ -131,7 +131,7 @@ Permission: `multichat.chat.freeze`
 
 ***
 
-**`/multichatspigot migratetosql`** / **`/multichatspigot migratetosql`** [SPIGOT & SPONGE ONLY]
+**`/multichatspigot migratetosql`** / **`/multichatsponge migratetosql`** [SPIGOT & SPONGE ONLY]
 
 This causes the migration of file based nickname storage on local spigot/sponge servers to an SQL format depending on the spigotconfig.yml/multichatsponge.yml file. In order for this command to work, there must be a valid nickname file in the MultiChatSpigot/Sponge folder, and the server must be restarted with nickname_sql set to true. This command can only be run from the spigot console.
 
