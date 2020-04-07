@@ -28,7 +28,7 @@ Many of the config files now have new options. There are 3 courses of action you
 If you wish to take option (2) then here is a brief summary of all the new changes to config files to help you with your manual updating process:
 
 * In [config.yml](https://github.com/MultiChat/Development/wiki/config.yml), added `globalcommand` and `localcommand` options for aliases in the "Chat Channels" section. Added `privacy_settings` option to the end of the file in the "Other" section.
-* In [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml), added `broadcast_welcome_message` option to the end of the file.
+* In [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml), added `private_welcome` and `private_welcome_message` option to the end of the file.
 * In [spigotconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml), added `nickname_length_min` option in the "Nicknames" section, and also added `nickname_sql`, and various MySQL options at the bottom.
 * In [multichatsponge.yml](https://github.com/MultiChat/Development/wiki/multichatsponge.yml), added `nickname_length_limit`, `nickname_length_min` and `nickname_length_limit_formatting` options in the "Nicknames" section, and also added `nickname_sql`, and various MySQL options at the bottom.
 
