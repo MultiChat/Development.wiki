@@ -5,7 +5,7 @@
 * Added migration command to convert from file based storage to SQL
 * Added "Proxy Execute" function that allows Proxy commands to be executed from Spigot & Sponge
 * Added privacy options to config.yml to disable logging for private messages, staff & group chat.
-* Added config option to allow new player welcome messages to be displayed privately rather than broadcast.
+* Added config option to allow new player welcome messages to be displayed privately or broadcast or both
 * Added minimum length for nicknames in both Spigot and Sponge
 * Added permission to bypass nickname blacklist (multichatspigot.nick.blacklist/multichatsponge.nick.blacklist)
 * Improved the local and global commands to allow direct messaging with /global <message> etc.
