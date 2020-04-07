@@ -67,7 +67,7 @@ These are the message formats for joining and leaving the server. `silentjoin` a
 
 ```yaml
 
-# Should a welcome message be displayed the first time a player joins the network?
+# Should a welcome message be broadcast to the network the first time a player joins?
 
 welcome: true
 
@@ -77,16 +77,19 @@ welcome: true
 
 welcome_message: "&dWelcome %NAME% to the network for the first time!"
 ```
-This section allows you to set a message to welcome players to your network for the first time. This means if a new player joins your server who hasn't logged in before, then this message will be displayed in addition to the regular join message.
+This section allows you to set a message to broadcast a welcome to new players of your network the first time they join. This means if a new player joins your server who hasn't logged in before, then this message will be broadcast to the network in addition to the regular join message.
 
 ***
 
 ```yaml
 
-# Should the welcome message be broadcast to the entire network?
-# TRUE = BROADCAST
-# FALSE = PRIVATE MESSAGE TO THE INDIVIDUAL PLAYER
-broadcast_welcome_message: true
+# Should a private welcome message (separate to the one above) be sent to the player the first time they join the network?
 
+private_welcome: false
+
+# Define the private welcome message here
+# USES STANDARD MINECRAFT '&X' COLOUR/FORMAT CODES
+# %NAME% = The name of the sender
+private_welcome_message: "&5Hi there %NAME%, please make sure you read the /rules!"
 ```
-This section allows you to decide if the welcome message should be a private message just to the new player, or if it should be broadcast to the entire network to announce that a new player has joined.
+This section allows you to decide if there should also be a welcome message sent privately to that player to welcome them to the network. This message is completely separate to the one above, you can use either or both.
