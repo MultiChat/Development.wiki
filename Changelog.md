@@ -1,3 +1,7 @@
+## v1.8.1
+* Fixed a critical security vulnerability introduced in MultiChat 1.8
+* Fixed an issue where nickname prefixes would be displayed in front of everyone's name regardless of if they had a nickname (when using SQL mode).
+
 ## v1.8
 * Added support for MySQL and SQLite for MultiChatSpigot AND MultiChatSponge
 * Added MultiChat Database Manager
