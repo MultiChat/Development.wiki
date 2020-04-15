@@ -1,7 +1,7 @@
 ## Navigation
 
 * [**Home**](https://github.com/MultiChat/Development/wiki)
-* [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat%3F)
+* [**Why MultiChat?**](https://github.com/MultiChat/Development/wiki/Why-MultiChat)
 * [**Update Instructions**](https://github.com/MultiChat/Development/wiki/Updates)
 
 ### Setup
