@@ -1,4 +1,4 @@
-## MultiChat (Proxy Permissions - Bungeecord, Waterfall, Travertine etc.)
+## MultiChat (Proxy) Permissions - Bungeecord, Waterfall, Travertine etc.)
 
 MultiChat requires many permissions to be given to your players in order for them to use the plugin. The majority of MultiChat's permissions are currently for your proxy server. This means they need to be set on Bungeecord, Waterfall Travertine or whatever proxy you currently use. You will likely need a permissions plugin which is compatible with your proxy, for example LuckPermsBungee or BungeePerms.
 
@@ -53,7 +53,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ***
 
-## MultiChatLocal (These are the permissions to be given on your individual Minecraft servers)
+## MultiChatLocal Permissions (To be set on your individual Minecraft servers)
 
 ### SPIGOT
 
