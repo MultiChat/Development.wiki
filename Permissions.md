@@ -55,6 +55,8 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ## MultiChatLocal Permissions (To be set on your individual Minecraft servers)
 
+Please note in an update soon, all old "multichatspigot" and "multichatsponge" permissions will be combined to become "multichatlocal"
+
 ### SPIGOT
 
 MultiChat features a built-in /nick command which is provided in the MultiChatSpigot part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
