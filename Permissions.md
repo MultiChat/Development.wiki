@@ -84,7 +84,7 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
 
 ***
 
-### SPONGE (MultiChatSponge)
+### SPONGE
 
 As of version 1.8, the Sponge nickname command is just as powerful as the Spigot one and commands such as /realname and /username are also now on Sponge!
 
