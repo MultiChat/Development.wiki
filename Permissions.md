@@ -1,6 +1,6 @@
-## BUNGEECORD
+## MultiChat (Proxy Permissions - Bungeecord, Waterfall, Travertine etc.)
 
-MultiChat requires many BungeeCord permissions to be given to your players in order for them to use the plugin. This lets you have absolute control over what they can and cannot do.
+MultiChat requires many permissions to be given to your players in order for them to use the plugin. The majority of MultiChat's permissions are currently for your proxy server. This means they need to be set on Bungeecord, Waterfall Travertine or whatever proxy you currently use. You will likely need a permissions plugin which is compatible with your proxy, for example LuckPermsBungee or BungeePerms.
 
 I've sectioned off the permissions between "player permissions", "staff permissions", and "admin permissions", but you may want to move them around between different ranks to suit your server, this is just my guideline.
 
@@ -53,7 +53,9 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ***
 
-## SPIGOT (MultiChatSpigot)
+## MultiChatLocal (These are the permissions to be given on your individual Minecraft servers)
+
+### SPIGOT
 
 MultiChat features a built-in /nick command which is provided in the MultiChatSpigot part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
 
@@ -82,7 +84,7 @@ _Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`
 
 ***
 
-## SPONGE (MultiChatSponge)
+### SPONGE (MultiChatSponge)
 
 As of version 1.8, the Sponge nickname command is just as powerful as the Spigot one and commands such as /realname and /username are also now on Sponge!
 
