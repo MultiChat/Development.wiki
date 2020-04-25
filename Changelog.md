@@ -1,3 +1,16 @@
+## v1.8.2
+* This version features the complete back-end refactor to MultiChatLocal
+* Spigot and Sponge now share the exact same features as each other and will be maintained through a common codebase
+* All multichatspigot and multichatsponge permissions are renamed to multichatlocal
+* The multichatspigot and multichatsponge commands have been renamed to multichatlocal
+* The sponge config files have been re-located to the correct multichat config folder (NOTE: This means you will need to move your files to this new location in order for them to work!)
+* Added basic support for plugins like Magibridge on Sponge (in the same way Spigot has support for DiscordSRV)
+* Added a reload command for Sponge
+* Support the /sponge plugins reload command for Sponge
+* Added debug commands for Spigot and Sponge via /multichatlocal debug
+* Added a nicer error when a regular expression goes wrong, rather than spamming the console
+* Loads of backend optimisations
+
 ## v1.8.1
 * Fixed a critical security vulnerability introduced in MultiChat 1.8
 * Fixed an issue where nickname prefixes would be displayed in front of everyone's name regardless of if they had a nickname (when using SQL mode).
