@@ -1,4 +1,5 @@
-## v1.8.2
+## v1.9
+* This update is a "stepping-stone" update to MultiChat 2.0 which will include loads of new features and SQL support across all of MultiChat's functions
 * This version features the complete back-end refactor to MultiChatLocal
 * Spigot and Sponge now share the exact same features as each other and will be maintained through a common codebase
 * All multichatspigot and multichatsponge permissions are renamed to multichatlocal
