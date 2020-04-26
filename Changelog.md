@@ -12,6 +12,7 @@
 * Added debug commands for Spigot and Sponge via /multichatlocal debug
 * Added a nicer error when a regular expression goes wrong, rather than spamming the console
 * Fixed an issue with one of the Post Events triggered by MultiChat
+* Fixed several null pointer exceptions
 * Loads of backend optimisations
 
 ## v1.8.1
