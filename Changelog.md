@@ -6,6 +6,7 @@
 * All multichatspigot and multichatsponge permissions are renamed to multichatlocal
 * The multichatspigot and multichatsponge commands have been renamed to multichatlocal
 * The sponge config files have been re-located to the correct multichat config folder (NOTE: This means you will need to move your files to this new location in order for them to work!)
+* Added support for towny and many other plugins that have their own "chat channels" through the use of channel forcing in the MultiChatLocal configs.
 * Added basic support for plugins like Magibridge on Sponge (in the same way Spigot has support for DiscordSRV)
 * Added a reload command for Sponge
 * Support the /sponge plugins reload command for Sponge
