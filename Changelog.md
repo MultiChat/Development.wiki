@@ -1,15 +1,14 @@
 ## v1.9
-* This update is a "stepping-stone" update to MultiChat 2.0 which will include loads of new features on the proxy side and SQL support across all of MultiChat's function
-* Databases now use connection pools and have been optimised
-* This version features the complete back-end refactor to MultiChatLocal
-* Spigot and Sponge now share the exact same features as each other and will be maintained through a common codebase
+* This update is a "stepping-stone" update to MultiChat 2.0 which will include loads of new features on the proxy side and SQL support across all of MultiChat's functions
+* Databases have been optimised using connection pools
+* MultiChatSpigot and MultiChatSponge have been refactored to form MultiChatLocal
+* Spigot and Sponge now share the exact same features as each other and will be maintained through this common codebase
 * All multichatspigot and multichatsponge permissions are renamed to multichatlocal
 * The multichatspigot and multichatsponge commands have been renamed to multichatlocal
 * The sponge config files have been re-located to the correct multichat config folder (NOTE: This means you will need to move your files to this new location in order for them to work!)
-* Added support for towny and many other plugins that have their own "chat channels" through the use of channel forcing in the MultiChatLocal configs.
-* Channel forcing can also be used to use Essentials local chat range and shout features
-* Added basic support for plugins like Magibridge on Sponge (in the same way Spigot has support for DiscordSRV)
-* Added support for using features such as Nucelus' chat formatting on Sponge
+* Added support for towny and many other plugins that have their own "chat channels" through the use of channel forcing in the MultiChatLocal config.
+* Channel forcing can also be used to use Essentials local chat range and shout features.
+* Added basic support for plugins like Magibridge on Sponge (in the same way Spigot had support for DiscordSRV)
 * Added a reload command for Sponge
 * Support the /sponge plugins reload command for Sponge
 * Added the "MultiChatPlaceholders" feature to sponge to use placeholders like {multichat_nickname} in other plugins' chat formats like Nucelus
