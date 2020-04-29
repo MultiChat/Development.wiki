@@ -17,9 +17,8 @@ STEP 1: BACKUP
 STEP 2: SPONGE SPECIFIC INSTRUCTIONS  
 STEP 3: SPIGOT SPECIFIC INSTRUCTIONS  
 STEP 4: CONFIG INSTRUCTIONS  
-STEP 5: PEMISSION CHANGES  
-STEP 6: COMMAND CHANGES  
-STEP 7: OTHER INFORMATION  
+STEP 5: PEMISSION CHANGES   
+STEP 6: OTHER INFORMATION  
 
 #### (1) Backup
 
@@ -104,7 +103,7 @@ WHERE `permission` LIKE 'multichatspigot%';
 replace luckperms_group_permissions according to your own needs
 ```
 
-#### Other Information
+#### (6) Other Information
 
 The older /multichatspigot or /multichatsponge commands that allowed you to reload the server, perform migration to SQL etc. are now also renamed to /multichatlocal.
 
