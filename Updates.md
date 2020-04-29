@@ -33,7 +33,7 @@ To do this, follow these simple steps:
 4. Navigate to your "config" folder in your Sponge root folder
 5. If a subfolder called "multichat" already exists then go into this subfolder, otherwise you will need to create it.
 6. Paste the "multichatsponge.yml" file into this folder. (There may already be a multichatsponge.db file there already. This is just your SQLite database used for nicknames.)
-7. Return to the root folder of your Sponeg server
+7. Return to the root folder of your Sponge server
 8. Copy the file "multichat_namedata" (This is your file based nickname storage if you are not using SQL)
 9. Go back to the "config" folder, then the "multichat" subfolder.
 10. Paste the "multichat_namedata" file.
@@ -54,6 +54,15 @@ For BOTH Spigot AND Sponge, you need to re-name your config files to "localconfi
 
 SPONGE: "multichatsponge.yml" --> "localconfig.yml"
 SPIGOT: "spigotconfig.yml" --> "localconfig.yml"
+
+For BOTH Spigot AND Sponge you also need to rename your SQLite database file (if using SQL for nicknames and NOT using MySQL).
+
+SPONGE: "multichatsponge.db" --> "multichatlocal.db"
+SPIGOT: "multichatspigot.db" --> "multichatlocal.db"
+
+For Sponge you need to rename the nickname data file called "multichat_namedata" to "namedata.dat" (in line with Spigot.)
+
+SPONGE: "multichat_namedata" --> "namedata.dat"
 
 Many of the config files now have new options. There are 3 courses of action you can take.
 
