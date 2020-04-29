@@ -1,5 +1,5 @@
 ## v1.9
-* This update is a "stepping-stone" update to MultiChat 2.0 which will include loads of new features on the proxy side and SQL support across all of MultiChat's functions
+* This update is a "stepping-stone" update on the way to MultiChat 2.0 which will include loads of new features on the proxy side and SQL support across all of MultiChat's functions
 * Databases have been optimised using connection pools
 * MultiChatSpigot and MultiChatSponge have been refactored to form MultiChatLocal
 * Spigot and Sponge now share the exact same features as each other and will be maintained through this common codebase
@@ -9,13 +9,14 @@
 * Added support for towny and many other plugins that have their own "chat channels" through the use of channel forcing in the MultiChatLocal config.
 * Channel forcing can also be used to use Essentials local chat range and shout features.
 * Added basic support for plugins like Magibridge on Sponge (in the same way Spigot had support for DiscordSRV)
-* Added a reload command for Sponge
+* Added a reload command for Sponge (like Spigot already had)
 * Support the /sponge plugins reload command for Sponge
 * Added the "MultiChatPlaceholders" feature to sponge to use placeholders like {multichat_nickname} in other plugins' chat formats like Nucelus
 * You can now override MultiChat's formatting on Sponge (for local, or both global and local)
 * Added debug commands for Spigot and Sponge via /multichatlocal debug
 * Added a nicer error when a regular expression goes wrong, rather than spamming the console
 * Fixed an issue with one of the Post Events triggered by MultiChat
+* Fixed the error recevied in client's consoles as a result of plugin messages not being marked as completed
 * Fixed several null pointer exceptions
 * Loads of backend optimisations
 
