@@ -52,7 +52,7 @@ This is part of the effort to combine the spigot and sponge codebase. And to pro
 
 For BOTH Spigot AND Sponge, you need to re-name your config files to "localconfig.yml". The files you need to re-name are shown below:
 
-SPONGE: "multichatsponge.yml" --> "localconfig.yml"
+SPONGE: "multichatsponge.yml" --> "localconfig.yml" 
 SPIGOT: "spigotconfig.yml" --> "localconfig.yml"
 
 For BOTH Spigot AND Sponge you also need to rename your SQLite database file (if using SQL for nicknames and NOT using MySQL).
