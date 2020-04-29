@@ -50,19 +50,19 @@ This is part of the effort to combine the spigot and sponge codebase. And to pro
 
 #### Configs
 
-For BOTH Spigot AND Sponge, you need to re-name your config files to "localconfig.yml". The files you need to re-name are shown below:
+For **BOTH Spigot AND Sponge**, you need to re-name your config files to "localconfig.yml". The files you need to re-name are shown below:
 
-SPONGE: "multichatsponge.yml" --> "localconfig.yml"  
-SPIGOT: "spigotconfig.yml" --> "localconfig.yml"
+SPONGE: `"multichatsponge.yml" --> "localconfig.yml"`  
+SPIGOT: `"spigotconfig.yml" --> "localconfig.yml"`
 
-For BOTH Spigot AND Sponge you also need to rename your SQLite database file (if using SQL for nicknames and NOT using MySQL).
+For **BOTH Spigot AND Sponge** you also need to rename your SQLite database file (if using SQL for nicknames and NOT using MySQL).
 
-SPONGE: "multichatsponge.db" --> "multichatlocal.db"  
-SPIGOT: "multichatspigot.db" --> "multichatlocal.db"
+SPONGE: `"multichatsponge.db" --> "multichatlocal.db"`  
+SPIGOT: `"multichatspigot.db" --> "multichatlocal.db"`
 
-For Sponge you need to rename the nickname data file called "multichat_namedata" to "namedata.dat" (in line with Spigot.)
+For **Sponge** you need to rename the nickname data file called "multichat_namedata" to "namedata.dat" (in line with Spigot.)
 
-SPONGE: "multichat_namedata" --> "namedata.dat"
+SPONGE: `"multichat_namedata" --> "namedata.dat"`
 
 Many of the config files now have new options. There are 3 courses of action you can take.
 
