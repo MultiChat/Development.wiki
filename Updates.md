@@ -13,13 +13,13 @@ This page provides instructions for updating MultiChat from one version to anoth
 
 MultiChat 1.9 features a complete re-code of the Spigot and Sponge parts of the plugin. This update acts as a "stepping stone" on the way to version 2.0 which will feature a full re-code for Bungeecord and feature SQL support across the whole of MultiChat. **If you do not follow these instructions, then you WILL prevent MultiChat from working on your server.**
 
-STEP 1: BACKUP
-STEP 2: SPONGE SPECIFIC INSTRUCTIONS
-STEP 3: SPIGOT SPECIFIC INSTRUCTIONS
-STEP 4: CONFIG INSTRUCTIONS
-STEP 5: PEMISSION CHANGES
-STEP 6: COMMAND CHANGES
-STEP 7: OTHER INFORMATION
+STEP 1: BACKUP  
+STEP 2: SPONGE SPECIFIC INSTRUCTIONS  
+STEP 3: SPIGOT SPECIFIC INSTRUCTIONS  
+STEP 4: CONFIG INSTRUCTIONS  
+STEP 5: PEMISSION CHANGES  
+STEP 6: COMMAND CHANGES  
+STEP 7: OTHER INFORMATION  
 
 #### (1) Backup
 
