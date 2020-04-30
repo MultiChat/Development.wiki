@@ -318,8 +318,8 @@ If you have tried all these options and it still doesn't work, then please [seek
 
 Please choose the option most applicable to you:
 
-* (3.1) The issue says Display Names cannot be longer than 16 characters
-* (3.2) The issue is a NULL POINTER EXCEPTION
+* (3.1) [The issue says Display Names cannot be longer than 16 characters](https://github.com/MultiChat/Development/wiki/Troubleshooting#31-the-issue-says-display-names-cannot-be-longer-than-16-characters)
+* (3.2) [The issue is a NULL POINTER EXCEPTION](https://github.com/MultiChat/Development/wiki/Troubleshooting#32-the-issue-is-a-null-pointer-exception)
 
 ***
 .  
