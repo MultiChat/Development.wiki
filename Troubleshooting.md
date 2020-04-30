@@ -18,7 +18,7 @@ Firstly, please select the category that most applies to you:
 
 
 
-
+***
 
 # (1) Plugin commands/permissions are missing or not working
 
@@ -37,7 +37,7 @@ Please choose the category that most applies to you:
 
 
 
-
+***
 
 ## (1.1) Some commands are available (like /nick), but not others
 
@@ -61,7 +61,7 @@ Please select the most relevant option below:
 
 
 
-
+***
 
 ### (1.1.1) I do not know what a proxy server / bungeecord is
 
@@ -89,7 +89,7 @@ Unfortunately right now MultiChat only supports the Bungeecord proxy, and by ext
 
 
 
-
+***
 
 ## (1.2) I don't have permission to use commands even when I am opped
 
@@ -109,7 +109,7 @@ If you already use LuckPerms, then it is possible to sync your existing permissi
 
 
 
-
+***
 
 # (2) Chat is not appearing on some or all servers
 
@@ -128,7 +128,7 @@ Please choose the situation that most applies to you:
 
 
 
-
+***
 
 ## (2.1) I am sending chat messages but they are not going to any of my other servers
 
@@ -160,7 +160,7 @@ Now, make sure that IP-FORWARDING is turned ON for all your spigot/sponge server
 
 
 
-
+***
 
 # (3) There are errors in console
 
