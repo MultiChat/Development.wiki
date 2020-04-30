@@ -9,15 +9,16 @@ Firstly, please select the category that most applies to you:
 * (3) [There are errors in console](https://github.com/MultiChat/Development/wiki/Troubleshooting#3-there-are-errors-in-console)
 
 ***
-  
-  
-  
-  
-  
-  
-  
-  
-  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 ***
 
 # (1) Plugin commands/permissions are missing or not working
