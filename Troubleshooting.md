@@ -19,6 +19,26 @@ Firstly, please select the category that most applies to you:
 .  
 .  
 .  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 ***
 
 # (1) Plugin commands/permissions are missing or not working
@@ -29,6 +49,26 @@ Please choose the category that most applies to you:
 * (1.2) [I don't have permission to use commands even when I am opped](https://github.com/MultiChat/Development/wiki/Troubleshooting#12-i-dont-have-permission-to-use-commands-even-when-i-am-opped)
 
 ***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 .  
 .  
 .  
@@ -54,6 +94,26 @@ Please select the most relevant option below:
 * (1.1.3) [I use a different proxy like Lilypad or Velocity](https://github.com/MultiChat/Development/wiki/Troubleshooting#113-i-use-a-different-proxy-like-lilypad-or-velocity)
 
 ***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 .  
 .  
 .  
@@ -93,6 +153,26 @@ Unfortunately right now MultiChat only supports the Bungeecord proxy, and by ext
 .  
 .  
 .  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 ***
 
 ## (1.2) I don't have permission to use commands even when I am opped
@@ -114,6 +194,26 @@ If you already use LuckPerms, then it is possible to sync your existing permissi
 .  
 .  
 .  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 ***
 
 # (2) Chat is not appearing on some or all servers
@@ -124,6 +224,26 @@ Please choose the situation that most applies to you:
 * (2.2) Chat works on some servers, but not others
 
 ***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 .  
 .  
 .  
@@ -157,6 +277,26 @@ If it is still not working then check your multichat "config.yml" file. Make sur
 Now, make sure that IP-FORWARDING is turned ON for all your spigot/sponge servers. (This can be done in the spigot.yml file for Spigot and see [this link](https://docs.spongepowered.org/stable/en/server/getting-started/bungeecord.html#player-information-forwarding-also-known-as-ip-forwarding) for Sponge.) If IP forwarding is not enabled, then the player UUIDs being used by the proxy and spigot/sponge servers do not match, and MultiChat will be unable to send any messages. Try doing /multichat debug in your proxy console and then sending chat messages in game. If you see any notice like "Message abandoned", "Could not find player", "Is IP forwarding on?", then you still have not enabled your IP forwarding correctly!
 
 ***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 .  
 .  
 .  
