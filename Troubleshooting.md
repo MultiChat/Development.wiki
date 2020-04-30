@@ -1,12 +1,13 @@
 Hello and welcome to the new troubleshooting page for MultiChat.
 
-Here you can find solutions to the most common problems that can occur when setting up the plugin. If you cannot find the solution to your problem here, then please SEEK FURTHER SUPPORT.
+Here you can find solutions to the most common problems that can occur when setting up the plugin.
 
 Firstly, please select the category that most applies to you:
 
 * (1) [Plugin commands/permissions are missing or not working](https://github.com/MultiChat/Development/wiki/Troubleshooting#1-plugin-commandspermissions-are-missing-or-not-working)
 * (2) [Chat is not appearing on some or all servers](https://github.com/MultiChat/Development/wiki/Troubleshooting#2-chat-is-not-appearing-on-some-or-all-servers)
 * (3) [There are errors in console](https://github.com/MultiChat/Development/wiki/Troubleshooting#3-there-are-errors-in-console)
+* (4) [My problem does not relate to any of the above](https://github.com/MultiChat/Development/wiki/Troubleshooting#seek-further-support)
 
 ***
 .  
@@ -266,6 +267,8 @@ If it is still not working then check your multichat "config.yml" file. Is globa
 
 In 99.9% of cases, the "fetch_spigot_displaynames" option MUST be TRUE. If you have this set to FALSE, then it is probably stopping your chat working! Please set "fetch_spigot_displaynames" to true to fix your issue. (Even if you use Sponge, this option will still need to be true. It is a 'legacy' setting that was created before we supported Sponge.)
 
+If you have tried all these options and it still does not work, please [seek further support](https://github.com/MultiChat/Development/wiki/Troubleshooting#seek-further-support).
+
 ## (2.2) Chat works on some servers, but not others
 
 If chat messages are working for some servers but not others, then please make sure the multichat plugin jar file is on ALL of your spigot/sponge servers.
@@ -275,6 +278,8 @@ If you are confident that you have placed the MultiChat jar on ALL your servers,
 If it is still not working then check your multichat "config.yml" file. Make sure the servers that aren't working are NOT listed in the "no_global" section as this excludes them from global chat.
 
 Now, make sure that IP-FORWARDING is turned ON for all your spigot/sponge servers. (This can be done in the spigot.yml file for Spigot and see [this link](https://docs.spongepowered.org/stable/en/server/getting-started/bungeecord.html#player-information-forwarding-also-known-as-ip-forwarding) for Sponge.) If IP forwarding is not enabled, then the player UUIDs being used by the proxy and spigot/sponge servers do not match, and MultiChat will be unable to send any messages. Try doing /multichat debug in your proxy console and then sending chat messages in game. If you see any notice like "Message abandoned", "Could not find player", "Is IP forwarding on?", then you still have not enabled your IP forwarding correctly!
+
+If you have tried all these options and it still doesn't work, then please [seek further support](https://github.com/MultiChat/Development/wiki/Troubleshooting#seek-further-support).
 
 ***
 .  
@@ -316,6 +321,88 @@ Please choose the option most applicable to you:
 * (3.1) The issue says Display Names cannot be longer than 16 characters
 * (3.2) The issue is a NULL POINTER EXCEPTION
 
+***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+***
+
+## (3.1) The issue says Display Names cannot be longer than 16 characters
+
+This means you are using Minecraft version 1.7, or the Travertine (or Flamecord / similar) proxy which has support for Minecraft 1.7.
+
+In Minecraft 1.7, player display names were limited to 16 characters long. You are probably setting the display name for your players to include extra data like their prefix, and maybe even a suffix. Unfortunately, this is not supported by Minecraft 1.7.
+
+You will need to set the display name to be something that is lesson that 16 characters. Either use MultiChat's config.yml to set the display name using `display_name_format="%NAME%"` to use regular player names. OR, you can still use MultiChat nicknames as the display name using `display_name_format="%NICK%"`... HOWEVER, you must make sure your player's nicknames are not longer than 16 characters long (including format codes). You can configure the min and max length of nicknames in the local config files for MultiChat on your spigot and sponge servers.
+
+You might be worried about how you will display prefixes if you cannot set them in the displayname? Before, you probably had displayname as "%PREFIX%%NICK%%SUFFIX", and then your chat formats might have been like: "%SERVER% %DISPLAYNAME%:". You can still use your prefixes as you did before! Just set your chat format to look like this instead: "%SERVER% %PREFIX%%DISPLAYNAME%%SUFFIX%:" (because %DISPLAYNAME% is now just %NICK% or %NAME% depending on what you set it to in the previous step.)
+
+If you need any extra help with this, then [look for further support in our Discord](https://github.com/MultiChat/Development/wiki/Troubleshooting#seek-further-support), it is a common error and can be confusing if you are new to running a server.
+
+## (3.2) The issue is a NULL POINTER EXCEPTION
+
+In most cases, null pointer exceptions are harmless. Sometimes they can happen for simple reasons such as your server lagging, or a player disconnecting unexpectedly.
+
+If you are experiencing persistent null pointer exceptions then please [seek further support](https://github.com/MultiChat/Development/wiki/Troubleshooting#seek-further-support).
+
+***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
 ***
 
 # SEEK FURTHER SUPPORT
