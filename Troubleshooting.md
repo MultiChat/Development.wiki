@@ -9,15 +9,15 @@ Firstly, please select the category that most applies to you:
 * (3) [There are errors in console](https://github.com/MultiChat/Development/wiki/Troubleshooting#3-there-are-errors-in-console)
 
 ***
-
-
-
-
-
-
-
-
-
+  
+  
+  
+  
+  
+  
+  
+  
+  
 ***
 
 # (1) Plugin commands/permissions are missing or not working
@@ -28,15 +28,15 @@ Please choose the category that most applies to you:
 * (1.2) [I don't have permission to use commands even when I am opped](https://github.com/MultiChat/Development/wiki/Troubleshooting#12-i-dont-have-permission-to-use-commands-even-when-i-am-opped)
 
 ***
-
-
-
-
-
-
-
-
-
+  
+  
+  
+  
+    
+  
+  
+  
+  
 ***
 
 ## (1.1) Some commands are available (like /nick), but not others
@@ -52,15 +52,15 @@ Please select the most relevant option below:
 * (1.1.3) [I use a different proxy like Lilypad or Velocity](https://github.com/MultiChat/Development/wiki/Troubleshooting#113-i-use-a-different-proxy-like-lilypad-or-velocity)
 
 ***
-
-
-
-
-
-
-
-
-
+  
+    
+  
+    
+  
+  
+  
+  
+  
 ***
 
 ### (1.1.1) I do not know what a proxy server / bungeecord is
