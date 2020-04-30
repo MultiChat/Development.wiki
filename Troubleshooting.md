@@ -14,8 +14,8 @@ Firstly, please select the category that most applies to you:
 
 Please choose the category that most applies to you:
 
-* (1.1) Some commands are available (like /nick), but not others
-* (1.2) I don't have permission to use commands even when I am opped
+* (1.1) [Some commands are available (like /nick), but not others](https://github.com/MultiChat/Development/wiki/Troubleshooting#11-some-commands-are-available-like-nick-but-not-others)
+* (1.2) [I don't have permission to use commands even when I am opped](https://github.com/MultiChat/Development/wiki/Troubleshooting#12-i-dont-have-permission-to-use-commands-even-when-i-am-opped)
 
 ## (1.1) Some commands are available (like /nick), but not others
 
@@ -25,13 +25,13 @@ If commands such as /multichat do not seem to exist at all, then you probably do
 
 Please select the most relevant option below:
 
-* (1.1.1) I do not know what a proxy server / bungeecord is
-* (1.1.2) I do not have a proxy server / bungeecord
-* (1.1.3) I use a different proxy like Lilypad or Velocity
+* (1.1.1) [I do not know what a proxy server / bungeecord is](https://github.com/MultiChat/Development/wiki/Troubleshooting#111-i-do-not-know-what-a-proxy-server--bungeecord-is)
+* (1.1.2) [I do not have a proxy server / bungeecord](https://github.com/MultiChat/Development/wiki/Troubleshooting#112-i-do-not-have-a-proxy-server--bungeecord)
+* (1.1.3) [I use a different proxy like Lilypad or Velocity](https://github.com/MultiChat/Development/wiki/Troubleshooting#113-i-use-a-different-proxy-like-lilypad-or-velocity)
 
 ### (1.1.1) I do not know what a proxy server / bungeecord is
 
-If you do not know what a proxy server is, then unfortunately MultiChat is probably not the plugin for you! A proxy server allows you to combine multiple Minecraft servers together into one. MultiChat is a plugin to allow you to chat between all your different Minecraft servers. If you still want to use MultiChat, then you will need to get a proxy. See (1.1.2) I do not have a proxy server / bungeecord.
+If you do not know what a proxy server is, then unfortunately MultiChat is probably not the plugin for you! A proxy server allows you to combine multiple Minecraft servers together into one. MultiChat is a plugin to allow you to chat between all your different Minecraft servers. If you still want to use MultiChat, then you will need to get a proxy. See (1.1.2) [I do not have a proxy server / bungeecord](https://github.com/MultiChat/Development/wiki/Troubleshooting#112-i-do-not-have-a-proxy-server--bungeecord).
 
 ### (1.1.2) I do not have a proxy server / bungeecord
 
