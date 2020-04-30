@@ -4,10 +4,9 @@ Here you can find solutions to the most common problems that can occur when sett
 
 Firstly, please select the category that most applies to you:
 
-* (1) Plugin commands/permissions are missing or not working
-* (2) Chat is not appearing on some or all servers
-* (3) There are errors in console
-
+* (1) [Plugin commands/permissions are missing or not working](https://github.com/MultiChat/Development/wiki/Troubleshooting#1-plugin-commandspermissions-are-missing-or-not-working)
+* (2) [Chat is not appearing on some or all servers](https://github.com/MultiChat/Development/wiki/Troubleshooting#2-chat-is-not-appearing-on-some-or-all-servers)
+* (3) [There are errors in console](https://github.com/MultiChat/Development/wiki/Troubleshooting#3-there-are-errors-in-console)
 
 ***
 
