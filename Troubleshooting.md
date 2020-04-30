@@ -1,6 +1,6 @@
 Hello and welcome to the new troubleshooting page for MultiChat.
 
-Here you can find solutions to the most common problems that can occur when setting up the plugin.
+Here you can find solutions to the most common problems that can occur when setting up the plugin. If you cannot find the solution to your problem here, then please SEEK FURTHER SUPPORT.
 
 Firstly, please select the category that most applies to you:
 
@@ -220,8 +220,8 @@ If you already use LuckPerms, then it is possible to sync your existing permissi
 
 Please choose the situation that most applies to you:
 
-* (2.1) I am sending chat messages but they are not going to any of my other servers
-* (2.2) Chat works on some servers, but not others
+* (2.1) [I am sending chat messages but they are not going to any of my other servers](https://github.com/MultiChat/Development/wiki/Troubleshooting#21-i-am-sending-chat-messages-but-they-are-not-going-to-any-of-my-other-servers)
+* (2.2) [Chat works on some servers, but not others](https://github.com/MultiChat/Development/wiki/Troubleshooting#22-chat-works-on-some-servers-but-not-others)
 
 ***
 .  
@@ -311,4 +311,18 @@ Now, make sure that IP-FORWARDING is turned ON for all your spigot/sponge server
 
 # (3) There are errors in console
 
+Please choose the option most applicable to you:
+
+* (3.1) The issue says Display Names cannot be longer than 16 characters
+* (3.2) The issue is a NULL POINTER EXCEPTION
+
 ***
+
+# SEEK FURTHER SUPPORT
+
+If you have not been able to find the solution to your problem using this automated system, then you will need to seek further support.
+
+MultiChat has many support channels available, our preffered choices are:
+
+* Join our discord for fast support: [https://discord.gg/PVreERC](https://discord.gg/PVreERC)
+* Report bugs or request features here on [GitHub](https://github.com/MultiChat/Development/issues)
