@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.8"   #
+version: "1.9"   #
 ##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
