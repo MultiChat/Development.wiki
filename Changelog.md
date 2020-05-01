@@ -14,6 +14,7 @@
 * Added the "MultiChatPlaceholders" feature to sponge to use placeholders like {multichat_nickname} in other plugins' chat formats like Nucelus
 * You can now override MultiChat's formatting on Sponge (for local, or both global and local)
 * Added debug commands for Spigot and Sponge via /multichatlocal debug
+* You can now require permissions for regex rules and regex actions to occur in the chatcontrol.yml
 * You can now customise the regular expression used to match links in the link control section of chatcontrol.yml
 * Added a nicer error when a regular expression goes wrong, rather than spamming the console
 * Fixed an issue with one of the Post Events triggered by MultiChat
