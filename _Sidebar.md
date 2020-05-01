@@ -12,7 +12,7 @@
   * [joinmessages.yml](https://github.com/MultiChat/Development/wiki/joinmessages.yml)
   * [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml)
   * [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml)
-  * [localconfig.yml](https://github.com/MultiChat/Development/wiki/spigotconfig.yml)
+  * [localconfig.yml](https://github.com/MultiChat/Development/wiki/localconfig.yml)
 * [**Permissions**](https://github.com/MultiChat/Development/wiki/Permissions)
 * [**Admin Commands**](https://github.com/MultiChat/Development/wiki/Admin-Commands)
 * [**SQL**](https://github.com/MultiChat/Development/wiki/SQL)
