@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.8"   #
+version: "1.9"   #
 ##################
 ```
 Plugin version, do not edit or it will break your plugin!
