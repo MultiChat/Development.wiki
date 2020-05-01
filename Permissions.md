@@ -1,3 +1,10 @@
+# Permissions
+
+The permissions for MultiChat are Split into two groups...
+
+1. MultiChatProxy permissions - these must be set on Bungeecord or Waterfall etc.
+2. MultiChatLocal permissions - these must be set on your individual Spigot / Sponge servers
+
 ## MultiChat Proxy Permissions - Must be set on Bungeecord, Waterfall etc.
 
 MultiChat requires many permissions to be given to your players in order for them to use the plugin. The majority of MultiChat's permissions are currently for your proxy server. This means they need to be set on Bungeecord, Waterfall Travertine or whatever proxy you currently use. You will likely need a permissions plugin which is compatible with your proxy, for example LuckPermsBungee or BungeePerms.
