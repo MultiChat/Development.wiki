@@ -1,7 +1,7 @@
 **The permissions for MultiChat are Split into two groups...**
 
-**1. MultiChatProxy permissions - these must be set on Bungeecord or Waterfall etc.**
-**2. MultiChatLocal permissions - these must be set on your individual Spigot / Sponge servers**
+1. MultiChatProxy permissions - these must be set on Bungeecord or Waterfall etc.  
+2. MultiChatLocal permissions - these must be set on your individual Spigot / Sponge servers
 
 ## MultiChat Proxy Permissions - Must be set on Bungeecord, Waterfall etc.
 
