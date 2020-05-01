@@ -1,4 +1,4 @@
-## MultiChat (Proxy) Permissions - Bungeecord, Waterfall etc.
+## MultiChat Proxy Permissions - Must be set on Bungeecord, Waterfall etc.
 
 MultiChat requires many permissions to be given to your players in order for them to use the plugin. The majority of MultiChat's permissions are currently for your proxy server. This means they need to be set on Bungeecord, Waterfall Travertine or whatever proxy you currently use. You will likely need a permissions plugin which is compatible with your proxy, for example LuckPermsBungee or BungeePerms.
 
@@ -53,55 +53,29 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 
 ***
 
-## MultiChatLocal Permissions (To be set on your individual Minecraft servers)
+## MultiChat Local Permissions - Must be set on your individual Spigot/Sponge Minecraft servers
 
-Please note in an update soon, all old "multichatspigot" and "multichatsponge" permissions will be combined to become "multichatlocal"
+Please note, prior to v1.9 all "multichatlocal" config nodes were either "multichatlocal" or "multichatsponge" depending on your platform. (_And prior to 1.7 the permission nodes were `multichatbridge`, not `multichatlocal`_)
 
-### SPIGOT
-
-MultiChat features a built-in /nick command which is provided in the MultiChatSpigot part of the plugin. I.e. it executes on your Spigot server not on bungeecord. Therefore the permission to use this must be assigned using a spigot permissions plugin, not your bungeecord one.
+MultiChat features a built-in /nick command which is provided in the MultiChatLocal part of the plugin. I.e. it executes on your Spigot/Sponge server not on bungeecord. Therefore the permission to use this must be assigned using a spigot/sponge permissions plugin, not your bungeecord one.
 
 The /nick command allows you to give a player a nickname. For example `/nick Revilo410 Revilo` will make my name in chat display as Revilo instead of Revilo410. To disable a nickname use `/nick Revilo410 off`.
 
 The /realname command allows a player to find the real name of someone with a nickname.
 
-_Prior to 1.7 the permission nodes were `multichatbridge`, not `multichatspigot`_
-
-    multichatspigot.nick.self (Ability to set a nickname for yourself)
-    multichatspigot.nick.others (Allows player to nickname any players)
-    multichatspigot.nick.impersonate (Allows use of the real name of another player as their nickname)
-    multichatspigot.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
-    multichatspigot.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
-    multichatspigot.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
-    multichatspigot.nick.anylength (Allows nickname longer than the max value or shorter than the min value)
-    multichatspigot.nick.blacklist (Allows player to use nicknames on the blacklist)
-    multichatspigot.realname (Allows player to use the /realname command)
-    multichatspigot.realname.partial (Allows partial nicknames to be found for a /realname query)
-    multichatspigot.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
-    multichatspigot.username (Allows player to use the /username command)
-    multichatspigot.username.partial (Allows partial names to be found for a /username query)
-    multichatspigot.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
-    multichatspigot.reload (Reload MultiChatSpigot)
-    multichatspigot.pexecute (Allows player to execute proxy commands from local spigot servers)
-
-***
-
-### SPONGE
-
-As of version 1.8, the Sponge nickname command is just as powerful as the Spigot one and commands such as /realname and /username are also now on Sponge!
-
-    multichatsponge.nick.self (Ability to set a nickname for yourself)
-    multichatsponge.nick.others (Allows player to nickname any players)
-    multichatsponge.nick.impersonate (Allows use of the real name of another player as their nickname)
-    multichatsponge.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
-    multichatsponge.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
-    multichatsponge.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
-    multichatsponge.nick.anylength (Allows nickname longer than the max value or shorter than the min value)
-    multichatsponge.nick.blacklist (Allows player to use names on the blacklist)
-    multichatsponge.realname (Allows player to use the /realname command)
-    multichatsponge.realname.partial (Allows partial nicknames to be found for a /realname query)
-    multichatsponge.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
-    multichatsponge.username (Allows player to use the /username command)
-    multichatsponge.username.partial (Allows partial names to be found for a /username query)
-    multichatsponge.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
-    multichatsponge.pexecute (Allows player to execute proxy commands from local sponge servers)
+    multichatlocal.nick.self (Ability to set a nickname for yourself)
+    multichatlocal.nick.others (Allows player to nickname any players)
+    multichatlocal.nick.impersonate (Allows use of the real name of another player as their nickname)
+    multichatlocal.nick.special (Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$"))
+    multichatlocal.nick.color/colour (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.)
+    multichatlocal.nick.format (Ability to use format codes in nicknames) (&l &o etc.)
+    multichatlocal.nick.anylength (Allows nickname longer than the max value or shorter than the min value)
+    multichatlocal.nick.blacklist (Allows player to use nicknames on the blacklist)
+    multichatlocal.realname (Allows player to use the /realname command)
+    multichatlocal.realname.partial (Allows partial nicknames to be found for a /realname query)
+    multichatlocal.realname.nolimit (Allows ALL matches for a realname query to be shown instead of limit 10)
+    multichatlocal.username (Allows player to use the /username command)
+    multichatlocal.username.partial (Allows partial names to be found for a /username query)
+    multichatlocal.username.nolimit (Allows ALL matches for a username query to be shown instead of limit 10)
+    multichatlocal.reload (Reload MultiChatLocal, use MultiChatLocal DEBUG and use the MIGRATETOSQL command)
+    multichatlocal.pexecute (Allows player to execute proxy commands from local spigot servers)
