@@ -83,6 +83,7 @@ If you wish to take option (2) then here is a brief summary of all the new chang
 
 * In [localconfig.yml](https://github.com/MultiChat/Development/wiki/localconfig.yml), you will need to add lots of options depending on if you were on Spigot or Sponge before. I advise you to read the linked page for this config in full. For Sponge many new options have been added all the way throughout the config. For Spigot the main new addition is the 'Channel Control' section at the bottom of the file.
 * In [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml), added `command_execute_regex: "&cThe regex specified was invalid"` for when a regex command is parsed incorrectly.
+* In [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml), added `link_regex: '((https|http):\/\/)?(www\.)?([-a-zA-Z0-9@:%._\+~#=]{2,256}\.)+[a-zA-Z]{2,4}\b([-a-zA-Z0-9@:%_\+.~#?&\/\/=]*)'` to the link control section so that you can customise how links are blocked.
 
 #### (5) Permissions
 
