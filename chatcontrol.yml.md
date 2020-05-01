@@ -37,6 +37,7 @@ regex_rules:
 # Example rule to replace [bold] with the format code %l to make bold text
 - look_for: '\[bold\]'
   replace_with: "&l"
+  permission: "multichat.regexrules.bold" # You can choose to specify permissions in order for the regex rules to apply
 # Example rule to replace [italic] with the format code %o to make italic text
 - look_for: '\[italic\]'
   replace_with: "&o"
@@ -53,6 +54,8 @@ apply_rules_to:
   helpme: false
 ```
 This section allows you to perform "find and replace" operations on the chat messages sent. These are powered by "regular expressions" (regex). If you do not know what regex is, then just search for it online. There are lots of resources available. By specifying a regular expression you can "match" certain expressions in the chat. The "replace with" part will then place the matched expressions. All the occurences of the expression matched by the regex will be replaced.
+
+You can specify a permission that means the rules will only apply to players with that permission. If you start the permission with an exclamation mark, like "!multichat.some.permission", then the rule will only apply to players WITHOUT that permission.
 
 You can also configure which chats these rules will be applied to. By default they only apply to global chat.
 
@@ -79,6 +82,11 @@ regex_actions:
   command: "kick %PLAYER% You asked for it!"
   cancel: false
   spigot: true
+- look_for: 'thisisabadword'
+  command: "kick %PLAYER% You are now allowed to say that here!"
+  permission: "!multichat.chat.badwords" # If the permission starts with !, then the action will only apply to players WITHOUT that permission.
+  cancel: true
+  spigot: true
 
 apply_actions_to:
   global_chat: true
@@ -90,6 +98,8 @@ apply_actions_to:
 This section is similar to the one above, however, it instead allows you to perform commands when a regular expression is matched. (If you do not know what regex is, then just search for it online. There are lots of resources available.) The `command` config option lets you specify a command to run from the console whenever the sent chat message matches the regex. (NOTE: The regular expression must match the WHOLE chat message sent, unlike the section above where all occurences were replaced). You can use the `%PLAYER%` placeholder to represent the username of the player who sent the message.
 
 The `cancel` option determines if the matched chat message should be shown or not. You might want to ban all players saying a bad word, in which case you'd want to cancel the chat message before its shown. The `spigot` option determines if the command should be run on the local server the player is on, rather than on bungeecord. If you want to use a command from a spigot plugin then set this true, if you want to use a command registered on bungeecord (like a MultiChat one) then set this to false.
+
+You can specify a permission that means the rules will only apply to players with that permission. If you start the permission with an exclamation mark, like "!multichat.some.permission", then the rule will only apply to players WITHOUT that permission.
 
 You can also configure which chats these rules will be applied to. By default they only apply to global chat.
 
