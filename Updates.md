@@ -36,14 +36,10 @@ To do this, follow these simple steps:
 
 1. Shut down your Sponge server
 2. Locate the root folder of your Sponge server (contains your spongevanilla.jar or spongeforge.jar file)
-3. Copy the file "multichatsponge.yml"
+3. Copy the "multichatsponge.yml" config file and the "multichat_namedata" file (this is your file based nickname storage if you are not using SQL).
 4. Navigate to your "config" folder in your Sponge root folder
 5. If a subfolder called "multichat" already exists then go into this subfolder, otherwise you will need to create it.
-6. Paste the "multichatsponge.yml" file into this folder. (There may already be a multichatsponge.db file there already. This is just your SQLite database used for nicknames.)
-7. Return to the root folder of your Sponge server
-8. Copy the file "multichat_namedata" (This is your file based nickname storage if you are not using SQL)
-9. Go back to the "config" folder, then the "multichat" subfolder.
-10. Paste the "multichat_namedata" file.
+6. Paste the "multichatsponge.yml" file and "multichat_namedata" file into this folder. (There may already be a multichatsponge.db file there already. This is just your SQLite database used for nicknames.)
 
 You should now be ready to move on to the next instructions for updating to v1.9.
 
@@ -83,7 +79,7 @@ If you wish to take option (2) then here is a brief summary of all the new chang
 
 * In [localconfig.yml](https://github.com/MultiChat/Development/wiki/localconfig.yml), you will need to add lots of options depending on if you were on Spigot or Sponge before. I advise you to read the linked page for this config in full. For Sponge many new options have been added all the way throughout the config. For Spigot the main new addition is the 'Channel Control' section at the bottom of the file.
 * In [messages.yml](https://github.com/MultiChat/Development/wiki/messages.yml), added `command_execute_regex: "&cThe regex specified was invalid"` for when a regex command is parsed incorrectly.
-* In [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml), added `link_regex: '((https|http):\/\/)?(www\.)?([-a-zA-Z0-9@:%._\+~#=]{2,256}\.)+[a-zA-Z]{2,4}\b([-a-zA-Z0-9@:%_\+.~#?&\/\/=]*)'` to the link control section so that you can customise how links are blocked.
+* In [chatcontrol.yml](https://github.com/MultiChat/Development/wiki/chatcontrol.yml), added `link_regex: '((https|http):\/\/)?(www\.)?([-a-zA-Z0-9@:%._\+~#=]{2,256}\.)+[a-zA-Z]{2,4}\b([-a-zA-Z0-9@:%_\+.~#?&\/\/=]*)'` to the link control section so that you can customise how links are blocked. You can also now specify a permission in the regex rules and regex actions.
 
 #### (5) Permissions
 
@@ -115,6 +111,7 @@ This update also has many new features:
 * Regex Channel Forcing is a new system available in MultiChat that allows us to support plugins like Towny without depending on them directly. Using this part of your `localconfig.yml` you are able to set up regular expressions to match particular chat formats, and force them into certain channels. For example, the Towny town chat format begins with [TC], and this is only supposed to be seen by those in the same town. But before this would get broadcast globally if the player was in /global mode. Now you can configure MultiChat to look for the [TC] prefix to chat messages and send the message in the local channel instead. This also works with many other plugins such as EssentialsXChat to be able to use their local chat range and shout features.
 * MultiChat for Sponge never used to be compatible with plugins such as NucleusChat or Magibridge, but now it has the same basic level of support that has already existed on Spigot. This means regular chat messages sent on Sponge will now be logged by Magibridge.
 * Sponge has a host of new chat formatting options to make it just as powerful as Spigot. You can control to what extend MultiChat formats the chat, and even use placeholders such as {multichat_nickname} in other plugins such as Nucelus for chat formatting.
+* There are new regex rule options in the chat control config. You can make permission based rules. See the separate config link for this file for more info.
 * This update also fixes an issue in our API Post Chat events which prevented them from being called correctly
 
 In addition to the features listed above, several null pointer exceptions have been fixed, and there are MANY backend optimisations including database connection pooling and more!
