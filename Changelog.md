@@ -1,3 +1,6 @@
+## v1.9.1
+* Fixes error thrown in onDisable function due to incorrect database name being called from the database manager
+
 ## v1.9
 * This update is a "stepping-stone" update on the way to MultiChat 2.0 which will include loads of new features on the proxy side and SQL support across all of MultiChat's functions
 * Databases have been optimised using connection pools
