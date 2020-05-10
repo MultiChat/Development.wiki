@@ -27,6 +27,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
 ### Staff Permissions
 
     multichat.staff.list (Use /staff)
+    multichat.staff.list.vanished (See staff members in the list even if they are vanished with PremiumVanish)
     multichat.staff.listgroups (Use /groups)
     multichat.staff.mod (Use /mc and /mcc)
     multichat.staff.spy (Use /group spy <chat> and /group spy all and also /group list <GroupName Even If You Aren't A Member Of The Chat>) (Also allows socialspy use)
@@ -36,6 +37,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
     multichat.chat.always (Bypass frozen chat)
     multichat.staff (Appear in the /staff list and receive /helpme notifications)
     multichat.staff.silentjoin (Join and quit the network silently, a message will be displayed to anyone else with the permission)
+    multichat.chat.msg.vanished (Use /message to a staff member who is vanished with PremiumVanish)
     multichat.chat.clear.all (Clear chat from all servers)
     multichat.chat.clear.global (Clear global chat)
     multichat.chat.clear.server (Clear chat of the current server)
