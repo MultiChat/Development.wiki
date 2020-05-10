@@ -1,3 +1,8 @@
+## v1.9.2
+* Added permissions for individual types of format codes in nicknames (multichatlocal.nick.format.bold/italic/underline/strikethrough/obfuscated/reset) (multichatlocal.nick.format still grants permissions to ALL types of format codes)
+* Fixed missing SLF4J dependency on some systems
+* Fixed bug where casts would sometimes have an extra space on the end of the format
+
 ## v1.9.1
 * Fixes error thrown in onDisable function due to incorrect database name being called from the database manager
 
