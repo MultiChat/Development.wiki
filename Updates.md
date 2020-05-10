@@ -10,6 +10,10 @@ This page provides instructions for updating MultiChat from one version to anoth
 * [Update to 1.7.2](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v172-from-v171)
 * [Update to 1.7.1](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v171-from-v17)
 
+## Updating to v1.9.2 from v1.9.1
+
+No steps required, see: (COMING SOON)
+
 ## Updating to v1.9.1 from v1.9
 
 No steps required, see: https://www.spigotmc.org/resources/multichat.26204/update?update=333298
