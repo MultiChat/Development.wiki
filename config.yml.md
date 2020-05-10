@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.9"   #
+version: "1.9.2" #
 ##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
@@ -390,6 +390,16 @@ privacy_settings:
     log_groupchat: true
 ```
 This allows you to turn off chat logging for private messages, staff chats and group chats which might cause privacy concerns for some networks due to GDPR etc.
+
+***
+
+```yaml
+# Settings for PremiumVanish
+premium_vanish:
+    prevent_message: true # Prevent players being able to /msg vanished staff
+    prevent_staff_list: true # Prevent vanished staff showing up in /staff
+```
+This allows you to control to what extent MultiChat hooks with PremiumVanish (if it is enabled). You can stop your staff members being messaged when vanished (unless the player has multichat.chat.msg.vanished). And you can also stop your staff showing in the staff list unless the player has multichat.staff.list.vanished.
 
 ***
 
