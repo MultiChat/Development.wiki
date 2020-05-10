@@ -86,7 +86,7 @@ Permission [SPIGOT/SPONGE]: `multichatlocal.pexecute`
 
 **`/display <message>`**
 
-Will display the message to all players on the network. You may use any color or format codes in this message. It will default to just white text.
+Will display the message to all players on the network (on servers where global chat is not disabled). You may use any color or format codes in this message. It will default to just white text.
 
 Permission: `multichat.staff.display`
 
