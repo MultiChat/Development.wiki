@@ -1,4 +1,5 @@
 ## v1.9.2
+* Added support for PremiumVanish on the /msg and /staff commands
 * Added permissions for individual types of format codes in nicknames (multichatlocal.nick.format.bold/italic/underline/strikethrough/obfuscated/reset) (multichatlocal.nick.format still grants permissions to ALL types of format codes)
 * Display command now respects no_global list
 * Fixed more null pointer exceptions
