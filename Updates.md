@@ -12,7 +12,18 @@ This page provides instructions for updating MultiChat from one version to anoth
 
 ## Updating to v1.9.2 from v1.9.1
 
-No steps required, see: (COMING SOON)
+Added PremiumVanish section to the end of config.yml:
+
+```yaml
+# Settings for PremiumVanish
+premium_vanish:
+    prevent_message: true # Prevent players being able to /msg vanished staff
+    prevent_staff_list: true # Prevent vanished staff showing up in /staff
+```
+
+This allows you to control to what extent MultiChat hooks with PremiumVanish (if it is enabled). You can stop your staff members being messaged when vanished (unless the player has multichat.chat.msg.vanished). And you can also stop your staff showing in the staff list unless the player has multichat.staff.list.vanished.
+
+Also added permissions for individual types of format codes in nicknames (multichatlocal.nick.format.bold/italic/underline/strikethrough/obfuscated/reset) (multichatlocal.nick.format still grants permissions to ALL types of format codes)
 
 ## Updating to v1.9.1 from v1.9
 
