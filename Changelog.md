@@ -1,3 +1,13 @@
+## 1.9.3
+* Added native support for 1.16 hex (rgb) colour codes
+* RGB colours can be used across multichat in 3 formats:
+  * Verbose: &x&f&f&f&f&f&f
+  * Shorthand: &#ffffff
+  * Shorthand Alternative: &xffffff
+* Prevented players setting nicknames like &_& when they didn't have multichatlocal.nick.special permission.
+* Better support for bungeecord kicking / banning / whitelist plugins to prevent incorrect join / leave messages
+* &x character no longer counted in nickname length incorrectly
+
 ## v1.9.2
 * Added support for PremiumVanish on the /msg and /staff commands
 * Added permissions for individual types of format codes in nicknames (multichatlocal.nick.format.bold/italic/underline/strikethrough/obfuscated/reset) (multichatlocal.nick.format still grants permissions to ALL types of format codes)
