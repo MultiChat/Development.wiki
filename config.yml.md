@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.9.2" #
+version: "1.9.3" #
 ##################
 ```
 This is the current version of the config file. DO NOT TOUCH IT. This is used to make sure the plugin will not break when updating by using an invalid version of the config file.
@@ -400,6 +400,20 @@ premium_vanish:
     prevent_staff_list: true # Prevent vanished staff showing up in /staff
 ```
 This allows you to control to what extent MultiChat hooks with PremiumVanish (if it is enabled). You can stop your staff members being messaged when vanished (unless the player has multichat.chat.msg.vanished). And you can also stop your staff showing in the staff list unless the player has multichat.staff.list.vanished.
+
+***
+
+```yaml
+# Legacy (PRE-1.16) Servers
+# Listing servers here will mark them as 'LEGACY' servers
+# RGB colour codes will be approximated to their nearest value (i.e. &a, &b and so on)
+# This prevents them displaying in chat as &x...
+legacy_servers:
+- MyOldLegacyServerHere
+```
+Some servers running older versions of Minecraft (for example Sponge servers which run MC v1.12) cannot currently cope with the new RGB colour codes. As such, this option tells MultiChat to approximate all colour codes sent to that server to the nearest old style equivalent. Without this setting then there can be crashes. ViaVersion negates the need for this setting on SPIGOT servers, but SPONGE servers appear to crash when they encounter the new RGB codes, so by listing your servers here you will prevent any issues.
+
+Please note, this is done on a best effort basis because this _SHOULD_ be handled by plugins such as ViaVersion and not by MultiChat.
 
 ***
 
