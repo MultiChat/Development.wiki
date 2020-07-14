@@ -4,6 +4,7 @@
   * Verbose: &x&f&f&f&f&f&f
   * Shorthand: &#ffffff
   * Shorthand Alternative: &xffffff
+* Added some legacy support for previous versions of MC which don't support RGB colour codes (fallback to old style codes &a, &b etc.)
 * Prevented players setting nicknames like &_& when they didn't have multichatlocal.nick.special permission.
 * Better support for bungeecord kicking / banning / whitelist plugins to prevent incorrect join / leave messages
 * &x character no longer counted in nickname length incorrectly
