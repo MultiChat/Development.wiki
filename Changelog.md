@@ -4,6 +4,10 @@
   * Verbose: &x&f&f&f&f&f&f
   * Shorthand: &#ffffff
   * Shorthand Alternative: &xffffff
+* Added new permission nodes for chat colours:
+  * RGB colour codes (All colour codes): multichat.chat.color.rgb / multichat.chat.colour.rgb
+  * Simple colour codes (Only &0 -> &f): multichat.chat.color.simple / multichat.chat.colour.simple
+  * The older multichat.chat.color / multichat.chat.colour permissions will be retained for legacy purposes and grant permission to all colour codes including RGB.
 * Added some legacy support for previous versions of MC which don't support RGB colour codes (fallback to old style codes &a, &b etc.)
 * Prevented players setting nicknames like &_& when they didn't have multichatlocal.nick.special permission.
 * Better support for bungeecord kicking / banning / whitelist plugins to prevent incorrect join / leave messages
