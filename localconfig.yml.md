@@ -9,7 +9,7 @@
 
 ##################
 #   DON'T EDIT   #
-version: "1.9"   #
+version: "1.9.3" #
 ##################
 
 # 1. Global Chat Settings
@@ -181,8 +181,14 @@ mysql_database: "" # Put the name of your MySQL database here
 mysql_user: ""
 mysql_pass: ""
 
+# Advanced database settings
+mysql_use_ssl: true 
+mysql_auto_reconnect: true
+
 ```
 The above settings allow you to configure an SQL database for MultiChatLocal. By setting nickname_sql to true MultiChat will start using SQLite for nicknames. You can migrate from file based storage to SQL by running /multichatlocal migratetosql from console. If you prefer to use MySQL instead of SQLite then set mysql: true as well as nickname_sql: true. You can then configure the settings for your MySQL below.
+
+The advanced database settings can be used to control if MultiChat should connect to the database using SSL or not. If your database does not support SSL connections then you will need to set "mysql_use_ssl" to false.
 
 Note that while it is possible to convert to SQL from file based storage, it is not yet possible to go back the other way.
 
