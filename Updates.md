@@ -11,6 +11,68 @@ This page provides instructions for updating MultiChat from one version to anoth
 * [Update to 1.7.2](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v172-from-v171)
 * [Update to 1.7.1](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v171-from-v17)
 
+## Updating to v1.9.3 from v1.9.2
+
+Version 1.9.3 predominantly focuses on adding integrated support for RGB colour codes. This can be done using all 3 commonly used methods: &#abcdef, &xabcdef, and even &x&a&b&c&d&e&f. With this there are some new colour code permissions added:
+
+* multichat.chat.color.simple / multichat.chat.colour.simple - Permission to use old style codes only
+* multichat.chat.color.rgb / multichat.chat.colour.rgb - Permission to use all colour codes including the new RGB hex codes
+
+The old permission multichat.chat.color / multichat.chat.colour will still work, this grants access to all colour codes so as to maintain backwards compatibility.
+
+These permissions are mirrored for MultiChatLocal and the /nick command:
+
+* multichatlocal.nick.color.simple / multichatlocal.nick.colour.simple - Permission to use old style codes only
+* multichatlocal.nick.color.rgb / multichatlocal.chat.nick.rgb - Permission to use all colour codes including the new RGB hex codes
+
+Likewise, the old nickname colour permissions still work in the same way as described above.
+
+While 1.16 is a welcome change, it presents challenges for servers running older versions of MC. Plugins like ViaVersion do a good job to allow previous versions to support the new RGB colour codes to an extent, but they are not perfect. For example, when developing this version I discovered that Sponge servers would automatically kick everyone anytime it encountered a RGB colour code. As such, MultiChat has developed its own in-built system for approximating RGB colour codes to their nearest old style colour code to support these legacy servers.
+
+To list a server as a "legacy server" you just need to refer to the end of the [config.yml](https://github.com/MultiChat/Development/wiki/config.yml) file.
+
+```yaml
+# Legacy (PRE-1.16) Servers
+# Listing servers here will mark them as 'LEGACY' servers
+# RGB colour codes will be approximated to their nearest value (i.e. &a, &b and so on)
+# This prevents them displaying in chat as &x...
+legacy_servers:
+- MyOldLegacyServerHere
+```
+
+In addition to these changes, MultiChat v1.9.3 brings better support for PremiumVanish, namely silent joining of vanished staff members. Credit goes to Gadse for implementing this feature. There is a new config option in [config.yml](https://github.com/MultiChat/Development/wiki/config.yml) alongside the previous PremiumVanish settings:
+
+```yaml
+# Settings for PremiumVanish
+premium_vanish:
+    prevent_message: true # Prevent players being able to /msg vanished staff
+    prevent_staff_list: true # Prevent vanished staff showing up in /staff
+    silence_join: true # Prevent vanished players sending a join message
+```
+
+And finally, there are now more database settings in [localconfig.yml](https://github.com/MultiChat/Development/wiki/localconfig.yml)  which means you can now specify if your database should use SSL etc.
+
+```yaml
+# Should MultiChat use a database to store nicknames instead of regular files?
+# (PLEASE NOTE THE SERVER MUST BE RESTARTED FOR THIS TO TAKE EFFECT)
+nickname_sql: false
+
+# If the above option is true, MultiChat will use SQLite by default. Set the below to true if you would prefer to use MySQL.
+mysql: false
+mysql_url: "" # For example "localhost:3306"
+mysql_database: "" # Put the name of your MySQL database here
+mysql_user: ""
+mysql_pass: ""
+
+# Advanced database settings
+mysql_flags: []
+#- useSSL=false
+#- autoReconnect=true
+
+```
+
+For a full list of the changes in v1.9.3 see our [Changelog](https://github.com/MultiChat/Development/wiki/Changelog#193)
+
 ## Updating to v1.9.2 from v1.9.1
 
 Added PremiumVanish section to the end of config.yml:
