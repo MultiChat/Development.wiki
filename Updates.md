@@ -1,5 +1,6 @@
 This page provides instructions for updating MultiChat from one version to another. Please read and follow these instructions very carefully to prevent data loss or corruption.
 
+* [Update to 1.9.3](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v193-from-v192)
 * [Update to 1.9.2](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v192-from-v191)
 * [Update to 1.9.1](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v191-from-v19)
 * [Update to 1.9](https://github.com/MultiChat/Development/wiki/Updates#updating-to-v19-from-v181)
