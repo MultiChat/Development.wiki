@@ -44,7 +44,11 @@ You can also use these commands to quickly speak into one of the channels using 
 
 To use the minecraft formatting codes in chat, players will need:
 
-`multichat.chat.color`
+`multichat.chat.color.simple`
+
+If you wish for them to also be able to use the RGB hex colour codes they will need:
+
+`multichat.chat.color.rgb`
 
 Staff can freeze the chat with /freezechat to stop all messages from being sent. The permission for this is:
 
