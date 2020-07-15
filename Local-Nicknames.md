@@ -24,7 +24,9 @@ Other permissions:
 
 `multichatlocal.nick.special` Ability to use special characters in nicknames (anything other than "^[a-zA-Z0-9&_]+$")
 
-`multichatlocal.nick.color/colour` (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.) 
+`multichatlocal.nick.color/colour.simple` (Ability to use colour codes in nicknames) (&a &b &1 &2 etc.) 
+
+`multichatlocal.nick.color/colour.hex` (Ability to use RGB colour codes in nicknames) (&#abcdef, &a &b &1 &2 etc.) 
 
 `multichatlocal.nick.format` (Ability to use format codes in nicknames) (&l &o etc.)
 
