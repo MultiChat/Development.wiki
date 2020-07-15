@@ -14,7 +14,8 @@
   * The older multichatlocal.nick.color / multichatlocal.nick.colour.rgb permissions will be retained for legacy purposes and grant permission to all colour codes including RGB.
 * Added some legacy support for previous versions of MC which don't support RGB colour codes (fallback to old style codes &a, &b etc.)
 * Automatically converts colour codes used in nicknames for best compatibility across plugins
-* Added useSSL and autoReconnect options to local database config
+* Added better support for PremiumVanish (thanks to Gadse!)
+* Added MySQL flag options to the database for localconfig (Can be used for useSSL=false, autoReconnect=true etc.)
 * Prevented players setting nicknames like &_& when they didn't have multichatlocal.nick.special permission.
 * Better support for bungeecord kicking / banning / whitelist plugins to prevent incorrect join / leave messages
 * &x character no longer counted in nickname length incorrectly
