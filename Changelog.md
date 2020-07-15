@@ -13,6 +13,7 @@
   * Simple colour codes (Only &0 -> &f): multichatlocal.nick.color.simple / multichatlocal.nick.colour.simple
   * The older multichatlocal.nick.color / multichatlocal.nick.colour.rgb permissions will be retained for legacy purposes and grant permission to all colour codes including RGB.
 * Added some legacy support for previous versions of MC which don't support RGB colour codes (fallback to old style codes &a, &b etc.)
+* Automatically converts colour codes used in nicknames for best compatibility across plugins
 * Prevented players setting nicknames like &_& when they didn't have multichatlocal.nick.special permission.
 * Better support for bungeecord kicking / banning / whitelist plugins to prevent incorrect join / leave messages
 * &x character no longer counted in nickname length incorrectly
