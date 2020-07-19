@@ -16,4 +16,6 @@ Simply drop the multichat.jar file in the plugins folder of your proxy and local
 
 6. Start your Bungeecord/Waterfall server and any Spigot/Bukkit/Paper/Sponge servers that you placed the JAR into. (DO NOT USE /RELOAD OR /GRELOAD)
 
-7. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
+7. If you are using a Sponge server on a network which also contains Minecraft v1.16+ servers then you will need to list the Sponge servers as "legacy servers" in the [config.yml](https://github.com/MultiChat/Development/wiki/config.yml) file. This allows for translations of the 1.16 RGB colour codes to a format which Sponge will understand. If you do not list the sponge servers in the legacy section of the config file then you may experience crashses.
+
+8. You're done! MultiChat is now installed on your servers and it is time to start [configuring](https://github.com/MultiChat/Development/wiki/Configuration) it...
