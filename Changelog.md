@@ -6,6 +6,15 @@
     * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pact
     * Previously: multichat:prefix/suffix/dn/nick/world/ignore/ch/pxe/ppxe/act/pact/comm/chat/ch
 
+## 1.9.5
+* Even more support for RGB colour codes in chat formats and displaynames
+* Codes should now work regardless of if they are UPPER or lower case
+
+## 1.9.4
+* Added more support for legacy plugins which do not understand the &#abcdef codes
+  * Automatically reformat all meta values from vault (prefix, suffix etc.)
+  * Ensure that all &x / &# codes are translated before setting into displayname
+
 ## 1.9.3
 * Added native support for 1.16 hex (rgb) colour codes
 * RGB colours can be used across multichat in 3 formats:
