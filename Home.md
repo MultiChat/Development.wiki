@@ -5,7 +5,7 @@ Welcome to the official documentation of MultiChat by Revilo410.
 Here you will find all the information you need to install, configure and use MultiChat on your proxy network.
 
 **CURRENT VERSION**: [1.9.3](https://www.spigotmc.org/resources/multichat.26204/)  
-**IN DEVELOPMENT**: 2.0
+**IN DEVELOPMENT**: 1.10 / 2.0
 
 ***
 
