@@ -3,7 +3,7 @@
   * Created new ProxyDataStore for central storage of volatile data
   * Created new ProxyFileStore and ProxyFileStoreManager for central storage of non-volatile data (file-based storage)
   * Completely re-coded all bungeecord communication channels
-    * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pchat
+    * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pact
     * Previously: multichat:prefix/suffix/dn/nick/world/ignore/ch/pxe/ppxe/act/pact/comm/chat/ch
 
 ## 1.9.3
