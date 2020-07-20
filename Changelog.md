@@ -1,3 +1,11 @@
+## 1.10
+* Optimisations
+  * Created new ProxyDataStore for central storage of volatile data
+  * Created new ProxyFileStore and ProxyFileStoreManager for central storage of non-volatile data (file-based storage)
+  * Completely re-coded all bungeecord communication channels
+    * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pchat
+    * Previously: multichat:prefix/suffix/dn/nick/world/ignore/ch/pxe/ppxe/act/pact/comm/chat/ch
+
 ## 1.9.3
 * Added native support for 1.16 hex (rgb) colour codes
 * RGB colours can be used across multichat in 3 formats:
