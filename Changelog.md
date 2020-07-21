@@ -1,4 +1,6 @@
 ## 1.10
+* Added options to change aliases of **all** commands
+* Command aliases moved to dedicated config file `aliases.yml`
 * Optimisations
   * Created new ProxyDataStore for central storage of volatile data
   * Created new ProxyFileStore and ProxyFileStoreManager for central storage of non-volatile data (file-based storage)
