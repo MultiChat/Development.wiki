@@ -7,6 +7,7 @@
   * Completely re-coded all bungeecord communication channels
     * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pact
     * Previously: multichat:prefix/suffix/dn/nick/world/ignore/ch/pxe/ppxe/act/pact/comm/chat/ch
+  * Created new ProxyBackupManager for better handling of file backups
 
 ## 1.9.5
 * Even more support for RGB colour codes in chat formats and displaynames
