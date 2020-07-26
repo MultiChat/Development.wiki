@@ -8,6 +8,9 @@
     * Now: multichat:pmeta/pchat/schat/pdata/sdata/sact/pact
     * Previously: multichat:prefix/suffix/dn/nick/world/ignore/ch/pxe/ppxe/act/pact/comm/chat/ch
   * Created new ProxyBackupManager for better handling of file backups
+  * Completely re-designed chat channels system ("behind-the-scenes" changes only)
+    * Added provision ready for custom channels in 2.0 update
+    * Currently still only "local" and "global" channels
 
 ## 1.9.5
 * Even more support for RGB colour codes in chat formats and displaynames
