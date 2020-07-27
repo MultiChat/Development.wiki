@@ -30,7 +30,7 @@ I've sectioned off the permissions between "player permissions", "staff permissi
     multichat.staff.list.vanished (See staff members in the list even if they are vanished with PremiumVanish)
     multichat.staff.listgroups (Use /groups)
     multichat.staff.mod (Use /mc and /mcc)
-    multichat.staff.spy (Use /group spy <chat> and /group spy all and also /group list <GroupName Even If You Aren't A Member Of The Chat>) (Also allows socialspy use)
+    multichat.staff.spy (Use /group spy <chat> and /group spy all and also /group list <GroupName Even If You Aren't A Member Of The Chat>) (Also allows socialspy and localspy use)
     multichat.staff.display (Use /display)
     multichat.chat.color.rgb (Use COLOUR CODES (including RGB) IN MAIN CHAT [Can always in /msg, gc etc.])
     multichat.chat.color.simple (Use COLOUR CODES (excluding RGB) IN MAIN CHAT [Can always in /msg, gc etc.])
