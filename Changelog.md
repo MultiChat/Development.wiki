@@ -2,6 +2,7 @@
 * Added options to change aliases of **all** commands
 * Command aliases moved to dedicated config file `aliases.yml`
 * Added local spy for staff members to see local chats of other servers
+* Local spy can now be customised in the config.yml file
 * Optimisations
   * Created new ProxyDataStore for central storage of volatile data
   * Created new ProxyFileStore and ProxyFileStoreManager for central storage of non-volatile data (file-based storage)
