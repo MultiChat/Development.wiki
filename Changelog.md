@@ -1,4 +1,4 @@
-## 1.10
+## 1.10 (BETA)
 * Added options to change aliases of **all** commands
 * Command aliases moved to dedicated config file `aliases.yml`
 * Added local spy for staff members to see local chats of other servers
