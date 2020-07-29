@@ -4,6 +4,7 @@
 * Added local spy for staff members to see local chats of other servers
 * Local spy can now be customised in the config.yml file
 * Added better support for RGB colour codes in network join and quit messages
+* Welcome messages can now be shown even if network join messages are disabled
 * Set API version for Spigot to 1.13 to prevent legacy mode being enabled
 * Optimisations
   * Created new ProxyDataStore for central storage of volatile data
