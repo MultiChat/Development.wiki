@@ -6,6 +6,7 @@
 * Added better support for RGB colour codes in network join and quit messages
 * Welcome messages can now be shown even if network join messages are disabled
 * The display command can now process JSON messages
+* JSON can be used in private messages to create shortcuts to reply to people etc.
 * MultiChat JSON handling allows for two addition concepts of concatenation and injection
   * Concatenation with the "+++" operator allows two chat components to be joined.
   * Injection with the ">>>" operator allows the formatting from one chat component to be injected into another.
