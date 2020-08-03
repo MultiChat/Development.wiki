@@ -3,8 +3,6 @@
 * Command aliases moved to dedicated config file `aliases.yml`
 * Added local spy for staff members to see local chats of other servers
 * Local spy can now be customised in the config.yml file
-* Added better support for RGB colour codes in network join and quit messages
-* Welcome messages can now be shown even if network join messages are disabled
 * The display command can now process JSON messages
 * JSON can be used in the following chat formats:
   * Private messages (to create shortcuts to reply to people etc.)
@@ -15,8 +13,10 @@
   * Concatenation with the "+++" operator allows two chat components to be joined.
   * Injection with the ">>>" operator allows the formatting from one chat component to be injected into another.
   * This allows for injection of hover events into placeholders when displaying them.
-* Set API version for Spigot to 1.13 to prevent legacy mode being enabled
+* Added better support for RGB colour codes in network join and quit messages
+* Welcome messages can now be shown even if network join messages are disabled
 * Optimisations
+  * Set API version for Spigot to 1.13 to prevent legacy mode being enabled
   * Created new ProxyDataStore for central storage of volatile data
   * Created new ProxyFileStore and ProxyFileStoreManager for central storage of non-volatile data (file-based storage)
   * Completely re-coded all bungeecord communication channels
