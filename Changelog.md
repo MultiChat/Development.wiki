@@ -18,6 +18,8 @@
 * Added better support for RGB colour codes in network join and quit messages
 * Welcome messages can now be shown even if network join messages are disabled
 * %SERVER% placeholder can now be used in join / quit / welcome messages
+* Nickname command can now be used on offline players
+* Nickname command can now be used by the console
 * Optimisations
   * Set API version for Spigot to 1.13 to prevent legacy mode being enabled
   * Created new ProxyDataStore for central storage of volatile data
