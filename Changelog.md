@@ -9,6 +9,7 @@
 * JSON can be used in the following chat formats:
   * Private messages (to create shortcuts to reply to people etc.)
   * Staff chat (mod and admin)
+  * Group chats (all group chat formats)
   * All messages in the messages.yml file
 * MultiChat JSON handling allows for two addition concepts of concatenation and injection
   * Concatenation with the "+++" operator allows two chat components to be joined.
