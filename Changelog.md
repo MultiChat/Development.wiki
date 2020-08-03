@@ -3,11 +3,13 @@
 * Command aliases moved to dedicated config file `aliases.yml`
 * Added local spy for staff members to see local chats of other servers
 * Local spy can now be customised in the config.yml file
-* The display command can now process JSON messages
+* MultiChat can now process JSON (hover events, click events etc.)
 * JSON can be used in the following places:
+  * The display command
   * Private message formats(to create shortcuts to reply to people etc.)
   * Staff chat (mod and admin) and group chat formats
   * Announcements and Bulletins
+  * Join messages
   * All messages in the messages.yml file
 * MultiChat JSON handling allows for two addition concepts of concatenation and injection
   * Concatenation with the "+++" operator allows two chat components to be joined.
