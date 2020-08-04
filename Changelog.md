@@ -15,6 +15,7 @@
   * Concatenation with the "+++" operator allows two chat components to be joined.
   * Injection with the ">>>" operator allows the formatting from one chat component to be injected into another.
   * This allows for injection of hover events into placeholders when displaying them.
+* Player names no longer have to be exact in order to /msg to someone
 * Added better support for RGB colour codes in network join and quit messages
 * Welcome messages can now be shown even if network join messages are disabled
 * %SERVER% placeholder can now be used in join / quit / welcome messages
