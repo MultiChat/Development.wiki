@@ -32,6 +32,7 @@
   * Completely re-designed chat channels system ("behind-the-scenes" changes only)
     * Added provision ready for custom channels in 2.0 update
     * Currently still only able to use the "local" and "global" channels
+  * Many optimisations for command code by Gadse
   * Improved MultiChatLocal debug messages
 
 ## 1.9.5
